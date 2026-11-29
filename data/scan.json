@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:57:56.827008+00:00",
+  "generated_at": "2026-11-29T07:19:32.092232+00:00",
   "source": "Google News RSS",
   "queries": [
     "artificial intelligence robotics stocks companies contracts earnings",
@@ -10,13 +10,13 @@
     "AI infrastructure cooling energy grid power public company"
   ],
   "scan_status": "ok",
-  "articles_collected": 114,
+  "articles_collected": 133,
   "companies": [
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
       "sector": "AI chips",
-      "mentions": 11,
+      "mentions": 12,
       "news": [
         {
           "title": "Nvidia expects physical AI revenue to exceed $25 billion in fiscal 2027 - Crypto Briefing",
@@ -29,9 +29,9 @@
           "date": "Thu, 26 Nov 2026 21:04:41 GMT"
         },
         {
-          "title": "CoreWeave Default Risk Pricing Rises Above 70%: Will Credit Risk Drag Down Nvidia and AI Stocks? - TradingKey",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVWh4SUdUZHlPd2w3VkhhUXU2RTVURDM1TFFST2lfMDNzNUxYUmtjWklrUE5CNEdvXzRMTE05MEQtaW5QaGFoaTdrdHB2QjFOUHlvN0Qtb082Nk5VZGNDRE1PanVfeVpoanpEdGNtSmZpSWQzeFlwTTNzNUs4eW96TmJIRU9JUWNBMjJpZEtPQVNBdENkZDVBS1RvZG5HQkNpSzFBYV9lV3JKd0lkR0V4TnJkNzVUdWVIRzJIMEVlbDlYR0o1SkE?oc=5",
-          "date": "Thu, 26 Nov 2026 03:48:27 GMT"
+          "title": "Nvidia: Valuing The Jensen-Sized Void (NASDAQ:NVDA) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTDdJUkRKLThwWDRPY0Z4UW9LbE5xRnY2VVdUMWpFVGttRjl0RUFpd1dZYUVpN2tyaF96LVI5OUVybmNsUmdDVDBwaXVqSWl2VWhzQ3BKZ3JMTXViaXQxUkpBanRDVVBsQWZEMEk1TmVVbFhCdHBvR0VMa3NpbTJ5MDFhWk1qVGtaMzI3ejNsX2NQY09hTF9SbzNjVmNuRkUzWmczSw?oc=5",
+          "date": "Fri, 27 Nov 2026 15:40:43 GMT"
         },
         {
           "title": "Nvidia Stock Rally Puts US AI Chip Leaders Back On Investor Watchlists - Simply Wall St",
@@ -45,7 +45,7 @@
         }
       ],
       "status": "Do analizy",
-      "attention_score": 94,
+      "attention_score": 95,
       "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
       "investment_score": null,
       "fundamentals": {
@@ -67,27 +67,27 @@
         "net_income_period_end": "2026-01-25",
         "cash_flow_period_end": "2026-01-25",
         "capex_period_end": "2012-01-29",
-        "as_of": "2026-11-25T08:25:44.397670+00:00",
+        "as_of": "2026-11-29T07:19:09.834005+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1045810"
       },
       "price": {
-        "close_usd": 149.3,
-        "date": "2026-11-25",
+        "close_usd": 150.49,
+        "date": "2026-11-27",
         "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-27T08:21:44.935940+00:00"
+        "checked_at": "2026-11-29T07:19:24.555745+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 3598130000000,
+        "market_cap_usd": 3626809000000,
         "ps": null,
-        "pe": 29.97,
+        "pe": 30.21,
         "fcf_yield_pct": null,
         "share_date": "2026-08-21",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -103,9 +103,9 @@
           "date": "Fri, 27 Nov 2026 20:06:14 GMT"
         },
         {
-          "title": "Michael Burry Shares Stark Warning About AI Boom, as Nvidia, Oracle and Meta Face Surging Debt Insurance Costs - شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FMTk5dkp1UjFKS0RXSmc3TTM3MUJybTM1dVdGYXBiWjBMWnNTTjduajVSaEc4aVV0aXhxb1pNdmtDMTFoYzdiYmNZRk5RMGJ0d2ww?oc=5",
-          "date": "Fri, 27 Nov 2026 08:41:52 GMT"
+          "title": "Michael Burry Shares Stark Warning About AI Boom, as Nvidia, Oracle and Meta Face Surging Debt Insurance Costs - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX3JYcHUzcmxIX2dIQ1R2NE9qRTg4NmpZWVFmZTZMSjA3cE5IRU5QS08zNThlcUprU2IxUEF1amxhRU9qbDFNelJwN0ZQN01ZV0FOanRDR1BMcU94SmV5M3hvQTJYQVp4YVJIWDgxWnp3NUpvRWZNMGRLWk9ONkE1MzI0ckZNQXc4Q0tPckxYT1ZJcXVOcWJ3Z2s0Szh5a2c?oc=5",
+          "date": "Fri, 27 Nov 2026 06:31:00 GMT"
         },
         {
           "title": "Anthropic, Meta and Microsoft Join AI Data Center Talks in Japan - TradingView",
@@ -141,7 +141,7 @@
         "net_income_period_end": "2025-12-31",
         "cash_flow_period_end": "2025-12-31",
         "capex_period_end": "2025-12-31",
-        "as_of": "2026-11-28T19:57:30.283638+00:00",
+        "as_of": "2026-11-29T07:19:07.614906+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1326801"
       },
       "price": {
@@ -161,6 +161,75 @@
         "pe": null,
         "fcf_yield_pct": null,
         "share_date": null,
+        "price_date": "2026-11-27",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "sector": "AI platforms",
+      "mentions": 3,
+      "news": [
+        {
+          "title": "Google | History, Products, Services, & Alphabet - Britannica",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wU1BXOWt2dGpGcEctd3VSVElDeGhIRnNzblo3RzhObnZ0ejVOdkJvblJKTWI4TTRxbHF2dGtMQ1c5azRnZXVrX2QtNnVyYUxUMHJ5bXBn?oc=5",
+          "date": "Fri, 27 Nov 2026 19:46:00 GMT"
+        },
+        {
+          "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors - TradingKey",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEpPZzJXdWZGekJuTVJaclVjbm9oaUJZZ1U2aVJzenZyVU4yM081TzdQZUoxTXhydldqV0l4ZzItZzBCR3lkZm1hcFEtTFo1bmVvbnphdnAybUpKTDFRYlpuZUpNNjNjb0UzaUUwMmJtTjQ4X1lpeGotbzZtdjRkYzNvZGluN2ZSWWU4dXBySnZ0Umt2d0FDY0JKdUZLVjdZdXE4VHdDSWIwNmF5ZnFVUnV6YUZtXzA1dmxLMzVTTlYteTZQalhpZUdiN1BCX2prVTQ3SEthZW05RUpSajBYOFMyUQ?oc=5",
+          "date": "Fri, 27 Nov 2026 20:06:14 GMT"
+        },
+        {
+          "title": "Google funds Ohio grid upgrade for faster data centre power - ET Datacenters",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeXpiYV9hWHV3U0VQV2ZCd0pVN29VT0RWdXVIWV9vNDZQbTVrVDhtVGsxWVltZ2ZfTkY5N3d2UVc3Qmw4VnNzMlVQYWI1V1I5bDZNdDljbmdoZDJaVTdWYlBDdXdNSEFuWDVKQm1IQzMxMm1NVlN2aGF3bHVXRDY3Ry1kZUs5a1gtMmVrSHFORHduY2dNdm5xSUhzTUh5UGhweEhxSXFMSXdZVTNuNGJHcDhnMEtOU2RJbTF0ckJ5THBSMXVvWDFDZmVlM3lhSUNNRjU4MEtWNDFPRUxaNkFhZWpBZ0lrbkdX0gHuAUFVX3lxTE9GYkU1eGxEN21JRWxTbUhSZmtIelh1VTYyNE02YnpjWTJqU3N3UUo4bk9BN1A1eGhncElsUjhnd3B5Tmo3aXFITGk3T0szeEpYUG9KNEo5TVdlVXQ3YmZtTjVtcTdqV0hYRi1Fc1Iwb21Tc0hHNHoxY0dMekVjT2FyVmtjVUNlSU1vZnhDZlFtZVZFNFBWc2lMWUNXVElVYVE0Y2NiMWQ3ZFRkWElLdWVvclVkdHY5YlR0Z3BNUUVpbHBBbTJVbThnVGh5UWt6UHJlQnVwTlFTRlktaC1jYUdSSXBTWGFSTjNLMHo1eGc?oc=5",
+          "date": "Fri, 27 Nov 2026 07:53:51 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 53,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2024",
+        "revenue_usd": 350018000000,
+        "net_income_usd": 132170000000,
+        "revenue_growth_pct": 13.9,
+        "net_margin_pct": 37.8,
+        "operating_cash_flow_usd": 164713000000,
+        "free_cash_flow_usd": 73266000000,
+        "cash_usd": 30708000000,
+        "debt_usd": 48543000000,
+        "financial_health_score": 75,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 12088000000,
+        "shares_as_of": "2025-12-31",
+        "revenue_period_end": "2024-12-31",
+        "net_income_period_end": "2025-12-31",
+        "cash_flow_period_end": "2025-12-31",
+        "capex_period_end": "2025-12-31",
+        "as_of": "2026-11-28T19:57:36.576544+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1652044"
+      },
+      "price": {
+        "close_usd": 274.96,
+        "date": "2026-11-27",
+        "age_days": 1,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-11-28T19:57:47.950136+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 3323716480000,
+        "ps": null,
+        "pe": 25.15,
+        "fcf_yield_pct": 2.2,
+        "share_date": "2025-12-31",
         "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
@@ -214,23 +283,23 @@
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=789019"
       },
       "price": {
-        "close_usd": 489.93,
-        "date": "2026-11-25",
-        "age_days": 0,
+        "close_usd": 492.85,
+        "date": "2026-11-27",
+        "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-25T21:38:38.647653+00:00"
+        "checked_at": "2026-11-29T07:19:22.758449+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 3638315496861,
-        "ps": 10.96,
-        "pe": 27.2,
-        "fcf_yield_pct": 1.84,
+        "market_cap_usd": 3659999984953,
+        "ps": 11.03,
+        "pe": 27.36,
+        "fcf_yield_pct": 1.83,
         "share_date": "2026-10-22",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -299,70 +368,6 @@
       }
     },
     {
-      "ticker": "GOOGL",
-      "name": "Alphabet",
-      "sector": "AI platforms",
-      "mentions": 2,
-      "news": [
-        {
-          "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors - TradingKey",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNaEpPZzJXdWZGekJuTVJaclVjbm9oaUJZZ1U2aVJzenZyVU4yM081TzdQZUoxTXhydldqV0l4ZzItZzBCR3lkZm1hcFEtTFo1bmVvbnphdnAybUpKTDFRYlpuZUpNNjNjb0UzaUUwMmJtTjQ4X1lpeGotbzZtdjRkYzNvZGluN2ZSWWU4dXBySnZ0Umt2d0FDY0JKdUZLVjdZdXE4VHdDSWIwNmF5ZnFVUnV6YUZtXzA1dmxLMzVTTlYteTZQalhpZUdiN1BCX2prVTQ3SEthZW05RUpSajBYOFMyUQ?oc=5",
-          "date": "Fri, 27 Nov 2026 20:06:14 GMT"
-        },
-        {
-          "title": "Google funds Ohio grid upgrade for faster data centre power - ET Datacenters",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeXpiYV9hWHV3U0VQV2ZCd0pVN29VT0RWdXVIWV9vNDZQbTVrVDhtVGsxWVltZ2ZfTkY5N3d2UVc3Qmw4VnNzMlVQYWI1V1I5bDZNdDljbmdoZDJaVTdWYlBDdXdNSEFuWDVKQm1IQzMxMm1NVlN2aGF3bHVXRDY3Ry1kZUs5a1gtMmVrSHFORHduY2dNdm5xSUhzTUh5UGhweEhxSXFMSXdZVTNuNGJHcDhnMEtOU2RJbTF0ckJ5THBSMXVvWDFDZmVlM3lhSUNNRjU4MEtWNDFPRUxaNkFhZWpBZ0lrbkdX0gHuAUFVX3lxTE9GYkU1eGxEN21JRWxTbUhSZmtIelh1VTYyNE02YnpjWTJqU3N3UUo4bk9BN1A1eGhncElsUjhnd3B5Tmo3aXFITGk3T0szeEpYUG9KNEo5TVdlVXQ3YmZtTjVtcTdqV0hYRi1Fc1Iwb21Tc0hHNHoxY0dMekVjT2FyVmtjVUNlSU1vZnhDZlFtZVZFNFBWc2lMWUNXVElVYVE0Y2NiMWQ3ZFRkWElLdWVvclVkdHY5YlR0Z3BNUUVpbHBBbTJVbThnVGh5UWt6UHJlQnVwTlFTRlktaC1jYUdSSXBTWGFSTjNLMHo1eGc?oc=5",
-          "date": "Fri, 27 Nov 2026 07:53:51 GMT"
-        }
-      ],
-      "status": "Do analizy",
-      "attention_score": 39,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2024",
-        "revenue_usd": 350018000000,
-        "net_income_usd": 132170000000,
-        "revenue_growth_pct": 13.9,
-        "net_margin_pct": 37.8,
-        "operating_cash_flow_usd": 164713000000,
-        "free_cash_flow_usd": 73266000000,
-        "cash_usd": 30708000000,
-        "debt_usd": 48543000000,
-        "financial_health_score": 75,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 12088000000,
-        "shares_as_of": "2025-12-31",
-        "revenue_period_end": "2024-12-31",
-        "net_income_period_end": "2025-12-31",
-        "cash_flow_period_end": "2025-12-31",
-        "capex_period_end": "2025-12-31",
-        "as_of": "2026-11-28T19:57:36.576544+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1652044"
-      },
-      "price": {
-        "close_usd": 274.96,
-        "date": "2026-11-27",
-        "age_days": 1,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GOOGL?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-11-28T19:57:47.950136+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 3323716480000,
-        "ps": null,
-        "pe": 25.15,
-        "fcf_yield_pct": 2.2,
-        "share_date": "2025-12-31",
-        "price_date": "2026-11-27",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
       "ticker": "AMZN",
       "name": "Amazon",
       "sector": "AI cloud",
@@ -422,6 +427,65 @@
       }
     },
     {
+      "ticker": "ANET",
+      "name": "Arista Networks",
+      "sector": "AI networking",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "Arista Networks vs. Snowflake: Which Technology Stock Is a Better Buy for 2027? - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNakRabkVfY0xJTjdybHFRaXlaYnhyUDR6elVORkNCU3JLbmRVWGF3YXpTTFQxaUcyNFNFdGNYYW1sdDJIWlFEUHhETVlMSnVYckJkUDh0SGVRZDF6R0xHZ1VjdkFuLThYdnlQa3RCTlpjbW9FeDZfdFhDNDdMdmNuNllmWjZYYm9TWXhwbXNUWktQVWpxcWM2dERVYU55WWtpQlFpekdfdXEyWUJuZFU0LWpZQkpmVTk4SWlJd3hDZkNtR18yNldGbw?oc=5",
+          "date": "Sat, 28 Nov 2026 00:20:00 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 22,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2025",
+        "revenue_usd": 9005700000,
+        "net_income_usd": 3511400000,
+        "revenue_growth_pct": 28.6,
+        "net_margin_pct": 39.0,
+        "operating_cash_flow_usd": 4371900000,
+        "free_cash_flow_usd": 4356149000,
+        "cash_usd": 1963900000,
+        "debt_usd": 98793000,
+        "financial_health_score": 100,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 1263402335,
+        "shares_as_of": "2026-10-29",
+        "revenue_period_end": "2025-12-31",
+        "net_income_period_end": "2025-12-31",
+        "cash_flow_period_end": "2025-12-31",
+        "capex_period_end": "2019-12-31",
+        "as_of": "2026-11-28T19:57:34.408529+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1596532"
+      },
+      "price": {
+        "close_usd": 174.73,
+        "date": "2026-11-27",
+        "age_days": 1,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ANET?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-11-28T07:47:47.972753+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 220754289995,
+        "ps": 24.51,
+        "pe": 62.87,
+        "fcf_yield_pct": null,
+        "share_date": "2026-10-29",
+        "price_date": "2026-11-27",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
       "ticker": "AVGO",
       "name": "Broadcom",
       "sector": "AI infrastructure",
@@ -430,7 +494,7 @@
         {
           "title": "Broadcom: Sideways for Nearly Two Months After Earnings, Is Now a Buying Opportunity? - TradingKey",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5relA1QnNfRGxaRU1MUmxFc3gzRW42R0x5dVZNVXh3cjN1ODN3OGt0OG04Ym5NVXRiNExVX3RKbndIM3JqcHVVMGRMUTZvczc1Mkh4TFhNSDlEemQxMEp0X1ZDcDM4MGtPOTZoaDlJTlZXZw?oc=5",
-          "date": "Sat, 28 Nov 2026 04:07:32 GMT"
+          "date": "Sat, 28 Nov 2026 17:55:48 GMT"
         }
       ],
       "status": "Do analizy",
@@ -456,17 +520,17 @@
         "net_income_period_end": "2024-11-03",
         "cash_flow_period_end": "2025-11-02",
         "capex_period_end": "2025-11-02",
-        "as_of": "2026-11-28T19:57:31.660917+00:00",
+        "as_of": "2026-11-29T07:19:09.147946+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1730168"
       },
       "price": {
         "close_usd": 312.34,
         "date": "2026-11-27",
-        "age_days": 1,
+        "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-28T19:57:40.086515+00:00"
+        "checked_at": "2026-11-29T07:19:19.412089+00:00"
       },
       "valuation": {
         "status": "partial",
@@ -599,65 +663,6 @@
       }
     },
     {
-      "ticker": "KTOS",
-      "name": "Kratos Defense",
-      "sector": "Autonomous systems",
-      "mentions": 1,
-      "news": [
-        {
-          "title": "ONDS, AVAV, KTOS, RCAT, UMAC Stocks Rise Overnight: Pentagon Maps Out AI-Driven Defense Shift With Autonomous Warfare Command - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOajhhMkdFeHFBVFA0Vk1tRmdUVVRJY3k1ZWFycTdNNDNwOFYtOFEySElmamJMdjFMa1pFeXBEN0lYdWFaZ3RsS05qeEExVG95YWlFVzBYYURFZGJsRG9TNENfLUZZd2h3bmhueXMyaFJFRFd1MWs2ZmNmdS1adndnaGdvbFJUUkZ3VWt0UzlDaDh1ZjdKeXFwSEhWTElxX1VDUlNFWnlmYTlfUGY3aG05c1ExTWNWZE9ZcXZacTAzMXNGcGxIMzhuMDNGM1czS2VkNDBhOG0taGdHdkR3cGhMNHVRTW9iaHVlNHRJRWh4bFFTVllhQXhCZm9iUG8tSDkzVzlmLTMyZXAyT1FzcHdaQ0hn?oc=5",
-          "date": "Thu, 26 Nov 2026 17:18:19 GMT"
-        }
-      ],
-      "status": "Do analizy",
-      "attention_score": 22,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2025",
-        "revenue_usd": 1346800000,
-        "net_income_usd": 22000000,
-        "revenue_growth_pct": 18.5,
-        "net_margin_pct": 1.6,
-        "operating_cash_flow_usd": -42100000,
-        "free_cash_flow_usd": null,
-        "cash_usd": 560600000,
-        "debt_usd": 800000,
-        "financial_health_score": null,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 188273508,
-        "shares_as_of": "2026-10-30",
-        "revenue_period_end": "2025-12-28",
-        "net_income_period_end": "2025-12-28",
-        "cash_flow_period_end": "2025-12-28",
-        "capex_period_end": null,
-        "as_of": "2026-11-28T07:41:39.171853+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1069258"
-      },
-      "price": {
-        "close_usd": 30.39,
-        "date": "2026-11-27",
-        "age_days": 1,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KTOS?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-11-28T19:57:52.594324+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 5721631908,
-        "ps": 4.25,
-        "pe": 260.07,
-        "fcf_yield_pct": null,
-        "share_date": "2026-10-30",
-        "price_date": "2026-11-27",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
       "ticker": "MRVL",
       "name": "Marvell Technology",
       "sector": "AI networking",
@@ -696,23 +701,23 @@
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1835632"
       },
       "price": {
-        "close_usd": 130.93,
-        "date": "2026-11-25",
-        "age_days": 0,
+        "close_usd": 140.54,
+        "date": "2026-11-27",
+        "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MRVL?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-25T21:38:38.057573+00:00"
+        "checked_at": "2026-11-29T07:19:22.241395+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 114812517000,
-        "ps": 14.01,
-        "pe": 43.0,
-        "fcf_yield_pct": 1.22,
+        "market_cap_usd": 123239526000,
+        "ps": 15.04,
+        "pe": 46.16,
+        "fcf_yield_pct": 1.13,
         "share_date": "2026-08-21",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -723,9 +728,9 @@
       "mentions": 1,
       "news": [
         {
-          "title": "nVent Electric (NVT) Brings AI Data Center Cooling And Power Systems To SC26 - Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDZ2YjhaUm1jOF92V1NiWGwtVjhia1VDMTBGeXlKRXFuU0JfbGtBVVBzWm5xMVk3TE00ZjhxUnBWemVsX2VlcVhTUjFra1FmZ3N6VFdPcWUtblMyY3R3dGhSaFBNbHZQYm1fT0NVSWtYNVZXWjc5enNwZTcwTlRwSkw0U1FHQlRwN19tWmZ4LVpQNWMwaWpV?oc=5",
-          "date": "Thu, 26 Nov 2026 17:13:31 GMT"
+          "title": "nVent Electric plc (NVT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KbG9CbmdfeHJfSHcycmYtRkhXV3dZNmlmTWJPWERubjJ4TlQxb3VrWS1NTXNVUkc0a1lFdVJIakFkcGdHczBxODhwaHB3VkM4?oc=5",
+          "date": "Fri, 27 Nov 2026 16:08:26 GMT"
         }
       ],
       "status": "Do analizy",
@@ -751,86 +756,86 @@
         "net_income_period_end": "2025-12-31",
         "cash_flow_period_end": "2025-12-31",
         "capex_period_end": "2025-12-31",
-        "as_of": "2026-11-25T08:25:44.820738+00:00",
+        "as_of": "2026-11-29T07:19:10.704464+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1720635"
       },
       "price": {
-        "close_usd": 103.71,
-        "date": "2026-11-25",
+        "close_usd": 107.47,
+        "date": "2026-11-27",
         "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVT?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-27T08:21:45.422618+00:00"
+        "checked_at": "2026-11-29T07:19:25.060694+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 16759334803,
-        "ps": 4.3,
-        "pe": 23.6,
-        "fcf_yield_pct": 2.22,
+        "market_cap_usd": 17366943508,
+        "ps": 4.46,
+        "pe": 24.45,
+        "fcf_yield_pct": 2.14,
         "share_date": "2026-09-30",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
     {
-      "ticker": "ONDS",
-      "name": "Ondas Holdings",
-      "sector": "Drones",
+      "ticker": "PATH",
+      "name": "UiPath",
+      "sector": "Automation",
       "mentions": 1,
       "news": [
         {
-          "title": "ONDS, AVAV, KTOS, RCAT, UMAC Stocks Rise Overnight: Pentagon Maps Out AI-Driven Defense Shift With Autonomous Warfare Command - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOajhhMkdFeHFBVFA0Vk1tRmdUVVRJY3k1ZWFycTdNNDNwOFYtOFEySElmamJMdjFMa1pFeXBEN0lYdWFaZ3RsS05qeEExVG95YWlFVzBYYURFZGJsRG9TNENfLUZZd2h3bmhueXMyaFJFRFd1MWs2ZmNmdS1adndnaGdvbFJUUkZ3VWt0UzlDaDh1ZjdKeXFwSEhWTElxX1VDUlNFWnlmYTlfUGY3aG05c1ExTWNWZE9ZcXZacTAzMXNGcGxIMzhuMDNGM1czS2VkNDBhOG0taGdHdkR3cGhMNHVRTW9iaHVlNHRJRWh4bFFTVllhQXhCZm9iUG8tSDkzVzlmLTMyZXAyT1FzcHdaQ0hn?oc=5",
-          "date": "Thu, 26 Nov 2026 17:18:19 GMT"
+          "title": "Docusign vs. UiPath: Which Technology Stock Is a Better Buy for 2027? - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWGQwYU5oNUN2RU5rV295ZTctY2ZXX0lROHhxNXFNS0dFaC1EQmE5eUk3NTI4ZHRPczV2WlJhZUlnbmhRNEF0TnBkOUFMMWQ2ZzREcTUzTEhDbHNUcmVlZWZfZnlVU1FNTHVVc1Z3ckxFRTdZcFNLVTVodmFuWl9KUHhjTFZ0eHhGNTc3MTd0STRwc2k1eHRVNDBGQ3lrUTl1dFpIWVVRUTlSTVl6bnBfTjBOMmozaUYwX29KMk94SzdfalNGZzJpY3k2VEczSFJJN1VaYjE5OUUzRjFzZXVhVGlNVmg1TGl6?oc=5",
+          "date": "Sat, 28 Nov 2026 20:05:54 GMT"
         }
       ],
       "status": "Do analizy",
       "attention_score": 22,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "valuation_status": "Brak wystarczających danych do wyceny",
       "investment_score": null,
       "fundamentals": {
         "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2025",
-        "revenue_usd": 50731000,
-        "net_income_usd": -132235000,
-        "revenue_growth_pct": 605.3,
-        "net_margin_pct": -260.7,
-        "operating_cash_flow_usd": -38746000,
-        "free_cash_flow_usd": -40780000,
-        "cash_usd": 550744000,
-        "debt_usd": 300000,
-        "financial_health_score": 25,
+        "fiscal_year": "2026",
+        "revenue_usd": 1610572000,
+        "net_income_usd": 282330000,
+        "revenue_growth_pct": 12.7,
+        "net_margin_pct": 17.5,
+        "operating_cash_flow_usd": 371208000,
+        "free_cash_flow_usd": 352160000,
+        "cash_usd": 871157000,
+        "debt_usd": null,
+        "financial_health_score": 75,
         "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 570552341,
-        "shares_as_of": "2026-08-11",
-        "revenue_period_end": "2025-12-31",
-        "net_income_period_end": "2025-12-31",
-        "cash_flow_period_end": "2025-12-31",
-        "capex_period_end": "2025-12-31",
-        "as_of": "2026-11-25T08:25:45.362706+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1646188"
+        "shares_outstanding": null,
+        "shares_as_of": null,
+        "revenue_period_end": "2026-01-31",
+        "net_income_period_end": "2026-01-31",
+        "cash_flow_period_end": "2026-01-31",
+        "capex_period_end": "2026-01-31",
+        "as_of": "2026-11-29T07:19:08.343759+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1734722"
       },
       "price": {
-        "close_usd": 3.9,
-        "date": "2026-11-25",
+        "close_usd": 12.65,
+        "date": "2026-11-27",
         "age_days": 2,
         "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ONDS?interval=1d&range=15d",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PATH?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-27T08:21:45.871297+00:00"
+        "checked_at": "2026-11-29T07:19:27.289643+00:00"
       },
       "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 2225154130,
-        "ps": 43.86,
+        "status": "unavailable",
+        "reason": "float() argument must be a string or a real number, not 'NoneType'",
+        "market_cap_usd": null,
+        "ps": null,
         "pe": null,
-        "fcf_yield_pct": -1.83,
-        "share_date": "2026-08-11",
-        "price_date": "2026-11-25",
+        "fcf_yield_pct": null,
+        "share_date": null,
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -869,27 +874,27 @@
         "net_income_period_end": "2025-12-31",
         "cash_flow_period_end": "2025-12-31",
         "capex_period_end": "2025-12-31",
-        "as_of": "2026-11-25T08:25:47.432585+00:00",
+        "as_of": "2026-11-29T07:19:14.119961+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1321655"
       },
       "price": {
-        "close_usd": 163.59,
-        "date": "2026-11-25",
+        "close_usd": 172.17,
+        "date": "2026-11-27",
         "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PLTR?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-27T08:21:48.490178+00:00"
+        "checked_at": "2026-11-29T07:19:28.300461+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 391175099280,
-        "ps": 87.4,
-        "pe": 240.72,
-        "fcf_yield_pct": 0.54,
+        "market_cap_usd": 411691526640,
+        "ps": 91.99,
+        "pe": 253.34,
+        "fcf_yield_pct": 0.51,
         "share_date": "2025-12-31",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -928,86 +933,27 @@
         "net_income_period_end": "2026-09-27",
         "cash_flow_period_end": "2026-09-27",
         "capex_period_end": null,
-        "as_of": "2026-11-25T21:38:19.884298+00:00",
+        "as_of": "2026-11-29T07:19:15.666574+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=804328"
       },
       "price": {
-        "close_usd": 168.66,
-        "date": "2026-11-25",
+        "close_usd": 179.27,
+        "date": "2026-11-27",
         "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/QCOM?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-27T08:21:49.736198+00:00"
+        "checked_at": "2026-11-29T07:19:29.368149+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 180466200000,
-        "ps": 4.19,
-        "pe": 13.24,
+        "market_cap_usd": 191818900000,
+        "ps": 4.45,
+        "pe": 14.08,
         "fcf_yield_pct": null,
         "share_date": "2026-11-02",
-        "price_date": "2026-11-25",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "RCAT",
-      "name": "Red Cat Holdings",
-      "sector": "Drones",
-      "mentions": 1,
-      "news": [
-        {
-          "title": "ONDS, AVAV, KTOS, RCAT, UMAC Stocks Rise Overnight: Pentagon Maps Out AI-Driven Defense Shift With Autonomous Warfare Command - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOajhhMkdFeHFBVFA0Vk1tRmdUVVRJY3k1ZWFycTdNNDNwOFYtOFEySElmamJMdjFMa1pFeXBEN0lYdWFaZ3RsS05qeEExVG95YWlFVzBYYURFZGJsRG9TNENfLUZZd2h3bmhueXMyaFJFRFd1MWs2ZmNmdS1adndnaGdvbFJUUkZ3VWt0UzlDaDh1ZjdKeXFwSEhWTElxX1VDUlNFWnlmYTlfUGY3aG05c1ExTWNWZE9ZcXZacTAzMXNGcGxIMzhuMDNGM1czS2VkNDBhOG0taGdHdkR3cGhMNHVRTW9iaHVlNHRJRWh4bFFTVllhQXhCZm9iUG8tSDkzVzlmLTMyZXAyT1FzcHdaQ0hn?oc=5",
-          "date": "Thu, 26 Nov 2026 17:18:19 GMT"
-        }
-      ],
-      "status": "Do analizy",
-      "attention_score": 22,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2025",
-        "revenue_usd": 40729000,
-        "net_income_usd": -72075000,
-        "revenue_growth_pct": 128.4,
-        "net_margin_pct": -177.0,
-        "operating_cash_flow_usd": -29199420,
-        "free_cash_flow_usd": -29199420,
-        "cash_usd": 5787,
-        "debt_usd": 401569,
-        "financial_health_score": 25,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 152956952,
-        "shares_as_of": "2026-11-12",
-        "revenue_period_end": "2025-12-31",
-        "net_income_period_end": "2025-12-31",
-        "cash_flow_period_end": "2023-04-30",
-        "capex_period_end": "2015-12-31",
-        "as_of": "2026-11-25T21:38:20.356264+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=748268"
-      },
-      "price": {
-        "close_usd": 1.76,
-        "date": "2026-11-25",
-        "age_days": 2,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RCAT?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-11-27T08:21:50.187166+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 269204236,
-        "ps": 6.61,
-        "pe": null,
-        "fcf_yield_pct": null,
-        "share_date": "2026-11-12",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -1046,17 +992,17 @@
         "net_income_period_end": "2025-09-30",
         "cash_flow_period_end": "2025-09-30",
         "capex_period_end": "2025-09-30",
-        "as_of": "2026-11-25T21:38:21.753587+00:00",
+        "as_of": "2026-11-29T07:19:17.662409+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1963685"
       },
       "price": {
-        "close_usd": 0.589,
-        "date": "2026-11-25",
+        "close_usd": 0.651,
+        "date": "2026-11-27",
         "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RR?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-27T08:21:51.243472+00:00"
+        "checked_at": "2026-11-29T07:19:30.959162+00:00"
       },
       "valuation": {
         "status": "unavailable",
@@ -1066,7 +1012,7 @@
         "pe": null,
         "fcf_yield_pct": null,
         "share_date": "2024-02-14",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -1077,9 +1023,9 @@
       "mentions": 1,
       "news": [
         {
-          "title": "New York Restricts AI Toys as Snowflake Gains Investor Attention - Limapagi",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JM3JsQTFPX2N4MHJoTVFVeVQyMHVIOTE3WmJuUEhqNFVwMG1fOWtPaFhtNFF5RnpvMEQyeDlPdTQyQ3dhYXdkOFdDWFItalh1VU12VmJFSVVvcm8ta0w0OWpyRC13cnVtMlRVdWRJLUpFemM?oc=5",
-          "date": "Wed, 25 Nov 2026 21:09:00 GMT"
+          "title": "Arista Networks vs. Snowflake: Which Technology Stock Is a Better Buy for 2027? - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNakRabkVfY0xJTjdybHFRaXlaYnhyUDR6elVORkNCU3JLbmRVWGF3YXpTTFQxaUcyNFNFdGNYYW1sdDJIWlFEUHhETVlMSnVYckJkUDh0SGVRZDF6R0xHZ1VjdkFuLThYdnlQa3RCTlpjbW9FeDZfdFhDNDdMdmNuNllmWjZYYm9TWXhwbXNUWktQVWpxcWM2dERVYU55WWtpQlFpekdfdXEyWUJuZFU0LWpZQkpmVTk4SWlJd3hDZkNtR18yNldGbw?oc=5",
+          "date": "Sat, 28 Nov 2026 00:20:00 GMT"
         }
       ],
       "status": "Do analizy",
@@ -1130,61 +1076,61 @@
       }
     },
     {
-      "ticker": "TSM",
-      "name": "Taiwan Semiconductor",
-      "sector": "Semiconductors",
+      "ticker": "SYM",
+      "name": "Symbotic",
+      "sector": "Warehouse robotics",
       "mentions": 1,
       "news": [
         {
-          "title": "AI chip boom widens gap between Samsung and TSMC, as Samsung bets on new strategy - 머니투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HN1RGNFVsT1FzelZxdlc0RDdaRlZoMTc1b24xTGVaT1A2bnlVakwxR1U0YUVqalVEOERhVTFQTjJKVmR1RFR2a3VWUGEwczVGd3k5ZDBjOF9JWExHWXNfcV9PUlg4WjNiRFg0eEJTNmo?oc=5",
-          "date": "Thu, 26 Nov 2026 20:50:00 GMT"
+          "title": "Rick Cohen - Chairman & CEO, Symbotic - yespress.io",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5tSGFpQWNrNHJYLVJYSDhNSWF6dWxEMzc4bGVndHNvTUFYdGJsNDN2M0FtdUJQVk9ULXpCUDdXcmdtaFUw?oc=5",
+          "date": "Sat, 28 Nov 2026 11:54:52 GMT"
         }
       ],
       "status": "Do analizy",
       "attention_score": 22,
-      "valuation_status": "Brak wystarczających danych do wyceny",
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
       "investment_score": null,
       "fundamentals": {
         "source": "SEC EDGAR XBRL",
-        "fiscal_year": null,
-        "revenue_usd": null,
-        "net_income_usd": null,
-        "revenue_growth_pct": null,
-        "net_margin_pct": null,
-        "operating_cash_flow_usd": null,
-        "free_cash_flow_usd": null,
-        "cash_usd": null,
+        "fiscal_year": "2026",
+        "revenue_usd": 2804909000,
+        "net_income_usd": 27572000,
+        "revenue_growth_pct": 24.8,
+        "net_margin_pct": 1.0,
+        "operating_cash_flow_usd": 680166000,
+        "free_cash_flow_usd": 637929000,
+        "cash_usd": 2025133000,
         "debt_usd": null,
-        "financial_health_score": null,
+        "financial_health_score": 75,
         "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 25932524521,
-        "shares_as_of": "2025-12-31",
-        "revenue_period_end": null,
-        "net_income_period_end": null,
-        "cash_flow_period_end": null,
-        "capex_period_end": null,
-        "as_of": "2026-11-25T21:38:25.326349+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1046179"
+        "shares_outstanding": 604999625,
+        "shares_as_of": "2026-09-26",
+        "revenue_period_end": "2026-09-26",
+        "net_income_period_end": "2026-09-26",
+        "cash_flow_period_end": "2026-09-26",
+        "capex_period_end": "2024-09-28",
+        "as_of": "2026-11-25T21:38:24.257802+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1837240"
       },
       "price": {
-        "close_usd": 353.34,
-        "date": "2026-11-27",
-        "age_days": 1,
+        "close_usd": 38.02,
+        "date": "2026-11-25",
+        "age_days": 2,
         "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?interval=1d&range=15d",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SYM?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-28T07:44:09.350515+00:00"
+        "checked_at": "2026-11-27T08:21:54.633036+00:00"
       },
       "valuation": {
-        "status": "unavailable",
-        "reason": "ADR/foreign share-unit ambiguity",
-        "market_cap_usd": null,
-        "ps": null,
-        "pe": null,
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 23002085742,
+        "ps": 8.2,
+        "pe": 834.26,
         "fcf_yield_pct": null,
-        "share_date": "2025-12-31",
-        "price_date": "2026-11-27",
+        "share_date": "2026-09-26",
+        "price_date": "2026-11-25",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -1195,9 +1141,9 @@
       "mentions": 1,
       "news": [
         {
-          "title": "Vertiv Holdings Co (NYSE:VRT) - Stock Analysis - Simply Wall St",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51a0NKWVdfUHBqeG9pT2RPOTQ1UVU4UWZnSVhKVlhIRFZvTjRPcGZHYWhkbDloQ3V5NDNrdUVMeU5XbnBSX3Ixb0hZZ3pVZFFXQTdOdTgyTmQ4aG9pZ0pFSElTSU1xazM4Um96TElfRmpaTUExdTdsd0ZvVzRqdw?oc=5",
-          "date": "Thu, 26 Nov 2026 08:00:00 GMT"
+          "title": "Vertiv Holdings Co (VRT) stock price, news, quote and history - Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91emsxS0pQN1BHS3VLbEprTDNuT1NTWHhKWmJHcm5Jb1VRV3JGRlNKTnU1MWlsMG1vV2p2MzJmSEZ4dnpIbGF5YmNzQmszVF9F?oc=5",
+          "date": "Fri, 27 Nov 2026 04:58:23 GMT"
         }
       ],
       "status": "Do analizy",
@@ -1532,59 +1478,6 @@
         "pe": 160.62,
         "fcf_yield_pct": 0.97,
         "share_date": "2026-10-28",
-        "price_date": "2026-11-27",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "ANET",
-      "name": "Arista Networks",
-      "sector": "AI networking",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2025",
-        "revenue_usd": 9005700000,
-        "net_income_usd": 3511400000,
-        "revenue_growth_pct": 28.6,
-        "net_margin_pct": 39.0,
-        "operating_cash_flow_usd": 4371900000,
-        "free_cash_flow_usd": 4356149000,
-        "cash_usd": 1963900000,
-        "debt_usd": 98793000,
-        "financial_health_score": 100,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 1263402335,
-        "shares_as_of": "2026-10-29",
-        "revenue_period_end": "2025-12-31",
-        "net_income_period_end": "2025-12-31",
-        "cash_flow_period_end": "2025-12-31",
-        "capex_period_end": "2019-12-31",
-        "as_of": "2026-11-28T19:57:34.408529+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1596532"
-      },
-      "price": {
-        "close_usd": 174.73,
-        "date": "2026-11-27",
-        "age_days": 1,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ANET?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-11-28T07:47:47.972753+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 220754289995,
-        "ps": 24.51,
-        "pe": 62.87,
-        "fcf_yield_pct": null,
-        "share_date": "2026-10-29",
         "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
@@ -2600,6 +2493,59 @@
       }
     },
     {
+      "ticker": "KTOS",
+      "name": "Kratos Defense",
+      "sector": "Autonomous systems",
+      "mentions": 0,
+      "news": [],
+      "status": "Obserwacja",
+      "attention_score": 0,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2025",
+        "revenue_usd": 1346800000,
+        "net_income_usd": 22000000,
+        "revenue_growth_pct": 18.5,
+        "net_margin_pct": 1.6,
+        "operating_cash_flow_usd": -42100000,
+        "free_cash_flow_usd": null,
+        "cash_usd": 560600000,
+        "debt_usd": 800000,
+        "financial_health_score": null,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 188273508,
+        "shares_as_of": "2026-10-30",
+        "revenue_period_end": "2025-12-28",
+        "net_income_period_end": "2025-12-28",
+        "cash_flow_period_end": "2025-12-28",
+        "capex_period_end": null,
+        "as_of": "2026-11-28T07:41:39.171853+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1069258"
+      },
+      "price": {
+        "close_usd": 30.39,
+        "date": "2026-11-27",
+        "age_days": 1,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/KTOS?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-11-28T19:57:52.594324+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 5721631908,
+        "ps": 4.25,
+        "pe": 260.07,
+        "fcf_yield_pct": null,
+        "share_date": "2026-10-30",
+        "price_date": "2026-11-27",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
       "ticker": "KUKAF",
       "name": "KUKA",
       "sector": "Industrial robotics",
@@ -2847,23 +2793,23 @@
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1280452"
       },
       "price": {
-        "close_usd": 1194.63,
-        "date": "2026-11-25",
-        "age_days": 0,
+        "close_usd": 1265.02,
+        "date": "2026-11-27",
+        "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MPWR?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-25T21:38:37.497724+00:00"
+        "checked_at": "2026-11-29T07:19:21.710802+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 58259715840,
-        "ps": 20.88,
-        "pe": 93.74,
-        "fcf_yield_pct": 1.14,
+        "market_cap_usd": 61692495360,
+        "ps": 22.11,
+        "pe": 99.27,
+        "fcf_yield_pct": 1.08,
         "share_date": "2026-10-27",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -2900,23 +2846,23 @@
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=723125"
       },
       "price": {
-        "close_usd": 601.25,
-        "date": "2026-11-25",
-        "age_days": 0,
+        "close_usd": 646.95,
+        "date": "2026-11-27",
+        "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-25T21:38:39.153081+00:00"
+        "checked_at": "2026-11-29T07:19:23.442814+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 680268206215,
-        "ps": 5.11,
-        "pe": 8.01,
-        "fcf_yield_pct": 8.67,
+        "market_cap_usd": 731974247003,
+        "ps": 5.5,
+        "pe": 8.61,
+        "fcf_yield_pct": 8.06,
         "share_date": "2026-10-02",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -2953,23 +2899,76 @@
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1373715"
       },
       "price": {
-        "close_usd": 92.16,
-        "date": "2026-11-25",
+        "close_usd": 92.8,
+        "date": "2026-11-27",
         "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NOW?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-27T08:21:44.371959+00:00"
+        "checked_at": "2026-11-29T07:19:23.954998+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 95662080000,
-        "ps": 7.2,
-        "pe": 54.73,
-        "fcf_yield_pct": 4.78,
+        "market_cap_usd": 96326400000,
+        "ps": 7.25,
+        "pe": 55.11,
+        "fcf_yield_pct": 4.75,
         "share_date": "2026-09-30",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "ONDS",
+      "name": "Ondas Holdings",
+      "sector": "Drones",
+      "mentions": 0,
+      "news": [],
+      "status": "Obserwacja",
+      "attention_score": 0,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2025",
+        "revenue_usd": 50731000,
+        "net_income_usd": -132235000,
+        "revenue_growth_pct": 605.3,
+        "net_margin_pct": -260.7,
+        "operating_cash_flow_usd": -38746000,
+        "free_cash_flow_usd": -40780000,
+        "cash_usd": 550744000,
+        "debt_usd": 300000,
+        "financial_health_score": 25,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 570552341,
+        "shares_as_of": "2026-08-11",
+        "revenue_period_end": "2025-12-31",
+        "net_income_period_end": "2025-12-31",
+        "cash_flow_period_end": "2025-12-31",
+        "capex_period_end": "2025-12-31",
+        "as_of": "2026-11-29T07:19:11.375437+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1646188"
+      },
+      "price": {
+        "close_usd": 4.1,
+        "date": "2026-11-27",
+        "age_days": 2,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ONDS?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-11-29T07:19:25.707048+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 2339264598,
+        "ps": 46.11,
+        "pe": null,
+        "fcf_yield_pct": -1.74,
+        "share_date": "2026-08-11",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3002,27 +3001,27 @@
         "net_income_period_end": "2026-01-03",
         "cash_flow_period_end": "2026-01-03",
         "capex_period_end": "2026-01-03",
-        "as_of": "2026-11-25T08:25:46.013797+00:00",
+        "as_of": "2026-11-29T07:19:12.068668+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=704532"
       },
       "price": {
-        "close_usd": 172.15,
-        "date": "2026-11-25",
+        "close_usd": 178.42,
+        "date": "2026-11-27",
         "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ONTO?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-27T08:21:46.414033+00:00"
+        "checked_at": "2026-11-29T07:19:26.213073+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 8449866893,
-        "ps": 8.41,
-        "pe": 61.79,
-        "fcf_yield_pct": 3.55,
+        "market_cap_usd": 8757625623,
+        "ps": 8.71,
+        "pe": 64.04,
+        "fcf_yield_pct": 3.42,
         "share_date": "2026-10-30",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3055,80 +3054,27 @@
         "net_income_period_end": "2025-12-31",
         "cash_flow_period_end": "2025-12-31",
         "capex_period_end": "2025-12-31",
-        "as_of": "2026-11-25T08:25:46.455350+00:00",
+        "as_of": "2026-11-29T07:19:12.796065+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1816581"
       },
       "price": {
-        "close_usd": 25.77,
-        "date": "2026-11-25",
+        "close_usd": 28.23,
+        "date": "2026-11-27",
         "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/OUST?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-27T08:21:46.962803+00:00"
+        "checked_at": "2026-11-29T07:19:26.749698+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 1881137045,
-        "ps": 11.11,
+        "market_cap_usd": 2060710081,
+        "ps": 12.17,
         "pe": null,
-        "fcf_yield_pct": -3.45,
+        "fcf_yield_pct": -3.15,
         "share_date": "2026-10-30",
-        "price_date": "2026-11-25",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "PATH",
-      "name": "UiPath",
-      "sector": "Automation",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Brak wystarczających danych do wyceny",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2026",
-        "revenue_usd": 1610572000,
-        "net_income_usd": 282330000,
-        "revenue_growth_pct": 12.7,
-        "net_margin_pct": 17.5,
-        "operating_cash_flow_usd": 371208000,
-        "free_cash_flow_usd": 352160000,
-        "cash_usd": 871157000,
-        "debt_usd": null,
-        "financial_health_score": 75,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": null,
-        "shares_as_of": null,
-        "revenue_period_end": "2026-01-31",
-        "net_income_period_end": "2026-01-31",
-        "cash_flow_period_end": "2026-01-31",
-        "capex_period_end": "2026-01-31",
-        "as_of": "2026-11-28T19:57:31.019934+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1734722"
-      },
-      "price": {
-        "close_usd": 12.42,
-        "date": "2026-11-25",
-        "age_days": 2,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PATH?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-11-27T08:21:47.586469+00:00"
-      },
-      "valuation": {
-        "status": "unavailable",
-        "reason": "float() argument must be a string or a real number, not 'NoneType'",
-        "market_cap_usd": null,
-        "ps": null,
-        "pe": null,
-        "fcf_yield_pct": null,
-        "share_date": null,
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3161,27 +3107,27 @@
         "net_income_period_end": "2025-12-31",
         "cash_flow_period_end": "2025-12-31",
         "capex_period_end": "2025-12-31",
-        "as_of": "2026-11-25T08:25:46.885209+00:00",
+        "as_of": "2026-11-29T07:19:13.408422+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1826681"
       },
       "price": {
-        "close_usd": 2.5,
-        "date": "2026-11-25",
+        "close_usd": 2.61,
+        "date": "2026-11-27",
         "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PDYN?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-27T08:21:48.037765+00:00"
+        "checked_at": "2026-11-29T07:19:27.796849+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 128452792,
-        "ps": 24.49,
-        "pe": 12.8,
-        "fcf_yield_pct": -22.07,
+        "market_cap_usd": 134104715,
+        "ps": 25.56,
+        "pe": 13.36,
+        "fcf_yield_pct": -21.14,
         "share_date": "2026-10-28",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3214,27 +3160,80 @@
         "net_income_period_end": "2025-12-31",
         "cash_flow_period_end": "2025-12-31",
         "capex_period_end": "2025-12-31",
-        "as_of": "2026-11-25T21:38:19.309191+00:00",
+        "as_of": "2026-11-29T07:19:14.901365+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1050915"
       },
       "price": {
-        "close_usd": 565.47,
-        "date": "2026-11-25",
+        "close_usd": 580.6,
+        "date": "2026-11-27",
         "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PWR?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-27T08:21:49.096201+00:00"
+        "checked_at": "2026-11-29T07:19:28.805336+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 85203405183,
-        "ps": 2.99,
-        "pe": 82.85,
-        "fcf_yield_pct": 1.9,
+        "market_cap_usd": 87483150387,
+        "ps": 3.07,
+        "pe": 85.07,
+        "fcf_yield_pct": 1.85,
         "share_date": "2026-10-26",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "RCAT",
+      "name": "Red Cat Holdings",
+      "sector": "Drones",
+      "mentions": 0,
+      "news": [],
+      "status": "Obserwacja",
+      "attention_score": 0,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2025",
+        "revenue_usd": 40729000,
+        "net_income_usd": -72075000,
+        "revenue_growth_pct": 128.4,
+        "net_margin_pct": -177.0,
+        "operating_cash_flow_usd": -29199420,
+        "free_cash_flow_usd": -29199420,
+        "cash_usd": 5787,
+        "debt_usd": 401569,
+        "financial_health_score": 25,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 152956952,
+        "shares_as_of": "2026-11-12",
+        "revenue_period_end": "2025-12-31",
+        "net_income_period_end": "2025-12-31",
+        "cash_flow_period_end": "2023-04-30",
+        "capex_period_end": "2015-12-31",
+        "as_of": "2026-11-29T07:19:16.402159+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=748268"
+      },
+      "price": {
+        "close_usd": 1.88,
+        "date": "2026-11-27",
+        "age_days": 2,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RCAT?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-11-29T07:19:29.878034+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 287559070,
+        "ps": 7.06,
+        "pe": null,
+        "fcf_yield_pct": null,
+        "share_date": "2026-11-12",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3267,27 +3266,27 @@
         "net_income_period_end": "2026-09-30",
         "cash_flow_period_end": "2026-09-30",
         "capex_period_end": "2026-09-30",
-        "as_of": "2026-11-25T21:38:20.862170+00:00",
+        "as_of": "2026-11-29T07:19:17.022199+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1024478"
       },
       "price": {
-        "close_usd": 384.91,
-        "date": "2026-11-25",
+        "close_usd": 394.25,
+        "date": "2026-11-27",
         "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ROK?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-27T08:21:50.658373+00:00"
+        "checked_at": "2026-11-29T07:19:30.417222+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 42247210824,
-        "ps": 4.7,
-        "pe": 29.98,
-        "fcf_yield_pct": 4.03,
+        "market_cap_usd": 43272356830,
+        "ps": 4.81,
+        "pe": 30.71,
+        "fcf_yield_pct": 3.93,
         "share_date": "2026-10-31",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3320,27 +3319,27 @@
         "net_income_period_end": "2025-12-31",
         "cash_flow_period_end": "2025-12-31",
         "capex_period_end": "2025-12-31",
-        "as_of": "2026-11-25T21:38:22.258923+00:00",
+        "as_of": "2026-11-29T07:19:18.274517+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1832483"
       },
       "price": {
-        "close_usd": 2.29,
-        "date": "2026-11-25",
+        "close_usd": 2.45,
+        "date": "2026-11-27",
         "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SERV?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-27T08:21:51.843502+00:00"
+        "checked_at": "2026-11-29T07:19:31.464655+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 201256082,
-        "ps": 75.92,
+        "market_cap_usd": 215317642,
+        "ps": 81.22,
         "pe": null,
-        "fcf_yield_pct": -58.42,
+        "fcf_yield_pct": -54.61,
         "share_date": "2026-11-03",
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3356,13 +3355,13 @@
       "investment_score": null,
       "fundamentals": null,
       "price": {
-        "close_usd": 138.41,
-        "date": "2026-11-25",
+        "close_usd": 139.08,
+        "date": "2026-11-27",
         "age_days": 2,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SIEGY?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-11-27T08:21:52.444259+00:00"
+        "checked_at": "2026-11-29T07:19:31.991535+00:00"
       },
       "valuation": {
         "status": "unavailable",
@@ -3372,7 +3371,7 @@
         "pe": null,
         "fcf_yield_pct": null,
         "share_date": null,
-        "price_date": "2026-11-25",
+        "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3483,59 +3482,6 @@
       }
     },
     {
-      "ticker": "SYM",
-      "name": "Symbotic",
-      "sector": "Warehouse robotics",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2026",
-        "revenue_usd": 2804909000,
-        "net_income_usd": 27572000,
-        "revenue_growth_pct": 24.8,
-        "net_margin_pct": 1.0,
-        "operating_cash_flow_usd": 680166000,
-        "free_cash_flow_usd": 637929000,
-        "cash_usd": 2025133000,
-        "debt_usd": null,
-        "financial_health_score": 75,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 604999625,
-        "shares_as_of": "2026-09-26",
-        "revenue_period_end": "2026-09-26",
-        "net_income_period_end": "2026-09-26",
-        "cash_flow_period_end": "2026-09-26",
-        "capex_period_end": "2024-09-28",
-        "as_of": "2026-11-25T21:38:24.257802+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1837240"
-      },
-      "price": {
-        "close_usd": 38.02,
-        "date": "2026-11-25",
-        "age_days": 2,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SYM?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-11-27T08:21:54.633036+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 23002085742,
-        "ps": 8.2,
-        "pe": 834.26,
-        "fcf_yield_pct": null,
-        "share_date": "2026-09-26",
-        "price_date": "2026-11-25",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
       "ticker": "TER",
       "name": "Teradyne",
       "sector": "Industrial robotics",
@@ -3584,6 +3530,59 @@
         "pe": 62.83,
         "fcf_yield_pct": 1.29,
         "share_date": "2026-10-26",
+        "price_date": "2026-11-27",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "TSM",
+      "name": "Taiwan Semiconductor",
+      "sector": "Semiconductors",
+      "mentions": 0,
+      "news": [],
+      "status": "Obserwacja",
+      "attention_score": 0,
+      "valuation_status": "Brak wystarczających danych do wyceny",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": null,
+        "revenue_usd": null,
+        "net_income_usd": null,
+        "revenue_growth_pct": null,
+        "net_margin_pct": null,
+        "operating_cash_flow_usd": null,
+        "free_cash_flow_usd": null,
+        "cash_usd": null,
+        "debt_usd": null,
+        "financial_health_score": null,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 25932524521,
+        "shares_as_of": "2025-12-31",
+        "revenue_period_end": null,
+        "net_income_period_end": null,
+        "cash_flow_period_end": null,
+        "capex_period_end": null,
+        "as_of": "2026-11-25T21:38:25.326349+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1046179"
+      },
+      "price": {
+        "close_usd": 353.34,
+        "date": "2026-11-27",
+        "age_days": 1,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-11-28T07:44:09.350515+00:00"
+      },
+      "valuation": {
+        "status": "unavailable",
+        "reason": "ADR/foreign share-unit ambiguity",
+        "market_cap_usd": null,
+        "ps": null,
+        "pe": null,
+        "fcf_yield_pct": null,
+        "share_date": "2025-12-31",
         "price_date": "2026-11-27",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
@@ -3645,14 +3644,24 @@
   "discoveries": [],
   "articles": [
     {
+      "title": "Docusign vs. UiPath: Which Technology Stock Is a Better Buy for 2027? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWGQwYU5oNUN2RU5rV295ZTctY2ZXX0lROHhxNXFNS0dFaC1EQmE5eUk3NTI4ZHRPczV2WlJhZUlnbmhRNEF0TnBkOUFMMWQ2ZzREcTUzTEhDbHNUcmVlZWZfZnlVU1FNTHVVc1Z3ckxFRTdZcFNLVTVodmFuWl9KUHhjTFZ0eHhGNTc3MTd0STRwc2k1eHRVNDBGQ3lrUTl1dFpIWVVRUTlSTVl6bnBfTjBOMmozaUYwX29KMk94SzdfalNGZzJpY3k2VEczSFJJN1VaYjE5OUUzRjFzZXVhVGlNVmg1TGl6?oc=5",
+      "date": "Sat, 28 Nov 2026 20:05:54 GMT"
+    },
+    {
+      "title": "Xtend AI Robotics (XTND) Stock Looks Below Fair Value On Its 84% Slump - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVENTX1k5OVBTTFhraEc4TmxqRzNvR1B3V0RURTBQQjE0YkFXeFpoT3VaWHY1MlFhLU9fWlhOOWlXbzdiRk9LVXBtZ1o3eVRtRURnUy1qSUVqei0yVDAzVTJCN3UwY3o0N25KM3BnMC1seWhBN0tubUtJY0tERGpudXFVT1JEZ3FhdmpEcTJEazV3bHlVWDBkbFNxVjk4ZVR1X0ZIbUltS0hHb2J4RlpQcVo2dmFmS05vaVNIaHBfZVB3MXpnRDBMQ0t0VjhlZHd0akZUeG9B0gHbAUFVX3lxTE1pU3RVU1VKekVrM3pFYjN0c0IyREg4eFFPYUU5YVl6b2VUUG9IQkRfa2pPZGdNTkkxNVp3QlFmeF9Pdng3eURHV01yTXkzLV9mQlNmUUh0em8yQ05MalZ4ZFY5MXBlMjNoeDhPdzMybGxyZ3VCNUo0WUU3NF9DYTFqUWFHRDVOZDdCeTBtYU93WTFGX2pQTElNaWRER0V1LW1UZzFEcWxwa0tRQUdfUkx3bkNMOG5pYTktS04zWmtoMVhYQ0xGQ0JJNzZkVVgxSUNQS1Y5ZmY0WE93Zw?oc=5",
+      "date": "Sun, 29 Nov 2026 07:10:23 GMT"
+    },
+    {
       "title": "Leopold Aschenbrenner’s fund says a robot can work an hour for $22 - Crypto Briefing",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DMXBsWEFXS1ExclJYMUdzUG1CNUpmRUlJRHpDNVByYThacHB2V3BKdnhtblVZSEhCX3dMU0VJSjJxXzFtNEhkUzU0dUFTZHh4blcwY05LR0RzODRURjRRY25sQ2JnNlB2cE5GX202NTFZbVR4MFRmOQ?oc=5",
       "date": "Sat, 28 Nov 2026 15:51:06 GMT"
     },
     {
-      "title": "Xtend AI Robotics (NYSE:XTND) - Stock Analysis - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwMnZZUkRxZm1XbkwzZzcyclhRdnFtelhMTmFWVzd0RHcyVDd4ckM1TENUSExrUk1VbUFoU3RqV1ZDZzduWGl3c1J5ZU53aFBWQktCcGZjS1ZYTGxkMmxjRFBWUVNiZzM0VE92LXRQOS1CT245M2hZMXdfS1RLQQ?oc=5",
-      "date": "Sat, 28 Nov 2026 04:38:58 GMT"
+      "title": "This Beaten-Down AI Stock Looks Dirt Cheap at 4 Times Earnings With 130% Upside - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLXJYWC1XV2gyTGdxblBNMV8xeE9ESkY0NDZRajdJY1pNSEN1UG9rclpfdEIyVnF4M1N2VlJ1cW9fYlU1bHptdGFEWnpCQXBDVzlBc191cU01RGJGTXdfZG1Ra1EtRS1vVVlPci1KTTJsUS1LZFI4UzI5Q0pteTVId0VJUzRSNVczcXpOc2hTQ2dabWwyNnUwV19PMFREcWNCaENJdUw1aVlsX3g3T2hmdk12TGpkMGE2LUZoYTl6MA?oc=5",
+      "date": "Fri, 27 Nov 2026 16:30:04 GMT"
     },
     {
       "title": "FF EAI Robotics Ecosystem (FFR) Announces parent company Faraday... - Quantisnow",
@@ -3670,9 +3679,14 @@
       "date": "Thu, 26 Nov 2026 16:23:00 GMT"
     },
     {
-      "title": "Anthropic vs. SpaceX: Which Is the Better Giant IPO Buy? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVmFfTGF5eHZvdUVjczl4Ymdfd1psNzRWMGI1QzBWR0RwWnNwbHctUWVhbGl0aFNIcWtEM3VndWV3clMxamZKRktBZ090Q3JKa3BXMWZrcHZ4clA5clhPOWhGQkpwOE5NSEhtMTlRZ21IelFaMXdyMnZfV3Vsd2RyeFdZeG1MeTkyR05LVnU1R2psVlJreHVHSVV2RXZITHJhVFZIVU91UDlpWG16SmtuVjdpRFZyNGpHamR2SWtwa3hpQzZ1RXdRcEZWbzNkQkxQOFVXUmxn?oc=5",
-      "date": "Fri, 27 Nov 2026 15:25:02 GMT"
+      "title": "Mobilise targets 60:40 hardware-software revenue mix shift - Multibagg AI",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONjE2U2djRnlENFJyTG1zNFBhb181aUhCN3BXMFhuMkg4YmRpelhud3RMakVZMFFaSnVaOHNOVWVsOUtYQ2xiRVpJZmhMWmNBc1JseXNySnZqdTAtdkFTTTJsT251WXVvVTVNTTg1Zm1uRjRRZlFHT1MtVEo3VjBIWnJmWWZsUmZuemR1V2luczJlZkhrYnVNbUdXcnhZNWZfNW9kTks3S3RTZkp4SzZnVXZvUDVNLVJDd3R3?oc=5",
+      "date": "Sat, 28 Nov 2026 22:54:54 GMT"
+    },
+    {
+      "title": "Google | History, Products, Services, & Alphabet - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wU1BXOWt2dGpGcEctd3VSVElDeGhIRnNzblo3RzhObnZ0ejVOdkJvblJKTWI4TTRxbHF2dGtMQ1c5azRnZXVrX2QtNnVyYUxUMHJ5bXBn?oc=5",
+      "date": "Fri, 27 Nov 2026 19:46:00 GMT"
     },
     {
       "title": "Palantir Technologies Inc Stock (PLTR) Moved Up by 3.23% on Nov 27: A Full Analysis - TradingKey",
@@ -3685,14 +3699,14 @@
       "date": "Fri, 27 Nov 2026 00:44:00 GMT"
     },
     {
-      "title": "European healthcare stocks have solidified their safe-haven status amid doubts about AI - Oninvest",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc3hoY2stb3I0cmo0TDEwX1pRV1QwZDdHN09yQlg5dkZWSFVWQ2VySXFfd1VCUVVXa0I4VmgzSGl2eHAyZG5TQm5jaVlwcmM3X2Ewbm9sVm03cUR5dnQ5OW1JX192ejZScWFBRzdYSjlLR1hQLUxnTnRqSXkwYTlucFZQdTRYbk1RS2xSWGtxQmtPMHJacWpCaXJqOWhndzExXzRPUE50QVhzTUplRjl0NXM0OGJJazhlUVNv?oc=5",
-      "date": "Fri, 27 Nov 2026 11:13:52 GMT"
+      "title": "32 billion in customer commitments.. How is the AI boom reshaping the memory market? - entARABI",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlZONEFDUTlzeFpScW5qM0dqWE1JVHVwZEZRZTJVNElONUt1X01DRkRnV2ZDSk1fSXVOYnBiWmc0c2NvZFk0X1FLRjdsS0ZwaTZlNTlwOHNmWk9sWHJNU1JGU0ZHRjB6WXdkZFhLM0IzNGpvRVhvZlVUVWNCUnRnUnlfYW1iNHpvY2g4SXBMZk5QUkE1UWJFUTVrYUZzeXN2M3FGb1ltZW1RenM?oc=5",
+      "date": "Fri, 27 Nov 2026 18:58:56 GMT"
     },
     {
-      "title": "BigBear.ai Rises 9% As Technology Stocks Rebound - StocksToTrade",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzZ2VPckg0YVVmTnliV0FqX3VZdmJZbnlYYlhDbHRSeEVrc29kbmduQU9YTG0yaFRTY0lWVGMtemxZbWxuUGVwc0syQ2NDQU5BZVlmcUNwVmNOOUNFajM5YjYwWVhRQmo1S3pHM2NpTkpvME1zX1E?oc=5",
-      "date": "Fri, 27 Nov 2026 15:45:00 GMT"
+      "title": "Swarmer, Inc (SWMR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NV21mYkxpMXFDNnBseHhXMzhNM3VFRno0T0JyNUNQdm9JTG9ZWG5aZVJNbmtFOF9zcXZNemFON1ZCbzBnNjVEaFFmdzhkQWNKMXc?oc=5",
+      "date": "Sat, 28 Nov 2026 07:26:21 GMT"
     },
     {
       "title": "WETO: Wetour sells Hangzhou units for RMB950 million, exits PRC operations - Quantisnow",
@@ -3705,24 +3719,24 @@
       "date": "Thu, 26 Nov 2026 18:02:03 GMT"
     },
     {
+      "title": "Anthropic vs. SpaceX: Which Is the Better Giant IPO Buy? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVmFfTGF5eHZvdUVjczl4Ymdfd1psNzRWMGI1QzBWR0RwWnNwbHctUWVhbGl0aFNIcWtEM3VndWV3clMxamZKRktBZ090Q3JKa3BXMWZrcHZ4clA5clhPOWhGQkpwOE5NSEhtMTlRZ21IelFaMXdyMnZfV3Vsd2RyeFdZeG1MeTkyR05LVnU1R2psVlJreHVHSVV2RXZITHJhVFZIVU91UDlpWG16SmtuVjdpRFZyNGpHamR2SWtwa3hpQzZ1RXdRcEZWbzNkQkxQOFVXUmxn?oc=5",
+      "date": "Fri, 27 Nov 2026 15:37:47 GMT"
+    },
+    {
       "title": "AIS: Key Catalysts Could Drive Another Growth Phase In 2027 (NYSEARCA:AIS) - Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTWJUVlFHYTlCbTRLUEwtQnQwcUU2UUxwLWJpUEpzc2pJbTRvM3YtcWIyVTI5TkdzQ0taT1F0Y3dudkxCMk53Yndxb3V5SXdHZWdHcF8xS21mdzRMNW94Qk51d0RaM0dRWXNlVEZQOUlTcDJOSllMczRUMzI4MmRPN3FZX3RkQWZ5OHNUaXpjTURuaVkxWWpEd3RWeWpiQ2hG?oc=5",
       "date": "Fri, 27 Nov 2026 08:29:57 GMT"
     },
     {
-      "title": "3 AI Hardware Stocks Retail Investors Are Watching After The Apple OpenAI Legal Fight - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTHBlRjE2ZzEwc09wQkctOXdrcl9OTm52OWU0SkU0UTlmZG1FTHFpYXE4eHVkWlc0b25jQmo0MWRnQkNQaU53a3hsdk9JUUdiS01jdjBTcGFOOWQtQmpldjV2VUN4SFc1d1ZNZUxpel9zbGpVRWNuRnBWXzQ5ckhGZ3dkcW9HRDZRSTRTWVllblBRUnhlSnY1WHc1R25aS0hmNHNOTHdZd1RxNmdTN1plLWNVRGJSTEpKQXBFcE45WmMtV0dwbjNzSktSU1JxaFBhT3B4SUdXbjZieU9QU3NyVEd6M2tHZDltVFBHUEJkbUtyY3ZmTURILUo4OUVtRHPSAf8BQVVfeXFMT0xwZUYxNmcxMHNPcEJHLTl3a3JfTk5udjllNEpFNFE5ZmRtRUxxaWFxOHh1ZFpXNG9uY0JqNDFkZ0JDUGlOd2t4bHZPSVFHYktNY3YwU3BhTjlkLUJqZXY1dlVDeEhXNXdWTWVMaXpfc2xqVUVjbkZwVl80OXJIRmd3ZHFvR0Q2UUk0U1lZZW5QUVJ4ZUp2NVh3NUduWktIZjRzTkx3WXdUcTZnUzdaZS1jVURiUkxKSkFwRXBOOVpjLVdHcG4zc0pLUlNScWhQYU9weElHV242YnlPUFNzclRHejNrR2Q5bVRQR1BCZG1LcmN2Zk1ESC1KODlFbURz?oc=5",
-      "date": "Sat, 28 Nov 2026 00:15:07 GMT"
+      "title": "Xtend AI Robotics (NYSE:XTND) - Stock Analysis - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwMnZZUkRxZm1XbkwzZzcyclhRdnFtelhMTmFWVzd0RHcyVDd4ckM1TENUSExrUk1VbUFoU3RqV1ZDZzduWGl3c1J5ZU53aFBWQktCcGZjS1ZYTGxkMmxjRFBWUVNiZzM0VE92LXRQOS1CT245M2hZMXdfS1RLQQ?oc=5",
+      "date": "Thu, 26 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "Can Draganfly's AI Partnership Boost Its Unmanned Systems Business? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcDFKSHk1Vm5BYW9EX3NYUF9HOEs5SWlwc2xGb2hQVkw0X3hNSW9DUFBpNWxwZDhVUGRUQURLdVdUYVdRbEVkUndBNnVOOVJWLVpsU0xTN1c2M09QeWRUekRWeWZleGZWU1VoWlJGbG1tMXhqWGNJNTBvTW1vbDV2WGtfbjN5SUxNR2RiTXplNk5LOC1SOV9sVzRKMDljc3JFZGgzLXIzYm4yU2x2NTJNNzlGTUdWVjBQY1RYRnhYbjhRSDNBUFF4MXhfWXRQZUF2dXpuaVdraUFhSWxVQW5TQlQxdzg?oc=5",
-      "date": "Thu, 26 Nov 2026 13:10:24 GMT"
-    },
-    {
-      "title": "Axon Enterprise Inc Stock (AXON) Closed Up by 7.43% on Nov 25: Facts Behind the Movement - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY2NxQjlZcWlsMk1IaHdYQkR0WVVibFNHSmNGMUQ4c1g5M0k4Z05wcV9DcnYxY0JNMkVzbVdEZ1V2ZU1PSUJXRE9NWXo3UTNVYjdiQkJ1bGp3cnJxR1lVVldkVV9PbXlYWGdkc3V1Z0xfWFVCOWRnazByQy1WT2JEWnVPZEk0LVFtWnVj?oc=5",
-      "date": "Wed, 25 Nov 2026 21:15:29 GMT"
+      "title": "European healthcare stocks have solidified their safe-haven status amid doubts about AI - Oninvest",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc3hoY2stb3I0cmo0TDEwX1pRV1QwZDdHN09yQlg5dkZWSFVWQ2VySXFfd1VCUVVXa0I4VmgzSGl2eHAyZG5TQm5jaVlwcmM3X2Ewbm9sVm03cUR5dnQ5OW1JX192ejZScWFBRzdYSjlLR1hQLUxnTnRqSXkwYTlucFZQdTRYbk1RS2xSWGtxQmtPMHJacWpCaXJqOWhndzExXzRPUE50QVhzTUplRjl0NXM0OGJJazhlUVNv?oc=5",
+      "date": "Fri, 27 Nov 2026 11:13:52 GMT"
     },
     {
       "title": "Nvidia shares fall 5% as board opens inquiry involving CEO Jensen Huang - Crypto Briefing",
@@ -3730,14 +3744,24 @@
       "date": "Thu, 26 Nov 2026 21:04:41 GMT"
     },
     {
-      "title": "CoreWeave Default Risk Pricing Rises Above 70%: Will Credit Risk Drag Down Nvidia and AI Stocks? - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVWh4SUdUZHlPd2w3VkhhUXU2RTVURDM1TFFST2lfMDNzNUxYUmtjWklrUE5CNEdvXzRMTE05MEQtaW5QaGFoaTdrdHB2QjFOUHlvN0Qtb082Nk5VZGNDRE1PanVfeVpoanpEdGNtSmZpSWQzeFlwTTNzNUs4eW96TmJIRU9JUWNBMjJpZEtPQVNBdENkZDVBS1RvZG5HQkNpSzFBYV9lV3JKd0lkR0V4TnJkNzVUdWVIRzJIMEVlbDlYR0o1SkE?oc=5",
-      "date": "Thu, 26 Nov 2026 03:48:27 GMT"
+      "title": "Can Draganfly's AI Partnership Boost Its Unmanned Systems Business? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcDFKSHk1Vm5BYW9EX3NYUF9HOEs5SWlwc2xGb2hQVkw0X3hNSW9DUFBpNWxwZDhVUGRUQURLdVdUYVdRbEVkUndBNnVOOVJWLVpsU0xTN1c2M09QeWRUekRWeWZleGZWU1VoWlJGbG1tMXhqWGNJNTBvTW1vbDV2WGtfbjN5SUxNR2RiTXplNk5LOC1SOV9sVzRKMDljc3JFZGgzLXIzYm4yU2x2NTJNNzlGTUdWVjBQY1RYRnhYbjhRSDNBUFF4MXhfWXRQZUF2dXpuaVdraUFhSWxVQW5TQlQxdzg?oc=5",
+      "date": "Thu, 26 Nov 2026 13:10:24 GMT"
     },
     {
-      "title": "Kraken Robotics (TSXV:PNG) Stock Faces Q3 Results Reckoning After Guidance Cut - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdWk3UUVueFZodFJjdFFrak1qUWR1OXFlTEJnZ0JpeE14cWFSVzJJZDR0bGxDczRpSkJSNV9NbVlZU3M3Ti1DTGNDeDFLcHZiekpFc2hjZmI4R2xMRGhoUXkyNjFRZmE4WmJ0ejNCa3ZoN0thZENabHNKRE9ac2NVWFNQOFFBMXdhLURHQ2RrMDZEZ1BUYWRPWmNoUXJzU1Z5X0FpU2lMMGc1MGcwQjdEcnRoMHVhRkhPUnR5VlR6UkV2cVBtZkdOdlVULUZMS3pNZ1dFaNIB1AFBVV95cUxNdWk3UUVueFZodFJjdFFrak1qUWR1OXFlTEJnZ0JpeE14cWFSVzJJZDR0bGxDczRpSkJSNV9NbVlZU3M3Ti1DTGNDeDFLcHZiekpFc2hjZmI4R2xMRGhoUXkyNjFRZmE4WmJ0ejNCa3ZoN0thZENabHNKRE9ac2NVWFNQOFFBMXdhLURHQ2RrMDZEZ1BUYWRPWmNoUXJzU1Z5X0FpU2lMMGc1MGcwQjdEcnRoMHVhRkhPUnR5VlR6UkV2cVBtZkdOdlVULUZMS3pNZ1dFaA?oc=5",
-      "date": "Wed, 25 Nov 2026 23:15:54 GMT"
+      "title": "BigBear.ai Rises 9% As Technology Stocks Rebound - StocksToTrade",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzZ2VPckg0YVVmTnliV0FqX3VZdmJZbnlYYlhDbHRSeEVrc29kbmduQU9YTG0yaFRTY0lWVGMtemxZbWxuUGVwc0syQ2NDQU5BZVlmcUNwVmNOOUNFajM5YjYwWVhRQmo1S3pHM2NpTkpvME1zX1E?oc=5",
+      "date": "Fri, 27 Nov 2026 15:45:00 GMT"
+    },
+    {
+      "title": "SpaceX Stock Falls Nearly 37% From Highs Post-Listing: Can SPCX Return to $200 in 2027? - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ2doNWVuZ09ueDNCRFdyQzJNUGR2b1FJLWFyVEMtU0JhbFpPVzVHUjJrdzFiazJwX3pYLU5sQ0FkN0NRR3RnT1pLVHJHcWVHbnNjYlZwSkluTGdPVmNwNkV2bG5vX2J4emhWWHVhRFZyb29vbGZCS2UwWXlTakhhYnlkTERhTHpCdDJ3cFB2RG5yNFVmbTZSYTRaTXhscWt0dC1SZHd2NXJ4M3h4Qzk2WUpCQllxVTdfSDdnX0NaWExxUmgyQmdqczU1TWplZzFiSEE?oc=5",
+      "date": "Sat, 28 Nov 2026 16:06:59 GMT"
+    },
+    {
+      "title": "3 AI Hardware Stocks Retail Investors Are Watching After The Apple OpenAI Legal Fight - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTHBlRjE2ZzEwc09wQkctOXdrcl9OTm52OWU0SkU0UTlmZG1FTHFpYXE4eHVkWlc0b25jQmo0MWRnQkNQaU53a3hsdk9JUUdiS01jdjBTcGFOOWQtQmpldjV2VUN4SFc1d1ZNZUxpel9zbGpVRWNuRnBWXzQ5ckhGZ3dkcW9HRDZRSTRTWVllblBRUnhlSnY1WHc1R25aS0hmNHNOTHdZd1RxNmdTN1plLWNVRGJSTEpKQXBFcE45WmMtV0dwbjNzSktSU1JxaFBhT3B4SUdXbjZieU9QU3NyVEd6M2tHZDltVFBHUEJkbUtyY3ZmTURILUo4OUVtRHPSAf8BQVVfeXFMT0xwZUYxNmcxMHNPcEJHLTl3a3JfTk5udjllNEpFNFE5ZmRtRUxxaWFxOHh1ZFpXNG9uY0JqNDFkZ0JDUGlOd2t4bHZPSVFHYktNY3YwU3BhTjlkLUJqZXY1dlVDeEhXNXdWTWVMaXpfc2xqVUVjbkZwVl80OXJIRmd3ZHFvR0Q2UUk0U1lZZW5QUVJ4ZUp2NVh3NUduWktIZjRzTkx3WXdUcTZnUzdaZS1jVURiUkxKSkFwRXBOOVpjLVdHcG4zc0pLUlNScWhQYU9weElHV242YnlPUFNzclRHejNrR2Q5bVRQR1BCZG1LcmN2Zk1ESC1KODlFbURz?oc=5",
+      "date": "Sat, 28 Nov 2026 00:15:07 GMT"
     },
     {
       "title": "3 India Electronics Stocks Worth Watching As Tariffs Push Supply Chains Beyond China - Simply Wall St",
@@ -3745,19 +3769,9 @@
       "date": "Thu, 26 Nov 2026 10:11:01 GMT"
     },
     {
-      "title": "AI chip boom widens gap between Samsung and TSMC, as Samsung bets on new strategy - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HN1RGNFVsT1FzelZxdlc0RDdaRlZoMTc1b24xTGVaT1A2bnlVakwxR1U0YUVqalVEOERhVTFQTjJKVmR1RFR2a3VWUGEwczVGd3k5ZDBjOF9JWExHWXNfcV9PUlg4WjNiRFg0eEJTNmo?oc=5",
-      "date": "Thu, 26 Nov 2026 20:50:00 GMT"
-    },
-    {
       "title": "Artificial Intelligence Firms BigBear.ai and Cerebras Diverge - JournalArta",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVXJnZWZaVF93TTRnUnozVEx5b2hoRktXeFFrUkRWekk2SmY1cXRvRWVtUlpBaHdhTENvOElRdUJaTGJyUF9QR0NJLUtwQkhFSWtJenlvRERPdWttdGpjSHVYYlBBWWU3eV9lZHdZa21LRHFZdnVFX09sU0cxTzVlYnJuc3YzZ24zSUpFUzNtLTU1eDNy?oc=5",
       "date": "Sat, 28 Nov 2026 08:51:10 GMT"
-    },
-    {
-      "title": "ONDS, AVAV, KTOS, RCAT, UMAC Stocks Rise Overnight: Pentagon Maps Out AI-Driven Defense Shift With Autonomous Warfare Command - Stocktwits",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOajhhMkdFeHFBVFA0Vk1tRmdUVVRJY3k1ZWFycTdNNDNwOFYtOFEySElmamJMdjFMa1pFeXBEN0lYdWFaZ3RsS05qeEExVG95YWlFVzBYYURFZGJsRG9TNENfLUZZd2h3bmhueXMyaFJFRFd1MWs2ZmNmdS1adndnaGdvbFJUUkZ3VWt0UzlDaDh1ZjdKeXFwSEhWTElxX1VDUlNFWnlmYTlfUGY3aG05c1ExTWNWZE9ZcXZacTAzMXNGcGxIMzhuMDNGM1czS2VkNDBhOG0taGdHdkR3cGhMNHVRTW9iaHVlNHRJRWh4bFFTVllhQXhCZm9iUG8tSDkzVzlmLTMyZXAyT1FzcHdaQ0hn?oc=5",
-      "date": "Thu, 26 Nov 2026 17:18:19 GMT"
     },
     {
       "title": "Tesla Volatility Intensifies as Breakout Above $415 May Trigger Trend Reversal - NewsBreak: Local News & Alerts",
@@ -3765,14 +3779,14 @@
       "date": "Fri, 27 Nov 2026 08:53:48 GMT"
     },
     {
-      "title": "New York Restricts AI Toys as Snowflake Gains Investor Attention - Limapagi",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JM3JsQTFPX2N4MHJoTVFVeVQyMHVIOTE3WmJuUEhqNFVwMG1fOWtPaFhtNFF5RnpvMEQyeDlPdTQyQ3dhYXdkOFdDWFItalh1VU12VmJFSVVvcm8ta0w0OWpyRC13cnVtMlRVdWRJLUpFemM?oc=5",
-      "date": "Wed, 25 Nov 2026 21:09:00 GMT"
-    },
-    {
       "title": "Microsoft Shares and Top AI Software Leaders for Productivity Investors - RS Web Solutions",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbEZTRzh4ZENPMGVUNmFrdHF2Qlp0REpRQWZxZnd5RzVyZjN6YTVVNzJnckJxb0lxbkpZWTdEX1ZCbUVZSWVsaFItSGZEVjNOdmx5WGxnZS1IVW5nN1U2RUhkbUhqQVFRbzBneHQ1OHNvVGtGVVhsRWdOWkxRb2FmTmowZ0Z4QTB5YmdSVkx4eFpDNWxBd0l0QjRkZFdia1p0VUc1ZWJOckw2dDBTYXQtaFNNT0hmZDQ?oc=5",
       "date": "Thu, 26 Nov 2026 23:00:00 GMT"
+    },
+    {
+      "title": "Cisco Stock And Other AI Infrastructure Names For The Next Data Center Buildout - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcThjYlJjMHJsOTRfMzFNSEFVWUx6VGNENjBabmRXSkRQSXIwTFY1U2VXTDNZUjdWeWtYUjhvSzN5TWtNdE92UDFMcm9GZzFHQWtlaXVHQm1aenNUQ19nSXJ4alI1X0dNSk5sTTJ2bElIRjd6cC0zTjhDQVNfRmdZQmtJeGIxeHh6aGdPSXVyblJFT3F0eWxoejh2cWhhM0FseDJtMEJWMG5tM0ZOMndpbHVWckdXcWw4ekpNcVZYdG0yZl9CQWhJ0gHMAUFVX3lxTFBZUVJNY2ctSDV6Rnh5VWFfZjV4SXRHOF8zZ0RLdlFFWDVvdzd6SHV0TnYtS2ppMGktN05wLVNTT2FNQXFaOWkwSVRPd2NPNTFzMEt0WkdXcEQzS2VEZElJd185OGJWTVJVLXhuM2FTSVlBZHN0TGZhTmRsckludFctM3pWWWxubnF3dnR5OXV2V0pYbVl4cnRjMmVjWkhVbmtROTN6WWtZc1BmOWhrMHVkZTNCRkRtaVZ3ZTVlUHR4WVhiNVl6VHl3WUNfeA?oc=5",
+      "date": "Sun, 29 Nov 2026 03:15:21 GMT"
     },
     {
       "title": "Chip Pickering and His Telecom Competition Approach to AI Infrastructure - Broadband Breakfast",
@@ -3780,14 +3794,9 @@
       "date": "Sat, 28 Nov 2026 00:14:02 GMT"
     },
     {
-      "title": "3 AI Infrastructure Stocks With Revenue Growth Up To 168% - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeHpsZHZhWG85Y1c0bGJRT0hJa2U2X3VkVXZ6azR6Z1poM3plaERlQ3lFQ1BMZktPTV9CY3VvVXBBWGRYU2FNbnBZT05YVXVJSldpYVRtSERPQzdmNGFxV2JZSnpXNEd1VHhBVXNIc3NnTFNpREVyMkExcUVDY2J2MzRjeUgzcXpUT0N1dEdyTFRSOFRybmRzempsNkR5MWc?oc=5",
-      "date": "Thu, 26 Nov 2026 10:09:24 GMT"
-    },
-    {
-      "title": "Nvidia Stock Rally Puts US AI Chip Leaders Back On Investor Watchlists - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3BJQndkcS1fNWVKNVd1US05VFhkZ1ZNNldlRmZJRXNZX1hubGlBRmJXQkJUcmMtelZpNXRLSjN4UWV3ZXVDUWt1UGVpbjMxRHBuZEh3MXRfZmxaYS11UDFMb1d1bUsxb09BVDV4R3U1V0V4SkwtLVNTNHl5TG5YVk5wcHV1UEZwOFhzYVpROFZJUThGb1VWNXFJT1kxT0JubnpoQ2FPcS1oWXRoUkVzQk1LUTkwZzRabGtZcnJiLUF1amc3THhCeHBFenpRZzIzWEZRTHFURUFqUdIB2gFBVV95cUxQT3BJQndkcS1fNWVKNVd1US05VFhkZ1ZNNldlRmZJRXNZX1hubGlBRmJXQkJUcmMtelZpNXRLSjN4UWV3ZXVDUWt1UGVpbjMxRHBuZEh3MXRfZmxaYS11UDFMb1d1bUsxb09BVDV4R3U1V0V4SkwtLVNTNHl5TG5YVk5wcHV1UEZwOFhzYVpROFZJUThGb1VWNXFJT1kxT0JubnpoQ2FPcS1oWXRoUkVzQk1LUTkwZzRabGtZcnJiLUF1amc3THhCeHBFenpRZzIzWEZRTHFURUFqUQ?oc=5",
-      "date": "Sat, 28 Nov 2026 13:11:12 GMT"
+      "title": "3 AI Infrastructure Stocks With Revenue Growth Up To 62% - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUN5Q1J0MUQycHBTV0oyeW1MbnRzNGhaZEpaQnVRUmZXb29jUWROSE9nN2F0UEZ3d1pxMjNzUG1VenBnM0ttaWlkZ1ZsWkFkczJOVHpyUVpEX3BaSmZKUm9jR3JDd0ZKNmNkQVVCSW1teFB3YkpJWHBYUVVSSURNYmVCQkZ5M1QtZVJZ?oc=5",
+      "date": "Sat, 28 Nov 2026 09:08:57 GMT"
     },
     {
       "title": "3 AI Infrastructure Stocks That Pay You While You Wait - 24/7 Wall St.",
@@ -3796,8 +3805,18 @@
     },
     {
       "title": "These 2 AI Chip Stocks Are Down 36% to 39% From Their Highs. Here’s What History Says Happens Next. - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOeFBKRkdiN09GbHBMNHZ4bldVSlczQ0RJdFZFMzgzakVWSWNKeDFvZF9lQTFkZ29ZNHl0UXhEVms4TlNISjVPNzNrbWpuc0FTcG03aW1wM2RDaG51TWhpalkwZWZvVW55RlIzeXVmQl9VX1hFVHhHZ3pDTlNFX0xSWklEZEt2M3JMaDJBRTl3clZxTVFPZGpWMHlvcU90YWFQbEFrTmx5bmNLWDJvZU5JbUdORDZZMTVuQXkyeV8tSUVNUTl0d1RnaG1YRHJNYXlqbDAwSEs1S3ZuNEJSenl5Vk92aGg1NjdUeGtUelZXaXk5RTQ2UzdDQXRZV2VvYllSdmxaR21VbFMxcFk?oc=5",
-      "date": "Fri, 27 Nov 2026 00:20:41 GMT"
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOaEdwUm9qSEI0SzhTd3ExMHFNQ01qazBoZ1JBNWh6TWcxS3VRaFI4VFhRbUNTSXE4QU5rSTVhc0RVT3NVWlhYWjlFcWJETlR0SGx4OFg2amp3bWExSHRkQWpmRDVjMlUyS0hLYXFReC1uS3RmN2x4clNWWEdaX2N4Tlk1N3JYNEZQbm1GSTc0TkRoNXVndTJ0Wm1VZzdnX3hIMXJIc1U3N2d3SWlqNEVlNlNmV0ZYSm5CM2piMk9TZU9ZVkZaNE54YmNOQzZjZnZrcTdXYzhoM2ltMHpnSzZnNlRIbWJMZmZzcFJ3UGItQVhmSVBtWlhfbWlmRTJobUdYMWl3MWtKTmxXRDNWeEE?oc=5",
+      "date": "Fri, 27 Nov 2026 00:25:20 GMT"
+    },
+    {
+      "title": "Nvidia: Valuing The Jensen-Sized Void (NASDAQ:NVDA) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTDdJUkRKLThwWDRPY0Z4UW9LbE5xRnY2VVdUMWpFVGttRjl0RUFpd1dZYUVpN2tyaF96LVI5OUVybmNsUmdDVDBwaXVqSWl2VWhzQ3BKZ3JMTXViaXQxUkpBanRDVVBsQWZEMEk1TmVVbFhCdHBvR0VMa3NpbTJ5MDFhWk1qVGtaMzI3ejNsX2NQY09hTF9SbzNjVmNuRkUzWmczSw?oc=5",
+      "date": "Fri, 27 Nov 2026 15:40:43 GMT"
+    },
+    {
+      "title": "3 AI Infrastructure Stocks With Revenue Growth Up To 168% - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeHpsZHZhWG85Y1c0bGJRT0hJa2U2X3VkVXZ6azR6Z1poM3plaERlQ3lFQ1BMZktPTV9CY3VvVXBBWGRYU2FNbnBZT05YVXVJSldpYVRtSERPQzdmNGFxV2JZSnpXNEd1VHhBVXNIc3NnTFNpREVyMkExcUVDY2J2MzRjeUgzcXpUT0N1dEdyTFRSOFRybmRzempsNkR5MWc?oc=5",
+      "date": "Thu, 26 Nov 2026 10:09:24 GMT"
     },
     {
       "title": "AI Debt Risks Mount: Why Borrowing by Meta, Alphabet, Microsoft and Oracle Worries Investors - TradingKey",
@@ -3805,14 +3824,34 @@
       "date": "Fri, 27 Nov 2026 20:06:14 GMT"
     },
     {
-      "title": "Why Retail Investors Are Watching AMD and AI Infrastructure Stocks After SpaceX Satellite News - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMXdLN1Jlby1GQnF3UllVc3hhTUNuNzhqOXlLalo3TVZOUUJyUnlSWWx3V0hsZ1BsZnBRVHlZZmVacEI1NG8xR2hQV3h5ajFJWjRuWnBmMmliU21nM0QtTEhXNDIyM0FuVERVOVF0ZGhoRTdCUW5qYVc5ZHdPYXd5QXhTQWdLVVR1ekswUm01ZDRYV1FjdEJpa1kwLW42Zw?oc=5",
-      "date": "Thu, 26 Nov 2026 02:12:00 GMT"
+      "title": "Building the foundations of AI Infrastructure: How Singapore helps companies power the next wave in Southeast Asia - Singapore Economic Development Board (EDB)",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYjFTRHlXTWNDSTBJVm5Hbm45SVpwRjYyVTM0aHRPZ1VlZmtndVJvcEFvNl9fcjR3WWQzTmtwbUlqSjM2ODRjSEZRYzNUYl9ZbkNpUDJDQzl3QllWS0gxazVTc1UtbzA4eHlIMXRyNnVoelRnek5EdVU4c05VNHFrUTYyRjE3bzdaaGF4ZzRxcDVXT3pDUVE1aEtWQjBaQjRlT2haMHpYRnppYkdub0ZfVnFXT2JqTUFUazhPbmdvSkRHOHlVMFB1WjJPTl9VWkFtRUp3cWtRUHM5ZFIybTAycTI3MXNHM0FiVDItdlN3?oc=5",
+      "date": "Thu, 26 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "SOLUM and Infineon expand HVDC power solutions for AI data centers - ET Datacenters",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQMnRxVGFITlNGTzZIbG5aMnFZZHJCS3pRNXlwUjJueUhPS1RyRGhEdXR6QXZiV1dTd3QzWXpqSVVoeXdKUjJ1UEE2Q0VzaHhBZmdRN20yeWk5dTFSYXFtTU9WRXYzNHFuZS1SZ1hLMHZPaGtGMGJXLVd3aGVnOVptakpUNktycjhJSmhXZUhrdWYySVdTaS1WTmYxSzk0eUJaNjl0UkRMVXlEY19jSHhBNG15MU85bHI0b2xnUEdmV1Q4VmxGUC1kSlIxLXZvRWo4blVWeFAzdmlyYXN3YXJ0Q2ZadklCT0J5OWN3bjg4bEtWTU1Zd2plRFVJUUg1SENUc0dmMC1RY01EZHlaWndVYkYxWUJJU2ZNWjMxNnAycjBtMlJNd2ZhUNIB8gFBVV95cUxNVDk4TENPR2VWczV0VmVCUXdqN0lubzB1YlZETks3RXo1VXNLV2luZk5taEFsUm1lY3pJelNha2x2aU1DZzlITFRDM2xNcTExeXNuZ3V2VzN6T3FjQUdMdnRpVTcxODV4UnZSWFJjWlpLbUpZWlJSUWtrT2szUlNnWWZUTHpXWGFNNmxlX1NkOHRLQ2dRam9wVm5jUV8yZ29ZWHNtcjNkVDlQaUJIYmlGSGFBbHpGSmhaS0p0cUlCVmE2Q1FmZDFJRzFXZ0lzcHRwQXJ3a2c5elZLc21uTi1BdzJiRzFhLXdsLUF4Q3A4eWxTdw?oc=5",
-      "date": "Thu, 26 Nov 2026 04:37:42 GMT"
+      "title": "AI Infrastructure Stocks Outlook: Power, Data Centres and Hardware Demand - kalkine.co.uk",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDRNeXdiU00xOGF5WmtJVmY1S3BNaUlmbDJXWm5TUmt3M0llTDBqY0p0RVl2MFAtVThkdkE3c3I3eHp0WFVrbmctbU5nWjFKUTJuUWJnYnFnaUVZd3VPckVfZ2ZKMUtRNnduT3ZDSDlicTNnQ1FNNHdQQ3JHbVZRUjYtemx1OGNSWTRjeldGZnZQVTFGYmtNNjFMUndKU2NaRURJVnhCUVdPQlJKaWhUbg?oc=5",
+      "date": "Fri, 27 Nov 2026 04:30:00 GMT"
+    },
+    {
+      "title": "Global AI selloff hits India: 15 stocks that once rallied up to 400% lose big in reversal - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdDlUbjMwT2tuVjV4YU5lVDExMlJnR3J6anBnYno0ZndSLVVqRlFxMGZOaWUyS0ViYTdmZUUwQTZuNUg4dXZWRjRKQ0dmeTJQWnZSYUZUSjNoSDJiVFlMdEtpaU9fVjR3VlB5SFI1RGhrUU83QzNRM1laRThrSW82YjVwb1RuVUQwSFhQeU5aSkdKQWN2WS1PTXM0S1kyY2t3b0VrbmpwX09NTkFweXY0UzlETUNZOVhIcjZwMm5hR25BN3E1UXlfS2dQbnV3UWF1VXRPT1BLOFdHcnU0QTVPekI4TzFET09aUnpEYldzWnVQODFwaVU3VFZpOXROUTTSAfgBQVVfeXFMTUJBR0RxTnRKeThuWElxaVV4R2FvVnJ2WkEwc0tvV05MNm9aQUpFVG91SnFKN0FrRVpxdXFJcmx4YkVDd0JiRVBRbTdsWG5ybkJuMDlPWlkyc3BWYWZjUFVIM1NDTWhLNXVWZzZPNEdwZHVKajZUN09YNW5vcHQxb1dhZ2p3Rml6WmwyWXdTX1FKUlduUXFjSFFDMVJjRmxkWkxYM1hwTTJ6Z19NZ0hWZW9NdklwZV9IU2Z6d0gzVTQwOU9lcXM3VU0yYUo1M1dRX08td2pxZzMxNUo1bTliaENOenhveVRVdnVDZUZWX3BjbUNDbW5tbHc?oc=5",
+      "date": "Fri, 27 Nov 2026 04:47:32 GMT"
+    },
+    {
+      "title": "Nvidia Stock Rally Puts US AI Chip Leaders Back On Investor Watchlists - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3BJQndkcS1fNWVKNVd1US05VFhkZ1ZNNldlRmZJRXNZX1hubGlBRmJXQkJUcmMtelZpNXRLSjN4UWV3ZXVDUWt1UGVpbjMxRHBuZEh3MXRfZmxaYS11UDFMb1d1bUsxb09BVDV4R3U1V0V4SkwtLVNTNHl5TG5YVk5wcHV1UEZwOFhzYVpROFZJUThGb1VWNXFJT1kxT0JubnpoQ2FPcS1oWXRoUkVzQk1LUTkwZzRabGtZcnJiLUF1amc3THhCeHBFenpRZzIzWEZRTHFURUFqUdIB2gFBVV95cUxQT3BJQndkcS1fNWVKNVd1US05VFhkZ1ZNNldlRmZJRXNZX1hubGlBRmJXQkJUcmMtelZpNXRLSjN4UWV3ZXVDUWt1UGVpbjMxRHBuZEh3MXRfZmxaYS11UDFMb1d1bUsxb09BVDV4R3U1V0V4SkwtLVNTNHl5TG5YVk5wcHV1UEZwOFhzYVpROFZJUThGb1VWNXFJT1kxT0JubnpoQ2FPcS1oWXRoUkVzQk1LUTkwZzRabGtZcnJiLUF1amc3THhCeHBFenpRZzIzWEZRTHFURUFqUQ?oc=5",
+      "date": "Sat, 28 Nov 2026 13:11:12 GMT"
+    },
+    {
+      "title": "What Sustains Jensen Huang’s Trillion-Dollar Marvell? - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGVWw3NmFwdUMyWkRvYnJYd2QzU3dQVGxickVCTWpFUENiT2Y4NEJCakNmcF9tM3ZMWjd1ZDRfM3JJeVlLOHA4cWMzLTYxSVVzSmFyNlBja212NEhvYl9fRFdEV3RPdWc0LTJoTHdxeWpGUQ?oc=5",
+      "date": "Fri, 27 Nov 2026 03:25:31 GMT"
+    },
+    {
+      "title": "Corning Stock And 2 AI Infrastructure Picks for Data Center Demand - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazVGdzNBdDR5aHNaeV9iUGhhUUFuUlNLNFZBeS1VcDZjYzhXUnBERk1wajRJM1FpcngzQzFsYlh6X3pJQmRYWlhneUJDM3RhLXNvZGxReUVDanlkSHkzMUltYjQ1TUN2VzRHMzNnY1RzSF9XaUZXN09sU1ZoYU82YnJVWjdzWkhSTFpPVDZGTzNLeUFsTUhjMWY2QU1hU3lpMzNfdFQwVnZIcm41T2RhcW1jZk5xUzF0MmZwcTlOeFp4UdIBwgFBVV95cUxNazVGdzNBdDR5aHNaeV9iUGhhUUFuUlNLNFZBeS1VcDZjYzhXUnBERk1wajRJM1FpcngzQzFsYlh6X3pJQmRYWlhneUJDM3RhLXNvZGxReUVDanlkSHkzMUltYjQ1TUN2VzRHMzNnY1RzSF9XaUZXN09sU1ZoYU82YnJVWjdzWkhSTFpPVDZGTzNLeUFsTUhjMWY2QU1hU3lpMzNfdFQwVnZIcm41T2RhcW1jZk5xUzF0MmZwcTlOeFp4UQ?oc=5",
+      "date": "Sat, 28 Nov 2026 07:12:52 GMT"
     },
     {
       "title": "Optical network gear now takes up to 18 months to arrive, RETN says - MLQ.ai",
@@ -3825,24 +3864,9 @@
       "date": "Thu, 26 Nov 2026 14:23:31 GMT"
     },
     {
-      "title": "3 U.S. AI Infrastructure Stocks Facing A New China Export Control Test - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMzhyVXVrd0Nvcm0zVGlJMGxuYlAtb1k4Mk4zMUtBWTlMcmpxN3hhWUpaVnFpdzZZajBkVUR5Z2ZTblFrcG5CWGxLVThsZi02aWsxS0t5cU9teDFXTVlxWlZYZmVtUkF4UTFfRThnblhTeUxCNmprNDJBV1Z0alU3b1ZKZFBqczZpUElwSWstTElYWnFjSjhYQnVUUEQ4WHJFLXFUQ29pM2JXazhMM3dvQjQwTUxTaHpVVlVNNnFZWmYzLXZTbnBvUWlrT1JMQjNhVldxeDRfeGJyaFJPUFBHSkFDakg1NFdU0gHoAUFVX3lxTE0zOHJVdWt3Q29ybTNUaUkwbG5iUC1vWTgyTjMxS0FZOUxyanE3eGFZSlpWcWl3NllqMGRVRHlnZlNuUWtwbkJYbEtVOGxmLTZpazFLS3lxT214MVdNWXFaVlhmZW1SQXhRMV9FOGduWFN5TEI2ams0MkFXVnRqVTdvVkpkUGpzNmlQSXBJay1MSVhacWNKOFhCdVRQRDhYckUtcVRDb2kzYldrOEwzd29CNDBNTFNoelVWVU02cVlaZjMtdlNucG9RaWtPUkxCM2FWV3F4NF94YnJoUk9QUEdKQUNqSDU0V1Q?oc=5",
-      "date": "Thu, 26 Nov 2026 00:42:06 GMT"
-    },
-    {
-      "title": "Nvidia: Valuing The Jensen-Sized Void (NASDAQ:NVDA) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORkJ3aDZ6WTFiU3BtZmN5ODNWYU02WE9TU0VNT2NJNnM0WmJIemZkaEE0RkFMQV83TnhMalJaeHYydHJvT0tzOHo0d1B3VXhQckdFaEtHellRTV9qX2FzcVpwRmc5R25vYmloaHAxX193RFRvM1U0Z2lqbjRIX3FCbkpEZw?oc=5",
-      "date": "Fri, 27 Nov 2026 15:40:43 GMT"
-    },
-    {
-      "title": "AI Needs More Than Nvidia Chips. This Stock Could Benefit - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVnJOLUlpNUV1TFRQY0ppN05nSDJBQ0Vral9Nb0ZmMEVxY3BTRm1pVTgySGlONmhuZ0lZOFFjSFhjb2gxdEJGbjJELTA0QTJBQjBmaHV1ZmxxVzA1eUlSTTN5LVc4eDdmRC03am10UlRERTdrXzRHS0dmZG5iOFoxRVlGYmdPVVh5NW95Vk14MnF2XzQxRlJCbHdaWG5IaUpjQXc?oc=5",
-      "date": "Fri, 27 Nov 2026 13:47:00 GMT"
-    },
-    {
-      "title": "3 AI Infrastructure Stocks With Revenue Growth Up To 62% - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQUN5Q1J0MUQycHBTV0oyeW1MbnRzNGhaZEpaQnVRUmZXb29jUWROSE9nN2F0UEZ3d1pxMjNzUG1VenBnM0ttaWlkZ1ZsWkFkczJOVHpyUVpEX3BaSmZKUm9jR3JDd0ZKNmNkQVVCSW1teFB3YkpJWHBYUVVSSURNYmVCQkZ5M1QtZVJZ?oc=5",
-      "date": "Sat, 28 Nov 2026 09:08:57 GMT"
+      "title": "Why Delta Electronics Stock Is A Key AI Data Center Play Outside China - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUE9jblFWXzRoc25kZTlrQkxtcEc1UXVPd3g1VEVkejJuZU5Lam1VRnpveUNzWHpDcC1QSXBMa1VSUmJPV0wzNTRkTF9BZjd1bU9jUzB0WE9LaEVwXzdhaHhzNDBrVnJNY2ZnUk5LX3U4UU9lVk82cG5ELVBwamdBdjdyMFZJcmdKc2RVZHNNS2dON1hCbThfT3VBNA?oc=5",
+      "date": "Sat, 28 Nov 2026 07:11:00 GMT"
     },
     {
       "title": "Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists - Yahoo Finance",
@@ -3850,49 +3874,89 @@
       "date": "Sat, 28 Nov 2026 13:10:48 GMT"
     },
     {
-      "title": "Corning Stock And 2 AI Infrastructure Picks for Data Center Demand - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNazVGdzNBdDR5aHNaeV9iUGhhUUFuUlNLNFZBeS1VcDZjYzhXUnBERk1wajRJM1FpcngzQzFsYlh6X3pJQmRYWlhneUJDM3RhLXNvZGxReUVDanlkSHkzMUltYjQ1TUN2VzRHMzNnY1RzSF9XaUZXN09sU1ZoYU82YnJVWjdzWkhSTFpPVDZGTzNLeUFsTUhjMWY2QU1hU3lpMzNfdFQwVnZIcm41T2RhcW1jZk5xUzF0MmZwcTlOeFp4UdIBwgFBVV95cUxNazVGdzNBdDR5aHNaeV9iUGhhUUFuUlNLNFZBeS1VcDZjYzhXUnBERk1wajRJM1FpcngzQzFsYlh6X3pJQmRYWlhneUJDM3RhLXNvZGxReUVDanlkSHkzMUltYjQ1TUN2VzRHMzNnY1RzSF9XaUZXN09sU1ZoYU82YnJVWjdzWkhSTFpPVDZGTzNLeUFsTUhjMWY2QU1hU3lpMzNfdFQwVnZIcm41T2RhcW1jZk5xUzF0MmZwcTlOeFp4UQ?oc=5",
-      "date": "Sat, 28 Nov 2026 07:12:52 GMT"
+      "title": "3 AI Stocks With Revenue Growth Up To 34% - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM1RpLUZmaURJY3Q5R2ZkVjJjcXJxOFp3U2pPSjFpRVZpeWhOTk1UVnFTME5wQ2haSDZpVERnNkhUMzM5NU1QMk02OEdXTU11dTd5ZVBnZTVLOFVWTEtTTy1udm5MR09WS1UwdThwT2tCY3J1WkFvSkcyTlMyaFVDcWs3N1BrWWhSS2cta3JNQjZ4Z3E1?oc=5",
+      "date": "Fri, 27 Nov 2026 14:10:14 GMT"
     },
     {
-      "title": "Data Center SoCs and ASICs Market Size, Forecasts Report 2026-2035 - Global Market Insights Inc.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaktYaGd3RFNZNGtka0lnMFhvZlh1OHFpLTAtdnJYWWhGU19COFEyNm9vODNnak1GSVIxeDNEQ0d2alBzZTdTcElFSVBLUmx3Y3phMGlPcUJxRERGcGY1MFRzbE5aOGdqcGpmYlk0c0QtVHh4S2Fmd1FhZjMza1pWbkNIZGo?oc=5",
-      "date": "Fri, 27 Nov 2026 16:42:28 GMT"
+      "title": "AI Needs More Than Nvidia Chips. This Stock Could Benefit - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVnJOLUlpNUV1TFRQY0ppN05nSDJBQ0Vral9Nb0ZmMEVxY3BTRm1pVTgySGlONmhuZ0lZOFFjSFhjb2gxdEJGbjJELTA0QTJBQjBmaHV1ZmxxVzA1eUlSTTN5LVc4eDdmRC03am10UlRERTdrXzRHS0dmZG5iOFoxRVlGYmdPVVh5NW95Vk14MnF2XzQxRlJCbHdaWG5IaUpjQXc?oc=5",
+      "date": "Fri, 27 Nov 2026 13:47:00 GMT"
     },
     {
-      "title": "3 AI Infrastructure Stocks Linked To Nvidia Driven Earnings Growth - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVXFVWlBPcmJvOWVmUWYtN1VfREJid3N5dGRiTUJJVjFzNE5jeDZSNVlld2VnVlNhTWl5UzRHM0dzLVRkSXNzY1NPYWppblh0YmlVMWFuSHVNR1dlazg0eHNXSVYySWRnWlE4aGZqTDVwN3FFRnEyUXhzaDN0OVVWaDNadGpJSWtKM3F2eS1kZjJaTXdWWXlxdWR4ZmN2QllzalNOSHVGdDE4ZWE4RThzVkpvSFdWZ3RleXZySTFmUkl4dVQ3RE1mTkFWeXlwVG53QmRpRkpKdXbSAdgBQVVfeXFMT1VxVVpQT3JibzllZlFmLTdVX0RCYndzeXRkYk1CSVYxczROY3g2UjVZZXdlZ1ZTYU1peVM0RzNHcy1UZElzc2NTT2FqaW5YdGJpVTFhbkh1TUdXZWs4NHhzV0lWMklkZ1pROGhmakw1cDdxRUZxMlF4c2gzdDlVVmgzWnRqSUlrSjNxdnktZGYyWk13Vll5cXVkeGZjdkJZc2pTTkh1RnQxOGVhOEU4c1ZKb0hXVmd0ZXl2ckkxZlJJeHVUN0RNZk5BVnl5cFRud0JkaUZKSnV2?oc=5",
-      "date": "Sat, 28 Nov 2026 05:13:25 GMT"
+      "title": "Michael Burry Shares Stark Warning About AI Boom, as Nvidia, Oracle and Meta Face Surging Debt Insurance Costs - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX3JYcHUzcmxIX2dIQ1R2NE9qRTg4NmpZWVFmZTZMSjA3cE5IRU5QS08zNThlcUprU2IxUEF1amxhRU9qbDFNelJwN0ZQN01ZV0FOanRDR1BMcU94SmV5M3hvQTJYQVp4YVJIWDgxWnp3NUpvRWZNMGRLWk9ONkE1MzI0ckZNQXc4Q0tPckxYT1ZJcXVOcWJ3Z2s0Szh5a2c?oc=5",
+      "date": "Fri, 27 Nov 2026 06:31:00 GMT"
     },
     {
-      "title": "AI Infrastructure Stocks Outlook: Power, Data Centres and Hardware Demand - kalkine.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMDRNeXdiU00xOGF5WmtJVmY1S3BNaUlmbDJXWm5TUmt3M0llTDBqY0p0RVl2MFAtVThkdkE3c3I3eHp0WFVrbmctbU5nWjFKUTJuUWJnYnFnaUVZd3VPckVfZ2ZKMUtRNnduT3ZDSDlicTNnQ1FNNHdQQ3JHbVZRUjYtemx1OGNSWTRjeldGZnZQVTFGYmtNNjFMUndKU2NaRURJVnhCUVdPQlJKaWhUbg?oc=5",
-      "date": "Fri, 27 Nov 2026 04:30:00 GMT"
+      "title": "Target $140 Entries, $240 Exits After Ken Griffin and Citadel’s Distressed Bloom Energy Buy - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONUpvYzR2NXhXODBBNEJUZFNfUy1hQWQycDhJYVpHOGZYMkc3NUFRSnBnNVptWk9pTFZNNFJ6X25DaWVOb3BfLVVUcERVcXpSX2dQLUlsMm4tRW5Bcm9yTFRBSF9fVXVZaHV5YUhLNmJvQlkyaVBNazN2cGJpdWI5dzctdXlzbGZoNDlBdnhZWVVxMGF4TnMwRg?oc=5",
+      "date": "Fri, 27 Nov 2026 17:45:02 GMT"
     },
     {
-      "title": "A whisky importer is developing AI services. It expects them to start when contracted capacity is ready and rules permit. - Stock Titan",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbHc0SHphRnF5dk1wT2NsZE1HaGgtV08tYVVTc3VmMmZ1Ym5ZZEp0d3BIX1cwUlhvSDVrdkZEQ0RhZ0M5X3lVSEV1NEw5QnkwTktaVzlDTXNpM1RnUVd6NmFBMmNWcjdJcWFKZDMwQmZERmdCWXA1VnA4SVlTNENTZnMxVk5oM2R6TGxmTFJXLXFoclBYMWdWOURIVFdCelpIU3lldGR6c0R6TEwzTnRacTJUVTdPQXY5YVZXZA?oc=5",
-      "date": "Fri, 27 Nov 2026 11:15:00 GMT"
+      "title": "AI boom leaves network operators waiting up to 18 months for kit - The Register",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTnBQYUh5WkpKZXEyVHhYXzEybllhT2VUS0lEcVJqZEYwajVBMVhMb3czZHNMS3NBWnM5aVF6SVpJZTNXdEI2YnhIV1ZZRDFVY0l5QUlUNHdxMTQxMUdXc1VxbXFRMWY2RmxzQ1NSVjB0SGk4VS1SR1NtTktBVWlZdGI1UTdpX1dtQ3ZrbFllLUs4ZG1NWUd1STNoWU9mZWlEX0VHYUM4M2RTcjdYa3FRZ1ZXZVM1aXg2Sm5seA?oc=5",
+      "date": "Fri, 27 Nov 2026 10:45:00 GMT"
     },
     {
-      "title": "Nvidia's Server Shipment Halt to Four Countries, Combined with Guangdong's Computing Power Plan, Sparks Wave of Limit-Up Moves in China's A-Share Computing Power Chain - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rS2hyTEY5MVRQNmp5eENucnFVNnNDVkgxenRHWWtuMjF3M2dEY09BMVhPbWNQNG9CTmE4M3dDMHN5SDNRZzZIeE9VZXhQYzM1UGpOUkpkNk1sSnVubFowRVdGQkt4U19TN0k1andJUV81UXVOemc?oc=5",
-      "date": "Fri, 27 Nov 2026 04:05:00 GMT"
+      "title": "Arista Networks vs. Snowflake: Which Technology Stock Is a Better Buy for 2027? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNakRabkVfY0xJTjdybHFRaXlaYnhyUDR6elVORkNCU3JLbmRVWGF3YXpTTFQxaUcyNFNFdGNYYW1sdDJIWlFEUHhETVlMSnVYckJkUDh0SGVRZDF6R0xHZ1VjdkFuLThYdnlQa3RCTlpjbW9FeDZfdFhDNDdMdmNuNllmWjZYYm9TWXhwbXNUWktQVWpxcWM2dERVYU55WWtpQlFpekdfdXEyWUJuZFU0LWpZQkpmVTk4SWlJd3hDZkNtR18yNldGbw?oc=5",
+      "date": "Sat, 28 Nov 2026 00:20:00 GMT"
     },
     {
-      "title": "AI Stock Crash: Here's What To Do - Rediff.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNEZzdENnRGhNU3FYaGEwaGNmTVI5d1AzNHkxZGVGakFOQUo2NnotQzU3OTh1eURtSVRheVYzZnFTUE5sc0hfU1BDeTZQanlqczBqdTlBZGt4cTJnejFhemFOdVlsSzlVbG5ZSXNNNWRsU1dfWnF5OV8xWW5iZTljQjh3STU2ZngzdGFZ0gGOAUFVX3lxTE90d2ZNYWlVVzZYazNhWTE4N1lPLVktVU5LcDNRMDJkYjRJQW9WT3Z5MUU4eDVkdkdSQnBDMGlfV0sxWjMza3YxR1gtdUxyOUdJdDFKTlphRkVUM3lPWmlSNzBacWhQajVwcHVWNVJNNzhkWHQyRF9rY3BwYnE2aFlBdzNVVG90M3c2X3FKRmc?oc=5",
-      "date": "Thu, 26 Nov 2026 03:25:07 GMT"
+      "title": "Top 3 Undervalued Tech Stocks To Watch In November 2026 - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWUFTUUthSzFpLWczSmE2T0NsQjJoTjRrNDVfbzQwdjh5UkJ3ZTdjNEJGZm1ua0ZSNnA5NTNnNFFhMndLaHlzaFhZVFUtOEpsUDR4V0llY3d5RWZVUXdMNE5Ra3Nwc1U5SmJBMEstZjVUZzl3Mkx0Ym8wSVFFOHNSdjZzOHBXTW5sSEdCS29yU2dqeFcw?oc=5",
+      "date": "Fri, 27 Nov 2026 07:11:00 GMT"
     },
     {
-      "title": "Michael Burry Shares Stark Warning About AI Boom, as Nvidia, Oracle and Meta Face Surging Debt Insurance Costs - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FMTk5dkp1UjFKS0RXSmc3TTM3MUJybTM1dVdGYXBiWjBMWnNTTjduajVSaEc4aVV0aXhxb1pNdmtDMTFoYzdiYmNZRk5RMGJ0d2ww?oc=5",
-      "date": "Fri, 27 Nov 2026 08:41:52 GMT"
+      "title": "FPS vs. MXL: Which Stock Can Gain More From the AI Buildout? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdXFkTnBZYXRSaWVXTVBnTy1ObHloS1c1ZV9MMjAtcWZPU1V6MzVjUVM2NjZGS2lkdW9xcUJ6cGRuR01HYV8tamZlb25ReEFva2dSN18tTU42LXF5RGpKQ1VQTW9wbnp3VTZOZGpzRGwtSEZRYll0Z2hiRmVMVUd0aEdSM3dXTXR4ekFLSGF5Rmpma05pNHNWaU1HdFFfWGQ1ZGRKRDE5bnEwTnNWQ1RNUHJtUQ?oc=5",
+      "date": "Fri, 27 Nov 2026 14:31:00 GMT"
     },
     {
-      "title": "E2E Networks bags ₹136 crore international order from AI foundation model developer - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbDlYV2dWb0xhRU1CWW0tT0FpSnJ1NUtvVndib2pfY2dnU1ZPbXk2QlVOelY2cEl5ZHJLcXlQMVBFYTU4cWdfeGZ5LWUtOElMR0hTM09FRTV5SDY1REkxNjctcTlIb1BsUlFvdzFGOXZ6d1doWDVBN005RkZQRVdmLThHNGVpT2wyVTREeVd4YWhEZk84WWZsRFZBSDBRS2tlWWhlVU1iWF8xd25Ra1lpZUFjaC12b3BhMTRZM3NlT0JpcU91UXp3WXlFeHRiSDZlWGRYZkhvdUZ4X2I1dE5BMERTQdIB6AFBVV95cUxORlRmRGhPaktLdkJtYUpKSGtkRy1GYTYxcnQ4WUdSRkNDZXc5V014UE5STlU3RlZjaUV0R2htX3lDbXFDNFdYZWd4aUk3Um84RFpXTl9ONFRJc0lNd291bk5zakNQT2dPNDAwU1U0Sms0eXRSSU00bUhKNGwyb1NCTVhSMkVNeGRSU2FDZUNKaWNicVJHcnh3b05nN2p4N0FmbGNxQ2p5cGg0N09DU3VIb1hwem9ieHd6aEo2ajRaOU91Wmk5cTVyZUZEVWlTU3JpZkVGaFMxdDBPdUM5MnNfS0FhY0VIbzhu?oc=5",
-      "date": "Sat, 28 Nov 2026 08:54:37 GMT"
+      "title": "As Paranoia Hits The Market, Here Are 5 Stocks I'm Buying This Holiday Season - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTkowM21HdXpSYklMWnhTSEJpejQ0LV9manpJYVhoRDZoN3NsOVh6eExfQjh6OXdublpYOVpuWFZ0dU5LR05WWU1ZV0Q5dWJJdFY2M3VHRjY1V010U0RXTklFd3B1NXpSbUxxZjFjWjlZNnNsMlVobUNPRGVIaGVQMXhoNFZENXdDZHdORHpra3hxQVZ6NFprcmxmX0Y0RlAxVGQ0RHJRWlFIU1RpQll2aWdR?oc=5",
+      "date": "Fri, 27 Nov 2026 13:15:00 GMT"
+    },
+    {
+      "title": "The $3 Trillion AI Gold Rush. Telecom, Start Selling Shovels! - Sebastian Barros Newsletter",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzN096N1dtRUlHZHVoS1p1WHdmTWZqcmlPWlF2b1pmODJMNnJvd05tOER5M3RuZ1duc29UVGZpUGpfODFCVTcyOFNLYTMzbElWVFpMVVBGN2VYekVIamcyZjFwLUNmVmJrd2ZTNXdlTTNDdjRQcnZEVC1KX1Nnc1E?oc=5",
+      "date": "Fri, 27 Nov 2026 00:06:07 GMT"
+    },
+    {
+      "title": "Nvidia GPU Sellers Reject Any Chinese Rental Capacity, CNBC Reports - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcXg3ZHYyMlBBVW13Uk82TWdZZVp2ZTBXQzVFY1hLMzFXRFlMQnJNMXpMdWUtNFBSblVZdDhqR0tIRjNXdjNoU183UlBIdDRNZ3UyblZEZG90S0N6Uklwc3VVUnZ5c1FMVGwzVi0wVW04bUcwRGg0SjBUa1VVV1lXMnNxbUlZS0Z5bUllTC1WRGstdw?oc=5",
+      "date": "Thu, 26 Nov 2026 16:18:01 GMT"
+    },
+    {
+      "title": "DATA CENTER INSIGHT - The New Infrastructure Race in North America and Why Communities Don’t Want Them - EnergyNow",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOem8wNlNpSlFjbVdBa3FGUnRKNnI0Q3RUUFkyRU5uemU4Y0c3RmI2eHliajNEMEQ4dGRUQm83cVV3MUdWTmpuRUJfQV9sM0RKNDZoaWd2ZmFTNWJQYTI1d3JDUXJCYlY4Nl9zdjV1amkwaWM2cFpERXBLY25SZDFNQ19YbUZsN1k5VnJBcmZkOW9qTGJaTlladDRPTnNmS0tBeWJ1OUQzRFlIZnJFMElIV2xUOHRvOE5QNGRoT3JTb0dWbnoyTEFJVQ?oc=5",
+      "date": "Fri, 27 Nov 2026 23:38:59 GMT"
+    },
+    {
+      "title": "MaxLinear: Why I'm Selling Into An AI Revenue Boom (Rating Downgrade) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNFdOaGFOOWlrWlpIWjJ6ZEdLNVdDNmRjNkhsN255a093VEVIMklVM1F1c0FIb0JGb1lrYTVfTEVmRjFhRkFuNExBdWdVWnFHZzk3UWpOUkdYSHJ3WHNIbEFOQlJ3SmZOZlpkRy1iVDBoN1RIRGQ4eUxWb0dwQlJKXzlXQ0JpMTY0cE5nZXhTWEQyRWl0VlZWUlZ6aHF1OVJGbGwwZXp1bk02Qi1WMHNRcV9Zaw?oc=5",
+      "date": "Thu, 26 Nov 2026 10:21:44 GMT"
+    },
+    {
+      "title": "NVIDIA Stock Holds $215 Gap Support as MediaTek Deal Expands AI Reach - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMkpCYUJFU2M0QzVqaEE0MVNCc2RmZmFRVUR0anNzNm92THltcU82WEEzQXIzQy1PcVZqa1lyQktCYVQxOE9rYTJ4a0ltUERHRkdxSnAtY3BOaFJNam5MTnhuN3B5dTFFUHlieDRWREhmaUFWOHFYOU1WYjhCWW1wTTdBVldDWTQ3bl9aNDFKa0VmSG9BckZya0NYc3Q2aTVpNzFxakROQ3d3eGNiTWR2dFVtRExnbHhfbklESFQzU3NvRHNITWZnQQ?oc=5",
+      "date": "Sat, 28 Nov 2026 18:26:39 GMT"
+    },
+    {
+      "title": "NVIDIA's Data Center Sales Jump 110%: Can NVDA Keep the Pace Ahead? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdXVkSEtVWmNCYlVxc200SEo4YnpibWE0ZHBtMFEyMzMwR0pGTHZzam5WLXExQzV2MWowbEJhYmZxMmtTajV4VmZrM1ZNMjJNWDRkc0VERlFvdkZqQ3FvR1VOOGhRWHZpSGtpTkRZaGhxeWVJOThYdkFVNDM4TDJyMjZFX0MtR21wVTZsTFVzYS1lR18tM0J2REhGbHhWTDVzX1BfLWpZWkxMZjd5X256MjNCRFc1dkduMFhlOVNkdk9wdThGbzRHd1Z6NllzOHNWVUt5Mm9kdHdKU3hoZ2o4cmx3?oc=5",
+      "date": "Thu, 26 Nov 2026 15:35:32 GMT"
+    },
+    {
+      "title": "Australian Capex Up 12.2% on Data Centre Rush, ABS Says - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSkF2U3hjeXNFN3oyX05lLXAwdnFuY2tJc0ZXXzZ6c0xfVzNLaGhiSnA5LTR1R081U1hiejlrSWlLT1BPc05odnp2WEltVURlNUNCNVB1V2tLUE05T0otejhmQ3l2MXdnMmVILVpGTHFka3VqQzByYTNRem5JTW5YN1RXWnhSYmlxaVlDZXQzSHZpdk9YaEM1Mg?oc=5",
+      "date": "Thu, 26 Nov 2026 11:38:03 GMT"
+    },
+    {
+      "title": "Anthropic Rises 17% on Debut; UAE's MGX Sitting on Roughly NT$660 Billion Paper Gain - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43OGI0dnA4bzhJLXB6dXYzS0lMZ3U0RjJHNjlQNWRpV3BGQlNMTjN4S2xiSUF3YmZxRDNDYm9rRVhoYlNfWHdVQTBJdFdfVGtzUEE5XzN0eXhYTlRNM0RiXzU5YTlrY1pVZUVqYlZNOXBjOVp5SUE?oc=5",
+      "date": "Thu, 26 Nov 2026 18:15:00 GMT"
     },
     {
       "title": "Samsung Humanoid Plans Fuel Robot Stock Rally, but Supply-Chain Entry Remains Key - Businesskorea",
@@ -3900,14 +3964,14 @@
       "date": "Fri, 27 Nov 2026 03:28:41 GMT"
     },
     {
+      "title": "rest-of-gcc Collaborative Robot Market Size, Share,Trends, Growth Analysis Report, 2030 - MarketsandMarkets",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS0NZakN0eU5zbnBYT0hfTzd0cVBSRXJEcDRIN25lQVBUcW9ReVVJVnQzT0tuY1JIWEJkYW51ZkFoYU1nQ1FIc0RXaER3U0dGT1hkbURFVEFYNzVMMmFIdHlvRm9fU0VuWGI4elNsYkI4dHo0WFd2U1BVajl1NHhGX21tWC1famZmVVpnYWNFVlktZkUzM0RMcm0tNFhZUQ?oc=5",
+      "date": "Sat, 28 Nov 2026 06:42:23 GMT"
+    },
+    {
       "title": "Physical AI drives next phase of robotics development - New Electronics",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWnpJdFRmX0RSalp3LXBrckVmTzlfVEpQMGNRRVlpS2dBMzJxbUlaS2lodjlncFJvVmJIMW5ySzRBSUdhWFRWX1J4M3d3b2NzUVBDcjJxU2R0Z3VmRjhkV0lub0hHa3dmZU1hVkFlZTNEM1c5d1NlY0hTUHVvckRZUE1zTko0ckdIYmpudmtzVl9kVEZ4RUFJNm5SSm05S3MyV0ZwNnpB?oc=5",
       "date": "Fri, 27 Nov 2026 11:01:48 GMT"
-    },
-    {
-      "title": "XPENG Achieves New Milestone in Humanoid Robotics as IRON Brings... - Quantisnow",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXJMRDJrQVo1NUhYWTZJcl9YY0ozTUc4a1AtQ0QybnoycUhqY1o4aEI3NERMaF85NjM1WXdPTDZSejFIck9SZGNLblFnZ2tyUl9wb3lJZ3dEelQ0Rm1ZODJxaXo1WW1LSHhVVTNyMnpYWDgwZVFMck1lTmZLQUlMMlV1Q0UzUTJ4ZDRwQjdjQ2kzZGpCcFhSLUdJMHFvVEJ4NlhJSFB3?oc=5",
-      "date": "Thu, 26 Nov 2026 01:30:21 GMT"
     },
     {
       "title": "XPeng Stock Gets a New Growth Catalyst. Humanoid Robot Could Hit the Market in 2027 - TradingView",
@@ -3920,29 +3984,34 @@
       "date": "Fri, 27 Nov 2026 02:03:54 GMT"
     },
     {
-      "title": "Robotics, a robot company, will participate in \"CES 2027\" in Las Vegas in January next year to unvei.. - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5VY2h2b1M2WkExWDBiMC1keGp2QUVpVzNhLTBFQm5rOXNMOFdyN2F0UXdqX3BVVndOaXhvREhWYnpjbFg1TE1FdktSdUdVckE?oc=5",
-      "date": "Thu, 26 Nov 2026 04:22:51 GMT"
-    },
-    {
       "title": "Richtech Robotics (Nasdaq:RR) - Stock Analysis - Simply Wall St",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHd0NlQ1VSNVViWGp6NjRySjE5c3hlU2g0U3ZPSXJkbmk5TUJTRms3V2NERTdvWDd5ZlprRjVvWmQtdWw3c2ZkRS1CM3lHVVN0TnFHVk1hVUdqREpNbzdyM2xfU2ZZbWdMU1VYcW1xWFVaeEZmcTJ3aFhzUXh5UQ?oc=5",
       "date": "Thu, 26 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "T-Robotics to Make CES 2027 Debut, Unveil Manufacturing-Focused Humanoid 'TR-WORKS' - 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MNTRST19aS0xTdkhLaWNxQmFkZDdSMjRuckpuelk4SUZ1UnBpRlBQM3U5SDFxd2NLSWhaQ1VYYVpnZVhnZkNMcTh4NjFEZGNQT1p2OEJ5NFZERTZpZk9XMkd6V0dlZ0pTUlQ1bUFmNkJ1eHQyM08xVmxURQ?oc=5",
-      "date": "Thu, 26 Nov 2026 00:21:41 GMT"
+      "title": "'Physical AI' Gains Ground Ahead of AWS re:Invent as Korean Robotics Firms Race to Commercialize - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NY3lQYjVNM2tBVE9kR3dPVG9uRjN4LVNXS0duMTlVYzBaOURCajMtT19rclBtaF9MU2ZNZjIwN2hobjJkMUlaYnFSMWJPaFRGeUtkcTBjRGZQanJVNXZUZjBLWks?oc=5",
+      "date": "Fri, 27 Nov 2026 01:22:06 GMT"
+    },
+    {
+      "title": "Gain access to 2 new China semiconductor and robotics ETFs on SGX: How do SMC and RBZ compare? - Beansprout - Singapore’s Leading Financial Insights Platform - Growbeansprout.com",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96MnJZeWk0RW5xLXZDMkI0M0hFdmJKQzk4Z2ZQSWQ2ZFg1T18tLWRJY09sdjVoRTZobkp3WXpUTUhzU2ZydldTQVhjNjBKeE5IcV9OWFdzbXZpcUZTRXVKUG1jTFhpdVJvNm9iMVFQalFlaHhX?oc=5",
+      "date": "Fri, 27 Nov 2026 02:13:09 GMT"
+    },
+    {
+      "title": "CLOBOT Unveils Boston Dynamics Spot Live Demo Room in South Korea, Expands Industrial Robotics Business - 로봇신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jOS1BNlo1b01kT3NKYjFMaDZOTkdSX2VnZ1AzYVBRRURWblpWQlN4STJDQ1R4RWF5M2daNDZ3QWFvZ1QwLXY5QTNva1pfdEFfQ2pNRHVmeGlDcjNfY3pnb1ZxMzFRLXgtelRJSA?oc=5",
+      "date": "Fri, 27 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Tesla Stock Forecast: How Much Will TSLA Stock Be Worth in 2030? Can It Hit $3,000? - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVFZibUlDdy02NU1WeTVUWEdZZzAtc1pOLW5HRFgyN2JQYmxIMlRhdTNFZHZUaU9zTFlSTllicUY4dlpCYTFlVXBBN00yeVpRUGVWRl93d3dQQkktRGZCc2lHVnpxUG5RbHFpcy14ZkdvRFVyWGxIajJUTHRSNDJ3c1dQeUxKS0ZaMDZtRlBHd2NEUG9CM01vS2ZhQVpubHo2WW1mYVdCRV8yUUhldWVZWE5MamY4SHBNVTdxM0FONFhqWlZvRXZkUWNZcXk0Q3p2WmRYZzY5RmxGMGI2VGFIZzlQQlE1VngxU0J5X3p5R3ptRDA?oc=5",
+      "date": "Sat, 28 Nov 2026 16:26:44 GMT"
     },
     {
       "title": "Samsung Expands Robotics Push Across Chip Factories and Research - cwibc.co.id",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TX1hBLXAyT05PNnV6T0s2US0zQXk5ajVzdEo4bTFPRW92dXVQZ2YxTEQ5QkNYSWw4Q0tmMl9PLWgwaGhOeGVLdGFyYTN5Nnc5QURsVVJyRm5sSEpUdHVUaDdUcC1VNVk?oc=5",
       "date": "Fri, 27 Nov 2026 04:39:03 GMT"
-    },
-    {
-      "title": "'Physical AI' Gains Ground Ahead of AWS re:Invent as Korean Robotics Firms Race to Commercialize - 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NY3lQYjVNM2tBVE9kR3dPVG9uRjN4LVNXS0duMTlVYzBaOURCajMtT19rclBtaF9MU2ZNZjIwN2hobjJkMUlaYnFSMWJPaFRGeUtkcTBjRGZQanJVNXZUZjBLWks?oc=5",
-      "date": "Fri, 27 Nov 2026 01:22:06 GMT"
     },
     {
       "title": "Everyone Loves Robots, but Wall Street Is Still Throwing Darts at the Valuation Board - The Dark Side Of The Boom",
@@ -3955,6 +4024,11 @@
       "date": "Fri, 27 Nov 2026 04:24:00 GMT"
     },
     {
+      "title": "Volvo puts humanoid robots to work at Belgium plant as automakers chase factory automation - Automotive News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oWjgwR3VhLUdIMy11bFhtamc3Sk5aNVFEcDZmOWhaS0JObmF5Q21XZWRUbVhWNnlHNWN6cGVScU1yVFFqNVJ6VnpoS3IySDVocm5Zam40bDgxNmJGaE9Tajd2LTRRRkliNHVld1J6RDM3bzNnLWRPVzY2d1dXdw?oc=5",
+      "date": "Thu, 26 Nov 2026 11:00:00 GMT"
+    },
+    {
       "title": "Qualcomm, Cava, and Dutch Bros Earnings and a Robotics IPO - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMVlJaVZ1VVlld0t4bEs2djlsSUItWlVYTktEcVRqWnFneml2OEx4YkQ4ZHR6OGlFZWlsX09zSTRMRUVSVnhXUGZteHRqNHk1cUVDN0h6dm42WlZGM0Y2NTJaOU1LRVh1bW51YWRCeVNTU3lmdVpQUERHd2ZIQWlYdXVGVmZNaS1TdGFHMXRzVlY0Yk1SMk9xTnN3UHYxcldJ?oc=5",
       "date": "Fri, 27 Nov 2026 17:46:02 GMT"
@@ -3965,9 +4039,9 @@
       "date": "Thu, 26 Nov 2026 09:20:07 GMT"
     },
     {
-      "title": "Humanoid robots meet factory reality on Toyota's home turf - Nikkei Asia",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRkNydHYzUGtQY1NiNDZ3OVpxblkyNlZGRU5fUFAzUy1neDRZdk5Lc0J6LXloMVFSVXN6ZG4wbzFHTy1KanFVcXdWOTVYQWZjVVhQU0tLRVFSaHVnWGhUU2lScWdaam1paHB6cGdaSWZTZjgtbXVFRnRJZXdISzRhUGJJNEtNU3NfcVRUdzlWc2ZrWWJrMnpubjY2cTRadkxWOTJBMHBB?oc=5",
-      "date": "Thu, 26 Nov 2026 04:10:00 GMT"
+      "title": "Nvidia Stock Has Found Its Next Big Catalyst, Making the Stock a Once-in-a-Decade Buying Opportunity. - Eastern Progress",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPd2pRakt2UnlEVE93Mkh4UV9oLWJ5aW9OallvMmFhVXR3M05PUFRqdzZFVkJtSlJpVEpwa2dxX3pQcDNmUEFXWXJhNC16QWszNHhkRU5jMzJZUEVfajhRZFhDTkxOX05vMkl3Yi1TVkgwcEtXUFNPemQ0b1ByRVllTG5MMnVJQ3lsbU4ycjgtWURwUWFrOUZWM1pyczI4MWRwaDJuSXliQTc4NDJpSWh2aHo5c2xyN1JMY0JhTlYwS2o5Z3pCeUplMjJFU0YtaG9EYWJyZzc5ODEtRVY0SzVjam8tc2lVNGdyVzJj?oc=5",
+      "date": "Thu, 26 Nov 2026 18:17:02 GMT"
     },
     {
       "title": "Neura Robotics partners with Costa Group to develop Aragón’s physical AI ambitions - Robotics & Automation News",
@@ -3975,29 +4049,24 @@
       "date": "Fri, 27 Nov 2026 12:03:09 GMT"
     },
     {
-      "title": "Tesla quietly sets up a company at German machine maker EMAG’s HQ - Electrek",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcU05UHZ4Q0tzTEpxZTRNY1ZsU2pmckZmRkU0VXh0Z282eVRmQl92S2xTSHVOTW9KQzZQNVJzdW9Ta3ZXLVhycGNvV1h4X1J6T3pDdnZ3cldLNzNSc2hVQVFnOVhsWW84WEtaemp5N216THV4T0hxTjRrNGR6ak4tNkJR?oc=5",
-      "date": "Wed, 25 Nov 2026 21:00:00 GMT"
-    },
-    {
       "title": "China's Robot Revolution — From AI Showpieces to a $138 Billion Industry - The Dark Side Of The Boom",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM1NWR0ZBU3NZRWh1TzNIQXdLSTBHb0pZSzJuWXpHWVBmNHhpMWhQYnEwdURrODRhaFpNSDhUalFZUFhXS1JiUm8tcTRnbkV3by05X3ZEYTc5ZWgtWUJzSDkyWUxVdWVYcGowLXRjZGlobEI4ZDNhMGh2LW1fQ1ZGZ3dfd00yNnVGamMxcUFZOA?oc=5",
       "date": "Fri, 27 Nov 2026 11:02:25 GMT"
     },
     {
-      "title": "When smart manufacturers stop following the cloud - Smart Industry",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaXMyUDduT1RUSEtubng5c291MjZ1dkh2VEZYeVZnSU1ZRlNZUXl4M2w3dldXb3VXdkNWOHNNT2F5TmlsYndxZjllQjFsdlBibmpHU3Vzc1hRSTVIUVQ3OUVkZ3FURWgxUXctN0l3UDR3R29naEotTHJFQUtWTkl6S0lZWDMtRmVSX2Y5d3N4MkdwUFkzbXUwam8xVGRvZWVHbW41UEtsX0pKMFNxczBrZFRnRnpRVUJZY2dyN1ZYR3l5bUhROHE1UnhmaUtjdGZCc2pNQkJzUHRLRUhiT0JV?oc=5",
-      "date": "Fri, 27 Nov 2026 13:08:46 GMT"
+      "title": "Schaeffler AG (SHA0.DE) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MTzNMeU1XQlp4ODk0c05ZLVRaQ0E4cXM4bS1JUjJsVTFubFVKRk9EUmFQVk9wMlJ3SW9OSGFSUFlOZXNqQXRqU3dGTjlaLUJ5ZUpTSGdB?oc=5",
+      "date": "Thu, 26 Nov 2026 14:02:02 GMT"
     },
     {
-      "title": "Pudu Robotics Accelerates APAC and Middle East Expansion with 300% Growth and Strengthened Strategic Partnerships - PR Newswire UK",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZW1yRVIzTTRVWG95Mzhub05XWGpQSWpWREdKUjhhQkJDaHgwYVFKSUxGRDBSVXlUUWZ0Y0E5ZU1IUnJpR3gtNUYyTWFnR1I4bHBGTzE0bEJSempTMXY2M1JwMjhKVVNmV3RUSDNNNlZaeDZ0QW1palhIMXBXeUtFNnR6dWp1cWxkRUtPYzNsb0V2T1ZhNVZEckhmRXpjTDBKVzVRMm5QT1lCc2RfbFItcUV1NV9rQ1dkMVd5Vl91aEotN1gzTUZQcDBkeGx5cG5nR0RITjFIVWhlaHlRUzR0Z00zM3BSZW42UHdyT3RhZ3IzWklGdFRWRFNBck9SU1E?oc=5",
-      "date": "Fri, 27 Nov 2026 12:57:00 GMT"
+      "title": "Samsung Electronics to unveil first humanoid robot at CES next year… Pushing for deployment in manufacturing sites - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wRTZWcGZIa1BaemtVbE1MQUZpbWtvdTkwbGNKWXcyM2RySDdCSEhSWVVUQTRVU3JESVlrZWhFaWQtdUhNSmk3VVJteGdhRUlDUFluekVENGlGcVlVTE5ROVQwVUR6RVIxOUZ4ZU85OUM?oc=5",
+      "date": "Sun, 29 Nov 2026 02:20:04 GMT"
     },
     {
-      "title": "Zoomlion showcases 300-tonne electric crawler crane at Bauma China - Cranes & Lifting",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQclEyWmI5MkRDb1c0X05VU2stX1Zpd1dWdTZSOHJKdnhNUnpxSHJEQ0Y4WDFrT1NpZ2VlS3Bzc2ItM0FhXzBxOHdQaXNFSTlLODdFa0hYbmJBMFVNQ2M3X1YzOVpKeTYzbk0xLWdLYUc2NlBtc1JxQTFHYnV4cEN4R2tqTk5pV19Qd0dvRk51ckhXWjFuS0xXVDVIUWNhV0tPb2NudzRn?oc=5",
-      "date": "Wed, 25 Nov 2026 21:52:39 GMT"
+      "title": "XPeng plans mass production of IRON humanoid ro... - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQlp1c2Q1T3NocHRuV3dfMFg4c2s3YURuWEE4V1E3UVJSSkV4Q0pDX3A2MlJUb3hVVU9SeWcyVmVpVU12S19RTjF1ZXB4aWxTNEZDS3R1b3kyaGQ5Tm9nZGhPSUdWbEJHaUpmOWpfTDgxaDJJWUhZYlFha1I0YWg0T29oX0hHT2E3Z05n?oc=5",
+      "date": "Fri, 27 Nov 2026 04:25:00 GMT"
     },
     {
       "title": "Tesla stock: Acquisition plans for German supplier EMAG emerge - ad-hoc-news.de",
@@ -4010,14 +4079,14 @@
       "date": "Fri, 27 Nov 2026 13:03:51 GMT"
     },
     {
-      "title": "China Humanoid Robots Show Off Boxing, Football And Everyday Skills At Shenzhen High-Tech Fair - Wake Up Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuVWpWVGlKWEoxSHdUUFRjQWZOV2tDbm5NM19aV0JGQ1pYSGhUWkM2eWdWTFlXWHRjbWo2cl8yTllDOFl0WUVTVXVYdXVjTkVidzJpTFNFczZJazQxSk1v?oc=5",
-      "date": "Sat, 28 Nov 2026 05:30:36 GMT"
-    },
-    {
       "title": "New IRON humanoid robot unveiled in China amazes the public - Zamin.uz",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORHgwcUNDbTlKWHpLR3NDenJLUC0ybVUtVGVnYm01MHl2NkFoZW1zek4tLXFXV3A2VHk3VDhDQlhMVW5vRnpQSkZkS0xFQ2UtMi1tTlZsaXFVZVU2NDVRTXd4YXFtdjZ0SkxCbkNubVNYR3dRZXVlY2ozOGh2QmFvWC12X1ZPTU9kSnh6Q3VGckZ5VmhqYURENjhsMzZKWThsSGMzRg?oc=5",
       "date": "Fri, 27 Nov 2026 10:09:00 GMT"
+    },
+    {
+      "title": "China Humanoid Robots Show Off Boxing, Football And Everyday Skills At Shenzhen High-Tech Fair - Wake Up Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuVWpWVGlKWEoxSHdUUFRjQWZOV2tDbm5NM19aV0JGQ1pYSGhUWkM2eWdWTFlXWHRjbWo2cl8yTllDOFl0WUVTVXVYdXVjTkVidzJpTFNFczZJazQxSk1v?oc=5",
+      "date": "Sat, 28 Nov 2026 05:30:36 GMT"
     },
     {
       "title": "Samsung to Bring Robots Into Chip Plants by 2028 - Wisevoter",
@@ -4028,6 +4097,11 @@
       "title": "Volvo: Humanoid robots enter car production - SecNews.gr",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LOUxpY2lZSFdCT1RQaHZRVHBMRTdJVVdNcFlVQ3p2V1NnVWlzOU1DUjFkZWN6UTg4WkJROTZmbmdjYkVrLUVmV19taFM5NngwdUtucnU0TjJLMWU4V1ZfV2QxSURRTGhrRDRGQmJYX0lQRVVmc3pVNg?oc=5",
       "date": "Fri, 27 Nov 2026 12:14:00 GMT"
+    },
+    {
+      "title": "Samsung plans humanoid robot debut at CES with focus on factory tasks: Reports - Business Upturn",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSmg2Y3EyYmMza0VPbGlfbkFMTTAyOVlfVV9nbXNMWmdJM2NRb2lPYUNnXzhSSWU4U1A3b0VXTVVPMmczdnVyV1lVNlZzbG9rZ1hJTUFUSGNaeWdNM2o0NmJraFdVTFV1SUMxWGZPOG14a0ZvTGt5WUdCaEE1Q2NjMWpDLTBBUXNobGRKQ1g0dXpsSU95UktEY2hTZ09FZTltZDJlcUZycWVtZlhabVhRUVdSWUROSjA?oc=5",
+      "date": "Sun, 29 Nov 2026 04:42:02 GMT"
     },
     {
       "title": "Samsung Expands Robotics Push Across Chip Fabs and CES 2027 - SuaraGarut.ID",
@@ -4042,7 +4116,7 @@
     {
       "title": "Broadcom: Sideways for Nearly Two Months After Earnings, Is Now a Buying Opportunity? - TradingKey",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5relA1QnNfRGxaRU1MUmxFc3gzRW42R0x5dVZNVXh3cjN1ODN3OGt0OG04Ym5NVXRiNExVX3RKbndIM3JqcHVVMGRMUTZvczc1Mkh4TFhNSDlEemQxMEp0X1ZDcDM4MGtPOTZoaDlJTlZXZw?oc=5",
-      "date": "Sat, 28 Nov 2026 04:07:32 GMT"
+      "date": "Sat, 28 Nov 2026 17:55:48 GMT"
     },
     {
       "title": "Robbyant open-sources AI models to improve robotic navigation and spatial memory - Robotics & Automation News",
@@ -4055,94 +4129,19 @@
       "date": "Fri, 27 Nov 2026 14:43:59 GMT"
     },
     {
+      "title": "Tom Galluzzo - Co-founder and Former CEO and CTO, Onward Robotics - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1PRGg4SjI1aTdhTFRqaWFwWFhpLWN0RW1IRG5SR0YyMmlyR1BTX1N0RGlOM3RwaU1pMUVIc1V4R1pabFF3NWhF?oc=5",
+      "date": "Sat, 28 Nov 2026 18:04:44 GMT"
+    },
+    {
       "title": "Top 10 Best Deep Tech Companies In India In 2027 - Inventiva",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXlXVHhnRE5tX2UwSzNlS2N3MW9GOUF5S0tjeUsxbkFxTUtlNGc2QXJFM25EMXpPMU9wZUd3M2ZBTnpSWENOVTVmWUstVlJDNldzZHZFQmVLN0laUGY2aTNYaGxvMkJ0a0EzaHh5N2dsTmZjeUtRRzdsSDV0LWFQS1loS3hHUFpYNjZrTQ?oc=5",
       "date": "Thu, 26 Nov 2026 16:02:57 GMT"
     },
     {
-      "title": "The hidden environmental cost of AI data centers - DW.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWUpYbjhCemF4MnFWUVZVY1BoSlIzZGhaMFhoaW5lX01rek9Oc0otYWZhcW0zenZHRWpISjNVUTlONncxSVNRR0pfUE5aZmZpcl9NRjJsRW5TMmZWOTJ5RDEtREdhZndkdWliVU1BN3VuNlhHWjdXS01QX2ZTMWhiS0txaExpclNJ0gGIAUFVX3lxTE14UGg0b2FyUW5pVW1PNF9LYnlkVVhIVElxeHE2bzVwazQ0ZVZGUkRFRHcwcFlZVGx5OWVMTnRwdGlVMThpRkRzd2FzMGZQajNid09wVmxITUwtRjNrVVppaFc5Z2ZuVXk4TnN3aVZIckN5aUFXN3RyV1Z5NHBZWU5YcWVwdURoUGE?oc=5",
-      "date": "Sat, 28 Nov 2026 00:54:07 GMT"
-    },
-    {
-      "title": "Google funds Ohio grid upgrade for faster data centre power - ET Datacenters",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNeXpiYV9hWHV3U0VQV2ZCd0pVN29VT0RWdXVIWV9vNDZQbTVrVDhtVGsxWVltZ2ZfTkY5N3d2UVc3Qmw4VnNzMlVQYWI1V1I5bDZNdDljbmdoZDJaVTdWYlBDdXdNSEFuWDVKQm1IQzMxMm1NVlN2aGF3bHVXRDY3Ry1kZUs5a1gtMmVrSHFORHduY2dNdm5xSUhzTUh5UGhweEhxSXFMSXdZVTNuNGJHcDhnMEtOU2RJbTF0ckJ5THBSMXVvWDFDZmVlM3lhSUNNRjU4MEtWNDFPRUxaNkFhZWpBZ0lrbkdX0gHuAUFVX3lxTE9GYkU1eGxEN21JRWxTbUhSZmtIelh1VTYyNE02YnpjWTJqU3N3UUo4bk9BN1A1eGhncElsUjhnd3B5Tmo3aXFITGk3T0szeEpYUG9KNEo5TVdlVXQ3YmZtTjVtcTdqV0hYRi1Fc1Iwb21Tc0hHNHoxY0dMekVjT2FyVmtjVUNlSU1vZnhDZlFtZVZFNFBWc2lMWUNXVElVYVE0Y2NiMWQ3ZFRkWElLdWVvclVkdHY5YlR0Z3BNUUVpbHBBbTJVbThnVGh5UWt6UHJlQnVwTlFTRlktaC1jYUdSSXBTWGFSTjNLMHo1eGc?oc=5",
-      "date": "Fri, 27 Nov 2026 07:53:51 GMT"
-    },
-    {
-      "title": "Anthropic, Meta and Microsoft Join AI Data Center Talks in Japan - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRG83SGxLLTlUNUNuOGJwcTV3T1oyZ042YUIxUUNwLS05eXU0MDVxY2hlWDJQYjBKLUJxb3YtUGs5dzFkZ21ISFY0cmhRTEZWUnZEcVdqY0UwRURpQVdLVDUtdW5BaUxqTVJtMlYxNlZUSktiR1BHNnZHbHlPaUMyaGRkYVhKWk1ydWlwcjIwZkp1SHVjZmZFdkR4d2FkZmkxTlJYTUNYVjJvenJwazVYTTlHUXlITEZoOHFLNWt4Mmo?oc=5",
-      "date": "Fri, 27 Nov 2026 14:38:01 GMT"
-    },
-    {
-      "title": "Target $140 Entries, $240 Exits After Ken Griffin and Citadel’s Distressed Bloom Energy Buy - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSk1nZkhWTUJILThFVXhVamVRWjNsWEVsNVVEaDE5N1NvT0FkYXVnbTBveVFZUHVpdHZldm5tYk95cVVNTG1RSzNNRmxSNUZaMFA2bHlEV1BRaXQ2ZGwwaWZTc1cwOUFOUnVhcEhtY2hVRXBBTEM2Y3ZlSUhObDh1RDlsd0I1VE1qaWw1X0lyLV9TeGFpMXBBMjI3S0Y5WW13NjBYUElvYWRGaDZQWUdoQzl3OTc5MmR1N0tqUnU1RHBidUlHajB3eXBRNA?oc=5",
-      "date": "Fri, 27 Nov 2026 17:45:00 GMT"
-    },
-    {
-      "title": "Harvard study puts spotlight on resource demands of AI, Pax Silica - Inquirer.net",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcU5CdXFmZzBPOGhmNDdKbV9UN2N2Q3pzQ09vZkpWelBDN28yc0xGWW9PSWdzOWVfOS13cUo4NnYxR1F5emFUMlQ0MGR5Q1k5amk3TVdfekdZNFg2V1E4bDFTWWxmNHpGN1B5VjZNcWJOV2pMeUlkM0xVdFdka0NtWWswb1lMRlA2VFhwQzdHc2dIR2VVbWhZMVlWWG5zaXlzaEg0Y3VB0gGrAUFVX3lxTE84WU1WVlFic1h5d2Q1b213LXVYbkxFU0NXNUxxdmVuN0ZuVmx3NmdHaVlIV0lpUWxOM0cwMzNTY2U0aGpjVkI0LVhBWlFIenFfVFNKUDlGeml0NzRoa1JiZUJnSVJBUFdtcGM3RFlrRm9CVkd1ZWlqRHFPQlRzRXhtTV9pcmVxcmlKM2YxcUNWNkRFa1dsV0tSWVRYWjJKUmxJOFQ1Tjc4OFJSTQ?oc=5",
-      "date": "Thu, 26 Nov 2026 03:39:00 GMT"
-    },
-    {
-      "title": "SpaceX Details Self-Contained Power and Water Plan for Arizona AI Site as Progressive NGO Mobilizes Opposition - California Globe",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa3FOUjRNRzg1VGh4N011QkVGWm5OWlU0eGVENlNmZ2M5cEt0bXR5OGx0OTdhTjN1ZkxlT2JXdEZVLXNYZUNwTEtob2doNGQ4eW4zNktQc3RJWWxFMlNoRFBhNE83dHZMWlQtSFd5Q0pQYk42ZTdoMkhRQUEyS2RoMk9iQklSUDVRU0JrVFlSd1BTaW5saVZoQUFQNEZRZHZ1NzkxeDk0RUVSMFFfWDB3cHZxYlYyM0d2OGpwRkUzT1pScS05SDVab2p6RmZEQXh4cTN5N0xtZTF4dw?oc=5",
-      "date": "Wed, 25 Nov 2026 21:43:28 GMT"
-    },
-    {
-      "title": "Putin Orders Update to AI Strategy Through 2036, Sets Four Hard Requirements for Homegrown Models - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zQlA0ODhTSWNKRnVXMXhXUVRDOE9SWnRqSVI3X1lNNGtyM1o5Y09lQkpuUmN0YmNGZnhlaTZWbjE1N2VXVC05V3RVTkVDVmdSYkZlU2dXTjQ5RWZuREVTdWZVZEV4MWF4MDE0WGpObVNva256dlE?oc=5",
-      "date": "Fri, 27 Nov 2026 03:35:00 GMT"
-    },
-    {
-      "title": "SpaceX Bets on Space Data Centers: Will Space Become the Future of AI Investments? - entARABI",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPamdjMnVNZkhkZ1pUeFNzc2JhY01TcXZfREFXMTJsQ0IwcVdzcmp2MWZybXV4QUZPdUk4ODJ5V0RBOFduZEVrUzRXX0hNekt2QkVwNVQ1TTJja3BHTlpKWlZLQTFGNFRtRkpWSS1iNDNTSlpKQ3N3UVBQTENqaElkdjN3dVk3UDhxanZiWjJIUWRGOHdocVB6VEFiT0gwNi1RYjRF?oc=5",
-      "date": "Thu, 26 Nov 2026 17:13:45 GMT"
-    },
-    {
-      "title": "Vertiv Holdings Co (NYSE:VRT) - Stock Analysis - Simply Wall St",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51a0NKWVdfUHBqeG9pT2RPOTQ1UVU4UWZnSVhKVlhIRFZvTjRPcGZHYWhkbDloQ3V5NDNrdUVMeU5XbnBSX3Ixb0hZZ3pVZFFXQTdOdTgyTmQ4aG9pZ0pFSElTSU1xazM4Um96TElfRmpaTUExdTdsd0ZvVzRqdw?oc=5",
-      "date": "Thu, 26 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Europe data centres face grid delays, new power strategies emerge - ET Datacenters",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWmZ2SDUyMzU2Um56czZoNnlrS19zQkNXaVA1aXRFVDdrWUdIeGdMYTkwY3JYQ05Ha3JCMmZqWXd3VkdOQVF5Z0M5TERyZWNBTk5kYVRQZDdGOTBPTDRzeUJ1S08zWFFBT3lpSEdEUHgwTXBQeU9tSVhtLVdXcnNJSFNfSE5mSVM2eW0tYTBKazBrcXFxTEV0WnozV05ScEFPZmlXbnYyTjlGVWRoOHh3SXAyNGhwZHJGUVlTdllXQWhmaVlkYTNXdXo4S01ZRkZvem5SQU5SVXU3VHpVdVZvMURPU01QOEd5Z3FyWGFZa9IB9AFBVV95cUxQTEZ6MS1kSWFPUEpnSHdBbmZlbWZSTURGWG05Nlp6MXVPT2k3Y0pVM0UwYlBfM1BwWDZmZGFLZ0FfNGt4LVhNc3lONmhhZGZtUVYtTk5wWXpLYkVKNWxCX0FjVmlxelFqTGlMNnRrMUdfQWlXYnhoa3ZtUlVyMHpsc2pScWZzNF9YdWh3SkdvdDZQWG9xdmR1d0RXelRjYndKSGxtYWVONXFqbGJhVnZieUlHVE1EaEhhNGwyYjFfZGI3bmxxa29QQUpWb200amRyQ3JMMU9Cdmp1dS1uNlNTUXFZa0s1UmRwSDBfcVJQRDZIN01O?oc=5",
-      "date": "Thu, 26 Nov 2026 04:35:19 GMT"
-    },
-    {
-      "title": "Beyond the AI boom: A framework for evaluating data center bonds - T. Rowe Price",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcW1pRzJVNDlsZjc5YVNKQzV0b1h3THlyOVFqVjFjaGt2SFU1OVl5dko4X3ZKaTlmX2lvdGFFVzk5bWRnOElxWG9nR3ZJOWNaYi1zMTFZWGRqMVdpUDk4d3ljT1gxa012RTdpS25YWERCMDZEbmVSQ2VBSGtRaVNfMWprWGtNS1piSkhnd1dwTGlaWkVvOEpYeEV5YmNub1FUbFU3UVN4dmt4SW1HMUdhTXNoU0Ewdlcyalh1V0o5aGpLLWpz?oc=5",
-      "date": "Fri, 27 Nov 2026 19:23:45 GMT"
-    },
-    {
-      "title": "How Israel is fast-tracking data centres in bid to become ‘AI superpower’ - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVXVnQS1aRXA2Q3dIa3IxTDJPeDBBQkZKZmlzdGxKMnU2bWpFdjllYnprbGM5ZWhDeHpGckhuVTE5Q2VPaTJha2ZCNkJ4aGYwYnE5U0ZTMWNyT250THF6anFFYWszU3dEeVdlbF9PeUZMM0JSc3ZWZDNYaFIwbGd6VWgtZW5IcmxIc0x6SExrTzlsWmxieVZoS202eU5RWUljR3FNdGZ1Vjk4UFpkWHJ5c0VwY9IBuAFBVV95cUxQVUIxemc0QzJUS3FqX0NGVDg0OHF3Z0QzNE1qTVdMQlVRQnhzM0lwd0M0OUp1NWMzVHh4aVFONElMVy1KMnpHUDFvUERJWmprYk4wX3lUR21GbDVOdkcyUzlDeTFtZFBpUkFNM2VRRkRhNnJCbDM1dHV1dGV4SkNzVlVFZ1l5UmRFemJuR2JwTDN0d255Qng2Yll0SkFVSnZCQzFCbVg1dWdjQjVCMTlIRXdUM29GVndW?oc=5",
-      "date": "Sat, 28 Nov 2026 07:26:51 GMT"
-    },
-    {
-      "title": "From pilot to production: Three enterprise AI infrastructure decisions that matter - Data Center Dynamics",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbEh5MWxIcXlBbWc5bTJpdVpvcWtuQlhnMGpPd1VUTTdDRDB0X0ZQRTFSV3ZESm4tWVdBc05LY1Z4aTRaUWdsaUNUbEhvdmZ6NkZ3S3ZlOTVZR0I3aVlDMmRxTDBZazhvU1RyMnZBSHBHMEtXVFNQX290T09zeWlPT01XNi1OOWpReGxrdi1OSXZTajdnSlNNdG02b3dDVzN5OXEyTzJ6a0JVNVlYX2ZDd1Bta25Samc1Sl9HazFLYWhXdFRiWFVvNA?oc=5",
-      "date": "Sat, 28 Nov 2026 16:02:30 GMT"
-    },
-    {
-      "title": "Armenia to Link Power Network with Azerbaijan and Turkey for AI Energy - The Armenian Mirror-Spectator",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRjNwSnhrREtTdFU1Nmxjd3JJNWVUMVJkWUNabUxzY25IamNiY3pkckNKeW1sdjV3dFdGaHIzOHUzY3FnbGZEWndNWFNzUnFCX1FOTGJrYjRrdENJMW1RdXJ6UTNNcnFQX05Jbzk0NXZSRFBsMEZFM2FCRE80eGlWYnZNdkJMS1BsVk5teEpoVmo4WU81WUYzUjFFeUltd0g2LXdzWGhHM2IwQzB3bzN3?oc=5",
-      "date": "Fri, 27 Nov 2026 13:36:04 GMT"
-    },
-    {
-      "title": "nVent Electric (NVT) Brings AI Data Center Cooling And Power Systems To SC26 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDZ2YjhaUm1jOF92V1NiWGwtVjhia1VDMTBGeXlKRXFuU0JfbGtBVVBzWm5xMVk3TE00ZjhxUnBWemVsX2VlcVhTUjFra1FmZ3N6VFdPcWUtblMyY3R3dGhSaFBNbHZQYm1fT0NVSWtYNVZXWjc5enNwZTcwTlRwSkw0U1FHQlRwN19tWmZ4LVpQNWMwaWpV?oc=5",
-      "date": "Thu, 26 Nov 2026 17:13:31 GMT"
-    },
-    {
-      "title": "The Power Behind AI: Why Electricity and Grid Access Are Becoming Financial Market Variables - Global Banking & Finance Review",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdmtXcEdmQ1ZZd2JIeTlsVGlxUmN0OHhUS3cwTWVNT2x1VkNpMWhIS3RabGswTnJnNVV6QjI4Q2ZNUjk3cXhJY3dYWXhhdUtsTVNSc3FqUkd6SXo1N2FmdmIwVlhlNGxtcFVnblNIQWkzNzVjTlNkTjFtbEhZWUxqWnBsOEpWeElfMjNEcEYtRW0tSEJRMkJNTG5xVFB4azY5VG5mMmpJSGhyTFpsc2lqVEZ2ZEJjQldadUhOclI1ZmoxX01fcFRHSDBQWXQ?oc=5",
-      "date": "Thu, 26 Nov 2026 08:12:43 GMT"
-    },
-    {
-      "title": "US approves SpaceX plan to send a million data satellites to space - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KMGNuQ0YwUmpnNHZpaThEbUQzVEhfZXB3ZnNpRk9Renc0bkVxQm9CbFNRU3lXTzlfYmlOT0R2aW1Bdkl2YmtsUXpETGs2bnZQNmtlSlMtdnRpamc?oc=5",
-      "date": "Thu, 26 Nov 2026 09:27:44 GMT"
+      "title": "Rick Cohen - Chairman & CEO, Symbotic - yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5tSGFpQWNrNHJYLVJYSDhNSWF6dWxEMzc4bGVndHNvTUFYdGJsNDN2M0FtdUJQVk9ULXpCUDdXcmdtaFUw?oc=5",
+      "date": "Sat, 28 Nov 2026 11:54:52 GMT"
     }
   ],
   "version": "4.2.2",
@@ -4180,102 +4179,102 @@
           "Yahoo: HTTP Error 404: Not Found"
         ]
       },
-      "DELL": {
+      "MPWR": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "DHR": {
+      "MRVL": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "EMR": {
+      "MSFT": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "ETN": {
+      "MU": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "FANUY": {
+      "NOW": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "GLW": {
+      "NVDA": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "GOOGL": {
+      "NVT": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "HON": {
+      "ONDS": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "HUBB": {
+      "ONTO": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "INTC": {
+      "OUST": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "ISRG": {
+      "PATH": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "JOBY": {
+      "PDYN": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "KLAC": {
+      "PLTR": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "KTOS": {
+      "PWR": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "LAZR": {
+      "QCOM": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "LITE": {
+      "RCAT": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "JBL": {
+      "ROK": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "LRCX": {
+      "RR": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "MBLY": {
+      "SERV": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
       },
-      "META": {
+      "SIEGY": {
         "status": "ok",
         "provider": "Yahoo",
         "date": "2026-11-27"
