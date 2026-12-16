@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:02:24.214209+00:00",
+  "generated_at": "2026-12-16T17:08:53.031520+00:00",
   "source": "Google News RSS",
   "queries": [
     "artificial intelligence robotics stocks companies contracts earnings",
@@ -9,9 +9,1072 @@
     "warehouse automation machine vision autonomous systems listed company",
     "AI infrastructure cooling energy grid power public company"
   ],
-  "scan_status": "no_sources",
-  "articles_collected": 0,
+  "scan_status": "ok",
+  "articles_collected": 153,
   "companies": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "sector": "AI chips",
+      "mentions": 8,
+      "news": [
+        {
+          "title": "NVIDIA (NasdaqGS:NVDA) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CYnhDTTdpaHRkWTdzSml2dUtCUXA1R1phaFlmdTVhUE5lcW81bnIzZzY4d3Q3R1R1QVJhc2R5MDRULU5fUkk3TUJmWDl1Q2xfc2k4WXo4RlN3aXc5WWRNbjR3Q1VvdE1mVnpmc1Q5dTFJekxWeTJMeWszbXk?oc=5",
+          "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "NVIDIA Market Value Plummets: $2.9 Trillion Evaporation Shakes Global Tech Sector - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9idmJJcHZVNVhQSjRQb052YTVvQWRQX3VYa2xtNV9fX0JhRGZwN3cxZUxibUt5Yy05UVVNeHJwWk1RRXZxM3Bna1A1WnlBakZKMzZn?oc=5",
+          "date": "Wed, 16 Dec 2026 02:20:45 GMT"
+        },
+        {
+          "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+          "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Buy Nvidia Under $128: Michael Burry Bet Against It, Yet 26 of 63 Top Funds Made NVDA #1 - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2xQQ2ZoSzBNbExtWi1Fc21adklma3J5SGlNdm9ObDBMb3J5NGZ0Wk1mRHJBM0Nwb1NFSHdFU0ZCbGFfUkVFMVp3VEpsVHFVVmZzbUlIYVlEYzh3N3lWcEFiRTllRURaTXBadnFSUU9fTVNpejdQMFo3b29FX3pUcjE0bmlZRmZzSHZ3bHI3alFBZXdhTkhlV3l2Q2hndTZDbC1ES09teUJMaERSYmxyQ1oxVjN0anBSdWtlaVkwcDdSN25FUmVn?oc=5",
+          "date": "Tue, 15 Dec 2026 12:15:00 GMT"
+        },
+        {
+          "title": "Cathie Wood's ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT0szcWRzNU9GNnAtNUlvdC1QZHpoQjh2a3FTZHZKOGk5OC04N042aXk0bzRUQkFxMGQtSzdBVnZnX1ZfUkRHd3JMZjVjbkRtZWNlSTJ5dThfUS1XaV9OSUI0ZTNraU5WakdibXFrSVBWQ0Fqa1NjY1JNaGw1MURab184R0pmTDNDOFlEZm1iS2pxQjFqdmFmb1pua3M1eThncmV0SXpfdmZVVHFVVElieldPWlRYOWhLY1YyNnpmUTgzS0NweVF3Z0F4RGpWZHh5cUNJbVhTLWlxN09IZkxxUHNwSmYwa0VhLWdjMlBTaEc3cmhUN043SDJVQUtkbnhrZHhSVlFzWWk?oc=5",
+          "date": "Mon, 14 Dec 2026 19:57:00 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 86,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2022",
+        "revenue_usd": 26914000000,
+        "net_income_usd": 120067000000,
+        "revenue_growth_pct": 61.4,
+        "net_margin_pct": 446.1,
+        "operating_cash_flow_usd": 102718000000,
+        "free_cash_flow_usd": 102579265000,
+        "cash_usd": 10605000000,
+        "debt_usd": 8468000000,
+        "financial_health_score": 100,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 24000000000,
+        "shares_as_of": "2026-12-07",
+        "revenue_period_end": "2022-01-30",
+        "net_income_period_end": "2026-01-25",
+        "cash_flow_period_end": "2026-01-25",
+        "capex_period_end": "2012-01-29",
+        "as_of": "2026-12-15T10:02:08.906376+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1045810"
+      },
+      "price": {
+        "close_usd": 123.62,
+        "date": "2026-12-14",
+        "age_days": 1,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-15T10:02:20.991262+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 2966880000000,
+        "ps": null,
+        "pe": 24.71,
+        "fcf_yield_pct": null,
+        "share_date": "2026-12-07",
+        "price_date": "2026-12-14",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "sector": "Semiconductors",
+      "mentions": 5,
+      "news": [
+        {
+          "title": "Best Artificial Intelligence (AI) Stocks to Buy Now December 2026 - Zacks Investment Research",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wSGYyaVJkMGxYb0VoVEV5Nl84Y1g3UmxvV2ZGZ1ZkUmZNTmZ0TzkxZS1fNUl4eU03V3hJM1ZrVWxOempfVGNJdGowX0x5UHRMTjhWYnhqT21QSTJiWHlodkRKVmpWYllwQUhOLUxKdjRodzAxeDgxTw?oc=5",
+          "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence - Robotics Tomorrow",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+          "date": "Tue, 15 Dec 2026 20:35:48 GMT"
+        },
+        {
+          "title": "2026, The \"Alliance of Also-Rans\" in Embodied Intelligence - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TSGR4LWdMaHVmemxhOEFxcmd5cFJJanB2QjNyYmdTck1xbUctYmY0V0wwbURjNG04M0E5cU1mNzJycXc4dFQ4XzR3Z3M4cF9tdjlF?oc=5",
+          "date": "Wed, 16 Dec 2026 04:10:51 GMT"
+        },
+        {
+          "title": "Is that embodied intelligence, dancing so smoothly? - Longbridge",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZNnpnOGNrV3ljTWs1aTlGdTVoelhZUFlsRDc2Q2lIOUowbGtWalNRbmQ3a2F6eXpvVk1CZ2FoTTdrZ3JhZkJKbVVnb1BBOHhfUjNR?oc=5",
+          "date": "Wed, 16 Dec 2026 02:12:06 GMT"
+        },
+        {
+          "title": "Dubai and the globalisation of China’s robotics revolution - Intelligent CIO",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWdrOHFybjVGcFkwc2F1YVBJcFdBZkR3UjN0MWU0aHJ5NkVqX0xhQU0yV2VzSkZINTRsOGpaWGhiZkdpMlpkTTM5VmFyVnBOSmdrNzRxc0o3VHNQNVRxRGxsZF9DVlZuV2hCU2RPYWdNVXQwNVNwS21ueGRMZ1VSNFJubmNpZmlLd19tMkZubEVGZHgxSllld2Qtc0VRdVRocXk5eVRR?oc=5",
+          "date": "Tue, 15 Dec 2026 09:39:06 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 71,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2025",
+        "revenue_usd": 52853000000,
+        "net_income_usd": -267000000,
+        "revenue_growth_pct": -0.5,
+        "net_margin_pct": -0.5,
+        "operating_cash_flow_usd": 9697000000,
+        "free_cash_flow_usd": -4949000000,
+        "cash_usd": 14265000000,
+        "debt_usd": 46585000000,
+        "financial_health_score": 25,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 5315000000,
+        "shares_as_of": "2026-10-23",
+        "revenue_period_end": "2025-12-27",
+        "net_income_period_end": "2025-12-27",
+        "cash_flow_period_end": "2025-12-27",
+        "capex_period_end": "2025-12-27",
+        "as_of": "2026-12-15T10:02:06.926032+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=50863"
+      },
+      "price": {
+        "close_usd": 54.65,
+        "date": "2026-12-11",
+        "age_days": 3,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/INTC?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-14T07:48:59.166655+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 290464750000,
+        "ps": 5.5,
+        "pe": null,
+        "fcf_yield_pct": -1.7,
+        "share_date": "2026-10-23",
+        "price_date": "2026-12-11",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "sector": "AI networking",
+      "mentions": 4,
+      "news": [
+        {
+          "title": "ADI vs. MRVL: Which AI Semiconductor Stock Has the Edge Now? - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPckxVN0J5M1pubW5vWGhVMlNpN2l3dVZ0MEtocFBSUUFXanJORGlRYU9oUm9PX3EyaVRFenlDU0pxcjlOcExXRmU0NmVPNmJtNHFyNWtBY1RaVEtfeWdNZ0dZb0lOLWRBTzhGWDktcGxpUlByTkNNNk84eVVBRjVTczlrSDZldDY2RVBmWHg0UWlNWUVfam9tQmQzYjVYX0lXNjhoVHhTSXVORDFFSlpIcWppWkhZNWdzV0EzZ20yZ2lIV2VvUlBmV2ZsVzVPeTk3d3lfR1NOSjA2bE1O?oc=5",
+          "date": "Wed, 16 Dec 2026 04:29:06 GMT"
+        },
+        {
+          "title": "Marvell’s (MRVL) Growth Has More Room to Run - The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZWQzQUQ0SDcyWHRWYzdOT012SkQ0MHExOWM4MnR0RzVickhJSDJfWDJFcDV4YVJFWm5nRmtwOTZCSHcxVUN3REZVekFWc2FQektCeVJWdndMVVFIWG9TUlZpNk83WG9jRVV0NUpIYTdZY2djQVBfUURqSDFZREpGUFNNNU1idk0xN2xYeU9KUXFFRHpQZ3lqZUxSRllzUjlpdG5RMk5hVlR2U29yWDVsMHJJYWVjd1R2UGY0ZTgwemQ3ekNmcVhr?oc=5",
+          "date": "Wed, 16 Dec 2026 13:15:01 GMT"
+        },
+        {
+          "title": "ADI vs. MRVL: Which AI Semiconductor Stock Has the Edge Now? - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMVRUU0lzcDBPN2JwRjAyVmliQmVJN05ta3lxZ2JFUUhLUWdDWUtCYTlVa1pCaThsLW1va1RPZjh0TlQtbkI2TnI3c0d3U2VjWXNQZjFLZnFLWUZ5MU1RYk1vbUxwY0RrRGpyODJHdDNra3lPNDh6bGdOcEZwQUIwWXFXNUtmQ2JhMUZwWW8zOGd0VkZNSWxV?oc=5",
+          "date": "Tue, 15 Dec 2026 13:46:00 GMT"
+        },
+        {
+          "title": "Marvell Technology (NasdaqGS:MRVL) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeGw5MFYxcTFhdVJSNlJlbGdsM2F2LTFHOE5jN21DUXBJdGJKMWZINDVVckdVdk9TY0o1NHJQTDFIQmcyOEpEZXFaUzd4dXVhU2xNVDRhdVlkNjhEV3lveEhYNW1UVW9JV2dGY09pVEh0UDJpWmhSejFMQXYza2Z1a3NlNnhEa3hyWVgyaw?oc=5",
+          "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 63,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2026",
+        "revenue_usd": 8194600000,
+        "net_income_usd": 2670100000,
+        "revenue_growth_pct": 42.1,
+        "net_margin_pct": 32.6,
+        "operating_cash_flow_usd": 1750500000,
+        "free_cash_flow_usd": 1396400000,
+        "cash_usd": 2638800000,
+        "debt_usd": 4555200000,
+        "financial_health_score": 100,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 878200000,
+        "shares_as_of": "2026-11-24",
+        "revenue_period_end": "2026-01-31",
+        "net_income_period_end": "2026-01-31",
+        "cash_flow_period_end": "2026-01-31",
+        "capex_period_end": "2026-01-31",
+        "as_of": "2026-12-15T10:02:07.330454+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1835632"
+      },
+      "price": {
+        "close_usd": 147.51,
+        "date": "2026-12-14",
+        "age_days": 1,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MRVL?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-15T10:02:18.801406+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 129543282000,
+        "ps": 15.81,
+        "pe": 48.52,
+        "fcf_yield_pct": 1.08,
+        "share_date": "2026-11-24",
+        "price_date": "2026-12-14",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology",
+      "sector": "AI memory",
+      "mentions": 2,
+      "news": [
+        {
+          "title": "Earnings Report Might Change The Case For Investing In Micron Stock (MU) - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSGtHblEwMTJxY19xTHRmeU81Wk80TTZHb1VxdC1jRkh6akF2QjAtNzBLUUg2Z2VON05iQUpHZ2Vqblg1b2VUbks5UzBkU292eVBKUGpGNE4yYTNaLUNTVVJFNVBCRmc1YW5RaGRUc3RQSGJJWjhEd0taWGJKSXMtUVJfdm8xdTZhbkRzMU00bmpybkxXdE53c0pCQ253aEIwQUJzMnVwVUozQjBKNlVDZGxzTFhFcFdQMFBGa1R3cG5xaVMtRkYwQ1pjVjhyREVKeU9jZnVXY9IB3AFBVV95cUxNLUJWeTA4aEt1X1l6NUFRME1kMkY1WG4tZFhEbVkxa2FOOHY0UG1SejdoRXFrR2R1NmFaZldrRWFDOVVTRlNGclo0X1NtcUNaZ0hEOTJfeHRob1NTdk9jSnBLeXo3RWE1bVNWYWlJaGV2cWphMHM2WGttbW50SmJ2SnhBZ3k2UWJpTEo4Q28xcFNXMFcyTXVjdEdyMTBmYVNlVW8yQzZvcXJENGJuMlFZTExDWlpIRFRhWU9FRkFwQ3ViV05sMzliOWo5eFRCcnRtS1dEcldrdGdqVTgy?oc=5",
+          "date": "Tue, 15 Dec 2026 13:10:21 GMT"
+        },
+        {
+          "title": "Oracle, Micron, And Anthropic Test AI Stocks This Week (IGV) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3dtUS0yOTZzS0RvRDA1Y1JzbUxhWnJOVFRqOEUyX3VxaFNEODFLX3k2ZUdVODRsWWhlTnhKNVR6b3lQMEZuNnJMSS1nMGlZbEdhRHk0dVI0aHRzWU9EU0lIUFNXdHBLU25waGk4blN5b3Z1YmhINUNDZDhMUHFpOGVhLXhWclpCOHF1amtUWWo2Y3Z1LUhJNg?oc=5",
+          "date": "Mon, 14 Dec 2026 11:31:38 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 39,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2026",
+        "revenue_usd": 133188000000,
+        "net_income_usd": 84969000000,
+        "revenue_growth_pct": 256.3,
+        "net_margin_pct": 63.8,
+        "operating_cash_flow_usd": 89675000000,
+        "free_cash_flow_usd": 58963000000,
+        "cash_usd": 38364000000,
+        "debt_usd": 3262000000,
+        "financial_health_score": 100,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 1131423212,
+        "shares_as_of": "2026-10-02",
+        "revenue_period_end": "2026-09-03",
+        "net_income_period_end": "2026-09-03",
+        "cash_flow_period_end": "2026-09-03",
+        "capex_period_end": "2026-09-03",
+        "as_of": "2026-12-15T10:02:07.792267+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=723125"
+      },
+      "price": {
+        "close_usd": 739.65,
+        "date": "2026-12-14",
+        "age_days": 1,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-15T10:02:19.995135+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 836857178756,
+        "ps": 6.28,
+        "pe": 9.85,
+        "fcf_yield_pct": 7.05,
+        "share_date": "2026-10-02",
+        "price_date": "2026-12-14",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "APH",
+      "name": "Amphenol",
+      "sector": "AI connectivity",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "New eBook from Mouser and Amphenol Explores the Latest Technologies Powering AI Data Centers - EEJournal",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd3NxUzJkazU1X1JDQk1jS2g1dmw1bkxadzRMemNydk13MXpIUG1Dc0RuX3RuRnZsVDNxLTl0MnppUXpqc1dDdWV4OTNqWHZrbFV1eU04d25WYk12UE8xazlqMDM0MjROeWp1dElMLS1ya3RDLWFkUERpTklqa0NadS1iMmZaWlloYW1VeEVSSW1SaUNDMHZDU0VzVzZFeGdKMV9CVzJKTi11Nl93NTZIYURMSmlBa00yVDJ6cGtidk5nTDJfbVFtNEVtcGdIdw?oc=5",
+          "date": "Tue, 15 Dec 2026 20:46:06 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 22,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2025",
+        "revenue_usd": 23094700000,
+        "net_income_usd": 4270300000,
+        "revenue_growth_pct": 51.7,
+        "net_margin_pct": 18.5,
+        "operating_cash_flow_usd": 5374700000,
+        "free_cash_flow_usd": 4378100000,
+        "cash_usd": 11130600000,
+        "debt_usd": 3542600000,
+        "financial_health_score": 100,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 2469261188,
+        "shares_as_of": "2026-10-27",
+        "revenue_period_end": "2025-12-31",
+        "net_income_period_end": "2025-12-31",
+        "cash_flow_period_end": "2025-12-31",
+        "capex_period_end": "2025-12-31",
+        "as_of": "2026-12-12T22:02:17.790772+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=820313"
+      },
+      "price": {
+        "close_usd": 74.54,
+        "date": "2026-12-11",
+        "age_days": 2,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/APH?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-13T13:20:48.004869+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 184058728954,
+        "ps": 7.97,
+        "pe": 43.1,
+        "fcf_yield_pct": 2.38,
+        "share_date": "2026-10-27",
+        "price_date": "2026-12-11",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "sector": "AI infrastructure",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "Broadcom Is Up 11% in a Week, and Nomura Sees Custom AI Chip Shipments Roughly Doubling. What Will It Take to Get AVGO Stock Back to $400? - 24/7 Wall St.",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdWZFa0EtUnRpTkRTRjVfOEJPbF8zSndDeDN6MGpPTUlubEVOWHhJMFRFbUdRYU5fUmE5czRkcENIOG5IbS0zWEM2WU80VnMtWkdlTkNCd0ZFaDBnZjczcDRLUG1FZFY1ZlFmdnZZX2lZN3RwOURwZ2lPN0JrVGpvUklkNS1YaUk5ZGF2OW5VR1JoakVxSy15SVRJVWFzMm0yUW1BdUh1WHpTSmJoTjJJN19zbVNORDdWWmd6M2MxVGNyNm4zeFNHd3RJMFEydU9GVHZOYzN0eUZUcWJ1MERuWm5qUXVuZTFpR1NKNGRTeGNfWXpGNWlHNDRucWlXZllHRlEtaENVUGg?oc=5",
+          "date": "Mon, 14 Dec 2026 19:56:00 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 22,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2025",
+        "revenue_usd": 63887000000,
+        "net_income_usd": 5895000000,
+        "revenue_growth_pct": 23.9,
+        "net_margin_pct": 9.2,
+        "operating_cash_flow_usd": 27537000000,
+        "free_cash_flow_usd": 26914000000,
+        "cash_usd": 16178000000,
+        "debt_usd": 42592000000,
+        "financial_health_score": 75,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 4773629865,
+        "shares_as_of": "2026-08-28",
+        "revenue_period_end": "2025-11-02",
+        "net_income_period_end": "2024-11-03",
+        "cash_flow_period_end": "2025-11-02",
+        "capex_period_end": "2025-11-02",
+        "as_of": "2026-12-16T17:08:28.027840+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1730168"
+      },
+      "price": {
+        "close_usd": 357.64,
+        "date": "2026-12-16",
+        "age_days": 0,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-16T17:08:39.515613+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 1707240984919,
+        "ps": 26.72,
+        "pe": null,
+        "fcf_yield_pct": 1.58,
+        "share_date": "2026-08-28",
+        "price_date": "2026-12-16",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "JBL",
+      "name": "Jabil",
+      "sector": "AI hardware",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "Jabil Q1 Earnings Call Highlights - MarketBeat",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdzNzNWZ2Ukp2WU9WTHoxMXRpS2dvOUZHb3BaTjhyeTU1cm5lS2wwZ2trTThnRmNWNkY0X3FCVnZyZUdTT0tncThVSG5tR2VaNmhBZFlNNVM4MWt6Z2p4TlpVOFRCQllaSFBHVlFCSnJ6M1FYem5EY1hLY1gyZ0F3MEsxQ2VGNGhTTjAyblRrSldJVmpuMzVOaXZBNDNId1k?oc=5",
+          "date": "Wed, 16 Dec 2026 16:15:13 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 22,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2026",
+        "revenue_usd": 35954000000,
+        "net_income_usd": 1042000000,
+        "revenue_growth_pct": 20.6,
+        "net_margin_pct": 2.9,
+        "operating_cash_flow_usd": 2002000000,
+        "free_cash_flow_usd": 1374000000,
+        "cash_usd": 1739000000,
+        "debt_usd": 3379000000,
+        "financial_health_score": 75,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 102974470,
+        "shares_as_of": "2026-10-20",
+        "revenue_period_end": "2026-08-31",
+        "net_income_period_end": "2026-08-31",
+        "cash_flow_period_end": "2026-08-31",
+        "capex_period_end": "2026-08-31",
+        "as_of": "2026-12-13T13:20:30.385622+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=898293"
+      },
+      "price": {
+        "close_usd": 233.47,
+        "date": "2026-12-14",
+        "age_days": 1,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/JBL?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-15T10:02:15.928372+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 24041449511,
+        "ps": 0.67,
+        "pe": 23.07,
+        "fcf_yield_pct": 5.72,
+        "share_date": "2026-10-20",
+        "price_date": "2026-12-14",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum",
+      "sector": "Optical infrastructure",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "Shinhan Asset Management Targets AI Data Center 'Optical Communications Bottleneck' with ETF Holding 25% Each in Marvell and Lumentum - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PTmF5ZHRxU2VTZWYtWWtrZWh0a2M3dld0WG02aExyV25GaHhRcFJMYVFXMTFpUHlsUFN4RFBnMTgyc1lfbmYxeFJwanIyZWR6RmFkY2hMRFdwYmxOdk1BOU03c05BMy01RTllbEZOMFA3WDhvOFE?oc=5",
+          "date": "Tue, 15 Dec 2026 00:56:00 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 22,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2026",
+        "revenue_usd": 3014000000,
+        "net_income_usd": -6935100000,
+        "revenue_growth_pct": 83.2,
+        "net_margin_pct": -230.1,
+        "operating_cash_flow_usd": 751400000,
+        "free_cash_flow_usd": 300100000,
+        "cash_usd": 2043500000,
+        "debt_usd": 1637400000,
+        "financial_health_score": 75,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 90700000,
+        "shares_as_of": "2026-10-28",
+        "revenue_period_end": "2026-06-27",
+        "net_income_period_end": "2026-06-27",
+        "cash_flow_period_end": "2026-06-27",
+        "capex_period_end": "2026-06-27",
+        "as_of": "2026-12-14T07:48:40.909902+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1633978"
+      },
+      "price": {
+        "close_usd": 575.05,
+        "date": "2026-12-14",
+        "age_days": 1,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/LITE?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-15T10:02:15.273781+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 52157035000,
+        "ps": 17.3,
+        "pe": null,
+        "fcf_yield_pct": 0.58,
+        "share_date": "2026-10-28",
+        "price_date": "2026-12-14",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "NVT",
+      "name": "nVent Electric",
+      "sector": "Data center power",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "nVent Electric plc (NVT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KbG9CbmdfeHJfSHcycmYtRkhXV3dZNmlmTWJPWERubjJ4TlQxb3VrWS1NTXNVUkc0a1lFdVJIakFkcGdHczBxODhwaHB3VkM4?oc=5",
+          "date": "Sun, 13 Dec 2026 23:08:51 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 22,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2025",
+        "revenue_usd": 3893100000,
+        "net_income_usd": 710200000,
+        "revenue_growth_pct": 29.5,
+        "net_margin_pct": 18.2,
+        "operating_cash_flow_usd": 465200000,
+        "free_cash_flow_usd": 371900000,
+        "cash_usd": 185100000,
+        "debt_usd": 1559800000,
+        "financial_health_score": 100,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 161598060,
+        "shares_as_of": "2026-09-30",
+        "revenue_period_end": "2025-12-31",
+        "net_income_period_end": "2025-12-31",
+        "cash_flow_period_end": "2025-12-31",
+        "capex_period_end": "2025-12-31",
+        "as_of": "2026-12-15T10:02:09.450465+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1720635"
+      },
+      "price": {
+        "close_usd": 109.32,
+        "date": "2026-12-14",
+        "age_days": 1,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVT?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-15T10:02:21.489869+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 17665899919,
+        "ps": 4.54,
+        "pe": 24.87,
+        "fcf_yield_pct": 2.11,
+        "share_date": "2026-09-30",
+        "price_date": "2026-12-14",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "PDYN",
+      "name": "Palladyne AI",
+      "sector": "Robotics",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "Palladyne AI Q2 Results: Revenue surges 470% YoY, EPS in line - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVEJnZnQwU3laTUZUeHNZc3dIOFpXR3pnVURneTdwUC1kelMwUmtvcHM1bGtNYzlYTGVsZEZDa0cxSFYyOS03NktKQXJMQVhQdGt3MmUwQVRpdE00WGFUTlBpdFdQS2ROc0xkY2duZ09WWkhrMVJrTTdKTkw1VFo0OFNNeUdEcWluSkRsT0NzclRfTjZwUDFmaDJhYnZCMkcxT21vNlhNNUVuWlp0V1UxdFBDMWFJQQ?oc=5",
+          "date": "Tue, 15 Dec 2026 20:31:48 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 22,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2025",
+        "revenue_usd": 5246000,
+        "net_income_usd": 10039000,
+        "revenue_growth_pct": -32.6,
+        "net_margin_pct": 191.4,
+        "operating_cash_flow_usd": -27637000,
+        "free_cash_flow_usd": -28350000,
+        "cash_usd": 18219000,
+        "debt_usd": null,
+        "financial_health_score": 25,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 51381117,
+        "shares_as_of": "2026-10-28",
+        "revenue_period_end": "2025-12-31",
+        "net_income_period_end": "2025-12-31",
+        "cash_flow_period_end": "2025-12-31",
+        "capex_period_end": "2025-12-31",
+        "as_of": "2026-12-16T17:08:29.278092+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1826681"
+      },
+      "price": {
+        "close_usd": 2.86,
+        "date": "2026-12-14",
+        "age_days": 1,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PDYN?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-15T10:02:24.113130+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 146949995,
+        "ps": 28.01,
+        "pe": 14.64,
+        "fcf_yield_pct": -19.29,
+        "share_date": "2026-10-28",
+        "price_date": "2026-12-14",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir",
+      "sector": "AI software",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "Cathie Wood Is Pulling Millions From Palantir and Cloudflare Stocks. Here’s Why. - Barchart.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcUF6aEZCX0hlY0FpN0NYZ3J0TVZjTkxLRGlxRUdCRko2NGlvb3lybkhQNzQ5VXlncFA2X3BrRXdQR1lNQUg0MlZYRTZZN1BiV0VGOHprbVNXWkhZMWhhMEQ2cllvTDJWbElLbWtBYXJYNC04cjF3UU9VZTIzTjJEMjFHUzl0a2JFZE8wOWhFWnBiX19KOWJ5NUdSZTRSQ1phZFNCQzloV3JGaTd1Q01WWHNfalBoNEtoNTFBcTFB?oc=5",
+          "date": "Mon, 14 Dec 2026 14:00:03 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 22,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2025",
+        "revenue_usd": 4475446000,
+        "net_income_usd": 1625033000,
+        "revenue_growth_pct": 56.2,
+        "net_margin_pct": 36.3,
+        "operating_cash_flow_usd": 2134473000,
+        "free_cash_flow_usd": 2100591000,
+        "cash_usd": 1423796000,
+        "debt_usd": 0,
+        "financial_health_score": 100,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 2391192000,
+        "shares_as_of": "2025-12-31",
+        "revenue_period_end": "2025-12-31",
+        "net_income_period_end": "2025-12-31",
+        "cash_flow_period_end": "2025-12-31",
+        "capex_period_end": "2025-12-31",
+        "as_of": "2026-12-16T17:08:29.837261+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1321655"
+      },
+      "price": {
+        "close_usd": 181.37,
+        "date": "2026-12-16",
+        "age_days": 0,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PLTR?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-16T17:08:41.890061+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 433690493040,
+        "ps": 96.9,
+        "pe": 266.88,
+        "fcf_yield_pct": 0.48,
+        "share_date": "2025-12-31",
+        "price_date": "2026-12-16",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "RCAT",
+      "name": "Red Cat Holdings",
+      "sector": "Drones",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "Red Cat Holdings (NasdaqCM:RCAT) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNktsa0tOU3pBVmNPejFQRDZDSmMtUGFZWkpSN2toenRfcjNyZHMyOFhxM3d1WXNyNWJ0UktIeEFidEpPeHNaMm9TR3NUcncxaWRTMEVUSzhTN29oMDFrQW1sdzV0VDVWNDZsWlZ5ZUt2WmxTbUIxVFpWczdPU29Ua3hGSWc0STlO?oc=5",
+          "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 22,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2025",
+        "revenue_usd": 40729000,
+        "net_income_usd": -72075000,
+        "revenue_growth_pct": 128.4,
+        "net_margin_pct": -177.0,
+        "operating_cash_flow_usd": -29199420,
+        "free_cash_flow_usd": -29199420,
+        "cash_usd": 5787,
+        "debt_usd": 401569,
+        "financial_health_score": 25,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 152956952,
+        "shares_as_of": "2026-11-12",
+        "revenue_period_end": "2025-12-31",
+        "net_income_period_end": "2025-12-31",
+        "cash_flow_period_end": "2023-04-30",
+        "capex_period_end": "2015-12-31",
+        "as_of": "2026-12-16T17:08:33.102383+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=748268"
+      },
+      "price": {
+        "close_usd": 1.855,
+        "date": "2026-12-16",
+        "age_days": 0,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RCAT?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-16T17:08:43.816789+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 283735146,
+        "ps": 6.97,
+        "pe": null,
+        "fcf_yield_pct": null,
+        "share_date": "2026-11-12",
+        "price_date": "2026-12-16",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "ROK",
+      "name": "Rockwell Automation",
+      "sector": "Industrial automation",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "Rockwell Automation, Inc. (ROK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUSmM1MGxUUmVPbm1nVGhlb2ZseVA3UkJUeU1Xd1BGQWx5RXpnc29HcFY1WFJMU0kzb013b3ZDWGtlaVJFNFQtV1ZzNDBVUkdY?oc=5",
+          "date": "Wed, 16 Dec 2026 11:18:03 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 22,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2026",
+        "revenue_usd": 8989000000,
+        "net_income_usd": 1409000000,
+        "revenue_growth_pct": 7.8,
+        "net_margin_pct": 15.7,
+        "operating_cash_flow_usd": 1958000000,
+        "free_cash_flow_usd": 1701000000,
+        "cash_usd": 433000000,
+        "debt_usd": 2571000000,
+        "financial_health_score": 75,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 109758673,
+        "shares_as_of": "2026-10-31",
+        "revenue_period_end": "2026-09-30",
+        "net_income_period_end": "2026-09-30",
+        "cash_flow_period_end": "2026-09-30",
+        "capex_period_end": "2026-09-30",
+        "as_of": "2026-12-16T17:08:34.423030+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1024478"
+      },
+      "price": {
+        "close_usd": 375.1451,
+        "date": "2026-12-16",
+        "age_days": 0,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ROK?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-16T17:08:44.441757+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 41175428358,
+        "ps": 4.58,
+        "pe": 29.22,
+        "fcf_yield_pct": 4.13,
+        "share_date": "2026-10-31",
+        "price_date": "2026-12-16",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "RR",
+      "name": "Richtech Robotics",
+      "sector": "Service robotics",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "Richtech Robotics shares rise 21.6% after $12 million buyback approval - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM0ZtVHp4eW1BaEJ2RHNndlQtZzVOSTAyRUNOSHEzSDVNelZhbS03cVdwTUx6dmdXbUl5ZFlTRTlKbzZsTkhJbURJSmlIZW5uTGlrRlBULVJRczB5Qkp0MFQwQjVEVFhvYkVKeTJLeWV3eElldlNjYTJMYkwyaks3ZHJZRmZ2REszS1Via2c5T29tMjY0VmZCN0NKVFdWUDhjNWJNTTdTTUFCcVc2eVViM05Fcw?oc=5",
+          "date": "Wed, 16 Dec 2026 08:18:22 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 22,
+      "valuation_status": "Brak wystarczających danych do wyceny",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2025",
+        "revenue_usd": 5045000,
+        "net_income_usd": -15754000,
+        "revenue_growth_pct": 19.0,
+        "net_margin_pct": -312.3,
+        "operating_cash_flow_usd": -9043000,
+        "free_cash_flow_usd": -14052000,
+        "cash_usd": 193629000,
+        "debt_usd": null,
+        "financial_health_score": 25,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 21288410,
+        "shares_as_of": "2024-02-14",
+        "revenue_period_end": "2025-09-30",
+        "net_income_period_end": "2025-09-30",
+        "cash_flow_period_end": "2025-09-30",
+        "capex_period_end": "2025-09-30",
+        "as_of": "2026-12-16T17:08:35.099981+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1963685"
+      },
+      "price": {
+        "close_usd": 0.4964,
+        "date": "2026-12-16",
+        "age_days": 0,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RR?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-16T17:08:45.064745+00:00"
+      },
+      "valuation": {
+        "status": "unavailable",
+        "reason": "stale share count",
+        "market_cap_usd": null,
+        "ps": null,
+        "pe": null,
+        "fcf_yield_pct": null,
+        "share_date": "2024-02-14",
+        "price_date": "2026-12-16",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "SERV",
+      "name": "Serve Robotics",
+      "sector": "Autonomous robots",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "Will Serve Robotics' T-Mobile 5G Deal Fuel Its 1,700-Robot Expansion? - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMXZ0VktuSWhUdVJ5dlhiZ0g0XzdleXVIbzRwOW9wazdWU2lkUWJsTlA3a0RpS0xrLVdPRUFYREhXRHJhbUd3SUh4VFo1R1RQZkRKa1pGMkZrNE15UF9DWjhRd2RYNzliUVNHcDBPN0drUXFLakRDa1ZXZVQza2cyMlgwWFFpbHlYdzBnZlBxeFhFN1RsZEttU2RoZFZxWU5OUktWTWdrbTdkSGhkdFhjVWFKY3NrYldYOHRKOG54RzQ?oc=5",
+          "date": "Mon, 14 Dec 2026 14:58:00 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 22,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2025",
+        "revenue_usd": 2651000,
+        "net_income_usd": -101361000,
+        "revenue_growth_pct": 46.2,
+        "net_margin_pct": -3823.5,
+        "operating_cash_flow_usd": -80241000,
+        "free_cash_flow_usd": -117575000,
+        "cash_usd": 106239000,
+        "debt_usd": null,
+        "financial_health_score": 25,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 87884752,
+        "shares_as_of": "2026-11-03",
+        "revenue_period_end": "2025-12-31",
+        "net_income_period_end": "2025-12-31",
+        "cash_flow_period_end": "2025-12-31",
+        "capex_period_end": "2025-12-31",
+        "as_of": "2026-12-16T17:08:36.022485+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1832483"
+      },
+      "price": {
+        "close_usd": 1.795,
+        "date": "2026-12-16",
+        "age_days": 0,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SERV?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-16T17:08:45.543722+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 157753130,
+        "ps": 59.51,
+        "pe": null,
+        "fcf_yield_pct": -74.53,
+        "share_date": "2026-11-03",
+        "price_date": "2026-12-16",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "sector": "Industrial robotics",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "What Teradyne Stock's Profitable Robotics Unit Means For Shareholders - Simply Wall St",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUk83RURxd2xUa2ktMVZQcjdoazFWb1E4YzJjUjN0dG9ybk8zVlFlSFJuN2JnaTQ1dm1pNmtmUk1JRFdSN0VjeGllaUN6aW8xZHN4Z25UQnNvdzY3TEx3eHhsTHAzc3FvLXUybksxWWtuTlAyLWx1bXh3Zm5sZnllNG11a0I4M0RFNzFQRE05em1aVDg0MzVwaU5QdXppaUNhVGlZRjExU1UxVHVjNGpLY2I2QlNFXzJ6WlB5dW1OOXpNU1ZLSFFPUlhkSW3SAdIBQVVfeXFMTW9OVDhQNnN0X2ZlRjFkc1lOYkRwb1ZGLXBhMXFSNlhvRFMxS3k0UTBqcUxqeTB0Y2g3YXVkNUtFVE1GMWlTUkprcFhSbUduT0N4YXBjeVc2NHZVVTlRd3pMd01mVmdHeUpLUXlDN2g5WDk2ZUpXNERyQW5DWHp3U2U4SlhKNVp6eXNnLWpmT3lFVWt3Y3l1NTZ4Ny1pWkN3SVFFdkFHQU9tckNJOWdZYTM4U1BXUW4tQS1mZy1TcFZtalNMdEkzVWJTUkxyTDAyUHR3?oc=5",
+          "date": "Wed, 16 Dec 2026 10:09:24 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 22,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2018",
+        "revenue_usd": 2100802000,
+        "net_income_usd": 554047000,
+        "revenue_growth_pct": -1.7,
+        "net_margin_pct": 26.4,
+        "operating_cash_flow_usd": 674415000,
+        "free_cash_flow_usd": 450406000,
+        "cash_usd": 293751000,
+        "debt_usd": 357722000,
+        "financial_health_score": 75,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 156124751,
+        "shares_as_of": "2026-10-26",
+        "revenue_period_end": "2018-12-31",
+        "net_income_period_end": "2025-12-31",
+        "cash_flow_period_end": "2025-12-31",
+        "capex_period_end": "2025-12-31",
+        "as_of": "2026-12-12T22:02:15.526270+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=97210"
+      },
+      "price": {
+        "close_usd": 231.42,
+        "date": "2026-12-16",
+        "age_days": 0,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TER?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-16T17:08:49.021751+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 36130389876,
+        "ps": null,
+        "pe": 65.21,
+        "fcf_yield_pct": 1.25,
+        "share_date": "2026-10-26",
+        "price_date": "2026-12-16",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
+    {
+      "ticker": "ZBRA",
+      "name": "Zebra Technologies",
+      "sector": "Industrial automation",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "FAQ: What Zebra Technologies’ CTO Says About Building AI for Frontline Workers - Machine Design",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNDctcVhyRXRhcmo0Qm1GRU5xcGIyRDgxemVwMlhpVXcwd2xycjhOVnUzSDZuRktuZkt4TnQzNmtsN1JjU1hHV1JDNjBjTFZNWFEwVE9LQVluQ0lZaUxjQjdNUHAxeXF4cFRXTWRVT2xfRnluc0k1WjlrZHZ5QXJqaWFPbUs1LVRYazVuSUVRV2cxdUNGTkJsYmpBdGUtMzVaMGIwWDdid2NZaXhEQnNURXdaU1ZJYWppVVFubGU3ZGZfX1llV2dlTWdSeVBEYnNWbmJNWXJNRzFpRTQ3QkdZLUpSb3FnX2VDNm5sSVNNWQ?oc=5",
+          "date": "Tue, 15 Dec 2026 16:06:41 GMT"
+        }
+      ],
+      "status": "Do analizy",
+      "attention_score": 22,
+      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
+      "investment_score": null,
+      "fundamentals": {
+        "source": "SEC EDGAR XBRL",
+        "fiscal_year": "2025",
+        "revenue_usd": 5396000000,
+        "net_income_usd": 419000000,
+        "revenue_growth_pct": 8.3,
+        "net_margin_pct": 7.8,
+        "operating_cash_flow_usd": 917000000,
+        "free_cash_flow_usd": 831000000,
+        "cash_usd": 125000000,
+        "debt_usd": 2502000000,
+        "financial_health_score": 50,
+        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
+        "shares_outstanding": 47087454,
+        "shares_as_of": "2026-10-27",
+        "revenue_period_end": "2025-12-31",
+        "net_income_period_end": "2025-12-31",
+        "cash_flow_period_end": "2025-12-31",
+        "capex_period_end": "2025-12-31",
+        "as_of": "2026-12-12T22:02:17.196277+00:00",
+        "source_url": "https://www.sec.gov/edgar/browse/?CIK=877212"
+      },
+      "price": {
+        "close_usd": 307.865,
+        "date": "2026-12-16",
+        "age_days": 0,
+        "source": "Yahoo Finance chart EOD",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ZBRA?interval=1d&range=15d",
+        "is_live": false,
+        "checked_at": "2026-12-16T17:08:50.665536+00:00"
+      },
+      "valuation": {
+        "status": "partial",
+        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
+        "market_cap_usd": 14496579026,
+        "ps": 2.69,
+        "pe": 34.6,
+        "fcf_yield_pct": 5.73,
+        "share_date": "2026-10-27",
+        "price_date": "2026-12-16",
+        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
+      }
+    },
     {
       "ticker": "ABB",
       "name": "ABB Ltd",
@@ -69,23 +1132,23 @@
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1824502"
       },
       "price": {
-        "close_usd": 3.18,
-        "date": "2026-12-11",
-        "age_days": 2,
+        "close_usd": 2.635,
+        "date": "2026-12-16",
+        "age_days": 0,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ACHR?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-12-13T13:20:43.698914+00:00"
+        "checked_at": "2026-12-16T17:08:51.294475+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 2488531626,
-        "ps": 8295.11,
+        "market_cap_usd": 2062037998,
+        "ps": 6873.46,
         "pe": null,
-        "fcf_yield_pct": -20.56,
+        "fcf_yield_pct": -24.82,
         "share_date": "2026-11-04",
-        "price_date": "2026-12-11",
+        "price_date": "2026-12-16",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -122,13 +1185,13 @@
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1577526"
       },
       "price": {
-        "close_usd": 4.98,
-        "date": "2026-12-11",
-        "age_days": 2,
+        "close_usd": 4.485,
+        "date": "2026-12-16",
+        "age_days": 0,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AI?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-12-13T13:20:44.456918+00:00"
+        "checked_at": "2026-12-16T17:08:51.778080+00:00"
       },
       "valuation": {
         "status": "unavailable",
@@ -138,7 +1201,7 @@
         "pe": null,
         "fcf_yield_pct": null,
         "share_date": "2021-04-30",
-        "price_date": "2026-12-11",
+        "price_date": "2026-12-16",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -175,23 +1238,23 @@
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1736297"
       },
       "price": {
-        "close_usd": 187.07,
-        "date": "2026-12-11",
-        "age_days": 2,
+        "close_usd": 195.48,
+        "date": "2026-12-16",
+        "age_days": 0,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ALAB?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-12-13T13:20:45.055381+00:00"
+        "checked_at": "2026-12-16T17:08:52.259157+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 32696482770,
-        "ps": 38.35,
-        "pe": 149.21,
-        "fcf_yield_pct": 0.86,
+        "market_cap_usd": 34166400021,
+        "ps": 40.08,
+        "pe": 155.92,
+        "fcf_yield_pct": 0.82,
         "share_date": "2026-10-31",
-        "price_date": "2026-12-11",
+        "price_date": "2026-12-16",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -228,23 +1291,23 @@
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=6951"
       },
       "price": {
-        "close_usd": 309.87,
-        "date": "2026-12-11",
-        "age_days": 2,
+        "close_usd": 302.215,
+        "date": "2026-12-16",
+        "age_days": 0,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMAT?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-12-13T13:20:45.643522+00:00"
+        "checked_at": "2026-12-16T17:08:52.930889+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 243907220426,
-        "ps": 7.08,
-        "pe": 24.18,
-        "fcf_yield_pct": 2.54,
+        "market_cap_usd": 237881758870,
+        "ps": 6.91,
+        "pe": 23.58,
+        "fcf_yield_pct": 2.6,
         "share_date": "2026-12-04",
-        "price_date": "2026-12-11",
+        "price_date": "2026-12-16",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -408,59 +1471,6 @@
       }
     },
     {
-      "ticker": "APH",
-      "name": "Amphenol",
-      "sector": "AI connectivity",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2025",
-        "revenue_usd": 23094700000,
-        "net_income_usd": 4270300000,
-        "revenue_growth_pct": 51.7,
-        "net_margin_pct": 18.5,
-        "operating_cash_flow_usd": 5374700000,
-        "free_cash_flow_usd": 4378100000,
-        "cash_usd": 11130600000,
-        "debt_usd": 3542600000,
-        "financial_health_score": 100,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 2469261188,
-        "shares_as_of": "2026-10-27",
-        "revenue_period_end": "2025-12-31",
-        "net_income_period_end": "2025-12-31",
-        "cash_flow_period_end": "2025-12-31",
-        "capex_period_end": "2025-12-31",
-        "as_of": "2026-12-12T22:02:17.790772+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=820313"
-      },
-      "price": {
-        "close_usd": 74.54,
-        "date": "2026-12-11",
-        "age_days": 2,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/APH?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-13T13:20:48.004869+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 184058728954,
-        "ps": 7.97,
-        "pe": 43.1,
-        "fcf_yield_pct": 2.38,
-        "share_date": "2026-10-27",
-        "price_date": "2026-12-11",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
       "ticker": "ARM",
       "name": "Arm Holdings",
       "sector": "Chip architecture",
@@ -563,59 +1573,6 @@
         "fcf_yield_pct": null,
         "share_date": "2025-12-31",
         "price_date": "2026-12-11",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "sector": "AI infrastructure",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2025",
-        "revenue_usd": 63887000000,
-        "net_income_usd": 5895000000,
-        "revenue_growth_pct": 23.9,
-        "net_margin_pct": 9.2,
-        "operating_cash_flow_usd": 27537000000,
-        "free_cash_flow_usd": 26914000000,
-        "cash_usd": 16178000000,
-        "debt_usd": 42592000000,
-        "financial_health_score": 75,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 4773629865,
-        "shares_as_of": "2026-08-28",
-        "revenue_period_end": "2025-11-02",
-        "net_income_period_end": "2024-11-03",
-        "cash_flow_period_end": "2025-11-02",
-        "capex_period_end": "2025-11-02",
-        "as_of": "2026-12-15T10:02:04.198842+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1730168"
-      },
-      "price": {
-        "close_usd": 348.12,
-        "date": "2026-12-14",
-        "age_days": 1,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-15T10:02:11.149152+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 1661796028604,
-        "ps": 26.01,
-        "pe": null,
-        "fcf_yield_pct": 1.62,
-        "share_date": "2026-08-28",
-        "price_date": "2026-12-14",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -1394,59 +2351,6 @@
       }
     },
     {
-      "ticker": "INTC",
-      "name": "Intel",
-      "sector": "Semiconductors",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2025",
-        "revenue_usd": 52853000000,
-        "net_income_usd": -267000000,
-        "revenue_growth_pct": -0.5,
-        "net_margin_pct": -0.5,
-        "operating_cash_flow_usd": 9697000000,
-        "free_cash_flow_usd": -4949000000,
-        "cash_usd": 14265000000,
-        "debt_usd": 46585000000,
-        "financial_health_score": 25,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 5315000000,
-        "shares_as_of": "2026-10-23",
-        "revenue_period_end": "2025-12-27",
-        "net_income_period_end": "2025-12-27",
-        "cash_flow_period_end": "2025-12-27",
-        "capex_period_end": "2025-12-27",
-        "as_of": "2026-12-15T10:02:06.926032+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=50863"
-      },
-      "price": {
-        "close_usd": 54.65,
-        "date": "2026-12-11",
-        "age_days": 3,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/INTC?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-14T07:48:59.166655+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 290464750000,
-        "ps": 5.5,
-        "pe": null,
-        "fcf_yield_pct": -1.7,
-        "share_date": "2026-10-23",
-        "price_date": "2026-12-11",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
       "ticker": "IRBT",
       "name": "iRobot",
       "sector": "Consumer robotics",
@@ -1520,59 +2424,6 @@
         "fcf_yield_pct": null,
         "share_date": "2026-10-15",
         "price_date": "2026-12-11",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "JBL",
-      "name": "Jabil",
-      "sector": "AI hardware",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2026",
-        "revenue_usd": 35954000000,
-        "net_income_usd": 1042000000,
-        "revenue_growth_pct": 20.6,
-        "net_margin_pct": 2.9,
-        "operating_cash_flow_usd": 2002000000,
-        "free_cash_flow_usd": 1374000000,
-        "cash_usd": 1739000000,
-        "debt_usd": 3379000000,
-        "financial_health_score": 75,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 102974470,
-        "shares_as_of": "2026-10-20",
-        "revenue_period_end": "2026-08-31",
-        "net_income_period_end": "2026-08-31",
-        "cash_flow_period_end": "2026-08-31",
-        "capex_period_end": "2026-08-31",
-        "as_of": "2026-12-13T13:20:30.385622+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=898293"
-      },
-      "price": {
-        "close_usd": 233.47,
-        "date": "2026-12-14",
-        "age_days": 1,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/JBL?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-15T10:02:15.928372+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 24041449511,
-        "ps": 0.67,
-        "pe": 23.07,
-        "fcf_yield_pct": 5.72,
-        "share_date": "2026-10-20",
-        "price_date": "2026-12-14",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -1792,59 +2643,6 @@
       }
     },
     {
-      "ticker": "LITE",
-      "name": "Lumentum",
-      "sector": "Optical infrastructure",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2026",
-        "revenue_usd": 3014000000,
-        "net_income_usd": -6935100000,
-        "revenue_growth_pct": 83.2,
-        "net_margin_pct": -230.1,
-        "operating_cash_flow_usd": 751400000,
-        "free_cash_flow_usd": 300100000,
-        "cash_usd": 2043500000,
-        "debt_usd": 1637400000,
-        "financial_health_score": 75,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 90700000,
-        "shares_as_of": "2026-10-28",
-        "revenue_period_end": "2026-06-27",
-        "net_income_period_end": "2026-06-27",
-        "cash_flow_period_end": "2026-06-27",
-        "capex_period_end": "2026-06-27",
-        "as_of": "2026-12-14T07:48:40.909902+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1633978"
-      },
-      "price": {
-        "close_usd": 575.05,
-        "date": "2026-12-14",
-        "age_days": 1,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/LITE?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-15T10:02:15.273781+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 52157035000,
-        "ps": 17.3,
-        "pe": null,
-        "fcf_yield_pct": 0.58,
-        "share_date": "2026-10-28",
-        "price_date": "2026-12-14",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
       "ticker": "LRCX",
       "name": "Lam Research",
       "sector": "Semiconductor equipment",
@@ -1979,7 +2777,7 @@
         "net_income_period_end": "2025-12-31",
         "cash_flow_period_end": "2025-12-31",
         "capex_period_end": "2025-12-31",
-        "as_of": "2026-12-15T10:02:03.179055+00:00",
+        "as_of": "2026-12-16T17:08:25.991822+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1326801"
       },
       "price": {
@@ -2057,59 +2855,6 @@
       }
     },
     {
-      "ticker": "MRVL",
-      "name": "Marvell Technology",
-      "sector": "AI networking",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2026",
-        "revenue_usd": 8194600000,
-        "net_income_usd": 2670100000,
-        "revenue_growth_pct": 42.1,
-        "net_margin_pct": 32.6,
-        "operating_cash_flow_usd": 1750500000,
-        "free_cash_flow_usd": 1396400000,
-        "cash_usd": 2638800000,
-        "debt_usd": 4555200000,
-        "financial_health_score": 100,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 878200000,
-        "shares_as_of": "2026-11-24",
-        "revenue_period_end": "2026-01-31",
-        "net_income_period_end": "2026-01-31",
-        "cash_flow_period_end": "2026-01-31",
-        "capex_period_end": "2026-01-31",
-        "as_of": "2026-12-15T10:02:07.330454+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1835632"
-      },
-      "price": {
-        "close_usd": 147.51,
-        "date": "2026-12-14",
-        "age_days": 1,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MRVL?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-15T10:02:18.801406+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 129543282000,
-        "ps": 15.81,
-        "pe": 48.52,
-        "fcf_yield_pct": 1.08,
-        "share_date": "2026-11-24",
-        "price_date": "2026-12-14",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
       "ticker": "MSFT",
       "name": "Microsoft",
       "sector": "AI platforms",
@@ -2163,59 +2908,6 @@
       }
     },
     {
-      "ticker": "MU",
-      "name": "Micron Technology",
-      "sector": "AI memory",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2026",
-        "revenue_usd": 133188000000,
-        "net_income_usd": 84969000000,
-        "revenue_growth_pct": 256.3,
-        "net_margin_pct": 63.8,
-        "operating_cash_flow_usd": 89675000000,
-        "free_cash_flow_usd": 58963000000,
-        "cash_usd": 38364000000,
-        "debt_usd": 3262000000,
-        "financial_health_score": 100,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 1131423212,
-        "shares_as_of": "2026-10-02",
-        "revenue_period_end": "2026-09-03",
-        "net_income_period_end": "2026-09-03",
-        "cash_flow_period_end": "2026-09-03",
-        "capex_period_end": "2026-09-03",
-        "as_of": "2026-12-15T10:02:07.792267+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=723125"
-      },
-      "price": {
-        "close_usd": 739.65,
-        "date": "2026-12-14",
-        "age_days": 1,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-15T10:02:19.995135+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 836857178756,
-        "ps": 6.28,
-        "pe": 9.85,
-        "fcf_yield_pct": 7.05,
-        "share_date": "2026-10-02",
-        "price_date": "2026-12-14",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
       "ticker": "NOW",
       "name": "ServiceNow",
       "sector": "Enterprise AI",
@@ -2263,112 +2955,6 @@
         "ps": 6.1,
         "pe": 46.31,
         "fcf_yield_pct": 5.65,
-        "share_date": "2026-09-30",
-        "price_date": "2026-12-14",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "sector": "AI chips",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2022",
-        "revenue_usd": 26914000000,
-        "net_income_usd": 120067000000,
-        "revenue_growth_pct": 61.4,
-        "net_margin_pct": 446.1,
-        "operating_cash_flow_usd": 102718000000,
-        "free_cash_flow_usd": 102579265000,
-        "cash_usd": 10605000000,
-        "debt_usd": 8468000000,
-        "financial_health_score": 100,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 24000000000,
-        "shares_as_of": "2026-12-07",
-        "revenue_period_end": "2022-01-30",
-        "net_income_period_end": "2026-01-25",
-        "cash_flow_period_end": "2026-01-25",
-        "capex_period_end": "2012-01-29",
-        "as_of": "2026-12-15T10:02:08.906376+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1045810"
-      },
-      "price": {
-        "close_usd": 123.62,
-        "date": "2026-12-14",
-        "age_days": 1,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-15T10:02:20.991262+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 2966880000000,
-        "ps": null,
-        "pe": 24.71,
-        "fcf_yield_pct": null,
-        "share_date": "2026-12-07",
-        "price_date": "2026-12-14",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "NVT",
-      "name": "nVent Electric",
-      "sector": "Data center power",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2025",
-        "revenue_usd": 3893100000,
-        "net_income_usd": 710200000,
-        "revenue_growth_pct": 29.5,
-        "net_margin_pct": 18.2,
-        "operating_cash_flow_usd": 465200000,
-        "free_cash_flow_usd": 371900000,
-        "cash_usd": 185100000,
-        "debt_usd": 1559800000,
-        "financial_health_score": 100,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 161598060,
-        "shares_as_of": "2026-09-30",
-        "revenue_period_end": "2025-12-31",
-        "net_income_period_end": "2025-12-31",
-        "cash_flow_period_end": "2025-12-31",
-        "capex_period_end": "2025-12-31",
-        "as_of": "2026-12-15T10:02:09.450465+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1720635"
-      },
-      "price": {
-        "close_usd": 109.32,
-        "date": "2026-12-14",
-        "age_days": 1,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NVT?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-15T10:02:21.489869+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 17665899919,
-        "ps": 4.54,
-        "pe": 24.87,
-        "fcf_yield_pct": 2.11,
         "share_date": "2026-09-30",
         "price_date": "2026-12-14",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
@@ -2509,7 +3095,7 @@
         "net_income_period_end": "2025-12-31",
         "cash_flow_period_end": "2025-12-31",
         "capex_period_end": "2025-12-31",
-        "as_of": "2026-12-12T05:50:16.980998+00:00",
+        "as_of": "2026-12-16T17:08:28.617223+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1816581"
       },
       "price": {
@@ -2562,7 +3148,7 @@
         "net_income_period_end": "2026-01-31",
         "cash_flow_period_end": "2026-01-31",
         "capex_period_end": "2026-01-31",
-        "as_of": "2026-12-15T10:02:03.782763+00:00",
+        "as_of": "2026-12-16T17:08:26.830321+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1734722"
       },
       "price": {
@@ -2583,112 +3169,6 @@
         "fcf_yield_pct": null,
         "share_date": null,
         "price_date": "2026-12-14",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "PDYN",
-      "name": "Palladyne AI",
-      "sector": "Robotics",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2025",
-        "revenue_usd": 5246000,
-        "net_income_usd": 10039000,
-        "revenue_growth_pct": -32.6,
-        "net_margin_pct": 191.4,
-        "operating_cash_flow_usd": -27637000,
-        "free_cash_flow_usd": -28350000,
-        "cash_usd": 18219000,
-        "debt_usd": null,
-        "financial_health_score": 25,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 51381117,
-        "shares_as_of": "2026-10-28",
-        "revenue_period_end": "2025-12-31",
-        "net_income_period_end": "2025-12-31",
-        "cash_flow_period_end": "2025-12-31",
-        "capex_period_end": "2025-12-31",
-        "as_of": "2026-12-12T05:50:17.484390+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1826681"
-      },
-      "price": {
-        "close_usd": 2.86,
-        "date": "2026-12-14",
-        "age_days": 1,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PDYN?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-15T10:02:24.113130+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 146949995,
-        "ps": 28.01,
-        "pe": 14.64,
-        "fcf_yield_pct": -19.29,
-        "share_date": "2026-10-28",
-        "price_date": "2026-12-14",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Palantir",
-      "sector": "AI software",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2025",
-        "revenue_usd": 4475446000,
-        "net_income_usd": 1625033000,
-        "revenue_growth_pct": 56.2,
-        "net_margin_pct": 36.3,
-        "operating_cash_flow_usd": 2134473000,
-        "free_cash_flow_usd": 2100591000,
-        "cash_usd": 1423796000,
-        "debt_usd": 0,
-        "financial_health_score": 100,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 2391192000,
-        "shares_as_of": "2025-12-31",
-        "revenue_period_end": "2025-12-31",
-        "net_income_period_end": "2025-12-31",
-        "cash_flow_period_end": "2025-12-31",
-        "capex_period_end": "2025-12-31",
-        "as_of": "2026-12-12T05:50:18.077513+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1321655"
-      },
-      "price": {
-        "close_usd": 179.83,
-        "date": "2026-12-11",
-        "age_days": 1,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PLTR?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-12T22:02:34.917292+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 430008057360,
-        "ps": 96.08,
-        "pe": 264.61,
-        "fcf_yield_pct": 0.49,
-        "share_date": "2025-12-31",
-        "price_date": "2026-12-11",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -2721,27 +3201,27 @@
         "net_income_period_end": "2025-12-31",
         "cash_flow_period_end": "2025-12-31",
         "capex_period_end": "2025-12-31",
-        "as_of": "2026-12-12T05:50:18.771498+00:00",
+        "as_of": "2026-12-16T17:08:31.254504+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1050915"
       },
       "price": {
-        "close_usd": 596.07,
-        "date": "2026-12-11",
-        "age_days": 1,
+        "close_usd": 592.15,
+        "date": "2026-12-16",
+        "age_days": 0,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PWR?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-12-12T22:02:35.715029+00:00"
+        "checked_at": "2026-12-16T17:08:42.528013+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 89814125820,
-        "ps": 3.15,
-        "pe": 87.34,
-        "fcf_yield_pct": 1.8,
+        "market_cap_usd": 89223471412,
+        "ps": 3.13,
+        "pe": 86.76,
+        "fcf_yield_pct": 1.82,
         "share_date": "2026-10-26",
-        "price_date": "2026-12-11",
+        "price_date": "2026-12-16",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -2774,239 +3254,27 @@
         "net_income_period_end": "2026-09-27",
         "cash_flow_period_end": "2026-09-27",
         "capex_period_end": null,
-        "as_of": "2026-12-12T05:50:19.310204+00:00",
+        "as_of": "2026-12-16T17:08:32.460674+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=804328"
       },
       "price": {
-        "close_usd": 155.65,
-        "date": "2026-12-11",
-        "age_days": 1,
+        "close_usd": 153.86,
+        "date": "2026-12-16",
+        "age_days": 0,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/QCOM?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-12-12T22:02:36.351792+00:00"
+        "checked_at": "2026-12-16T17:08:43.207038+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 166545500000,
-        "ps": 3.86,
-        "pe": 12.22,
+        "market_cap_usd": 164630200000,
+        "ps": 3.82,
+        "pe": 12.08,
         "fcf_yield_pct": null,
         "share_date": "2026-11-02",
-        "price_date": "2026-12-11",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "RCAT",
-      "name": "Red Cat Holdings",
-      "sector": "Drones",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2025",
-        "revenue_usd": 40729000,
-        "net_income_usd": -72075000,
-        "revenue_growth_pct": 128.4,
-        "net_margin_pct": -177.0,
-        "operating_cash_flow_usd": -29199420,
-        "free_cash_flow_usd": -29199420,
-        "cash_usd": 5787,
-        "debt_usd": 401569,
-        "financial_health_score": 25,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 152956952,
-        "shares_as_of": "2026-11-12",
-        "revenue_period_end": "2025-12-31",
-        "net_income_period_end": "2025-12-31",
-        "cash_flow_period_end": "2023-04-30",
-        "capex_period_end": "2015-12-31",
-        "as_of": "2026-12-12T05:50:19.958038+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=748268"
-      },
-      "price": {
-        "close_usd": 2.09,
-        "date": "2026-12-11",
-        "age_days": 1,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RCAT?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-12T22:02:36.965940+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 319680030,
-        "ps": 7.85,
-        "pe": null,
-        "fcf_yield_pct": null,
-        "share_date": "2026-11-12",
-        "price_date": "2026-12-11",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "ROK",
-      "name": "Rockwell Automation",
-      "sector": "Industrial automation",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2026",
-        "revenue_usd": 8989000000,
-        "net_income_usd": 1409000000,
-        "revenue_growth_pct": 7.8,
-        "net_margin_pct": 15.7,
-        "operating_cash_flow_usd": 1958000000,
-        "free_cash_flow_usd": 1701000000,
-        "cash_usd": 433000000,
-        "debt_usd": 2571000000,
-        "financial_health_score": 75,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 109758673,
-        "shares_as_of": "2026-10-31",
-        "revenue_period_end": "2026-09-30",
-        "net_income_period_end": "2026-09-30",
-        "cash_flow_period_end": "2026-09-30",
-        "capex_period_end": "2026-09-30",
-        "as_of": "2026-12-12T05:50:20.526328+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1024478"
-      },
-      "price": {
-        "close_usd": 386.16,
-        "date": "2026-12-11",
-        "age_days": 2,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ROK?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-13T13:20:35.096893+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 42384409166,
-        "ps": 4.72,
-        "pe": 30.08,
-        "fcf_yield_pct": 4.01,
-        "share_date": "2026-10-31",
-        "price_date": "2026-12-11",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "RR",
-      "name": "Richtech Robotics",
-      "sector": "Service robotics",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Brak wystarczających danych do wyceny",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2025",
-        "revenue_usd": 5045000,
-        "net_income_usd": -15754000,
-        "revenue_growth_pct": 19.0,
-        "net_margin_pct": -312.3,
-        "operating_cash_flow_usd": -9043000,
-        "free_cash_flow_usd": -14052000,
-        "cash_usd": 193629000,
-        "debt_usd": null,
-        "financial_health_score": 25,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 21288410,
-        "shares_as_of": "2024-02-14",
-        "revenue_period_end": "2025-09-30",
-        "net_income_period_end": "2025-09-30",
-        "cash_flow_period_end": "2025-09-30",
-        "capex_period_end": "2025-09-30",
-        "as_of": "2026-12-12T22:02:11.849027+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1963685"
-      },
-      "price": {
-        "close_usd": 0.56,
-        "date": "2026-12-11",
-        "age_days": 2,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/RR?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-13T13:20:35.667293+00:00"
-      },
-      "valuation": {
-        "status": "unavailable",
-        "reason": "stale share count",
-        "market_cap_usd": null,
-        "ps": null,
-        "pe": null,
-        "fcf_yield_pct": null,
-        "share_date": "2024-02-14",
-        "price_date": "2026-12-11",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "SERV",
-      "name": "Serve Robotics",
-      "sector": "Autonomous robots",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2025",
-        "revenue_usd": 2651000,
-        "net_income_usd": -101361000,
-        "revenue_growth_pct": 46.2,
-        "net_margin_pct": -3823.5,
-        "operating_cash_flow_usd": -80241000,
-        "free_cash_flow_usd": -117575000,
-        "cash_usd": 106239000,
-        "debt_usd": null,
-        "financial_health_score": 25,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 87884752,
-        "shares_as_of": "2026-11-03",
-        "revenue_period_end": "2025-12-31",
-        "net_income_period_end": "2025-12-31",
-        "cash_flow_period_end": "2025-12-31",
-        "capex_period_end": "2025-12-31",
-        "as_of": "2026-12-12T22:02:12.336514+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=1832483"
-      },
-      "price": {
-        "close_usd": 2.0,
-        "date": "2026-12-11",
-        "age_days": 2,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SERV?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-13T13:20:36.490113+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 175769504,
-        "ps": 66.3,
-        "pe": null,
-        "fcf_yield_pct": -66.89,
-        "share_date": "2026-11-03",
-        "price_date": "2026-12-11",
+        "price_date": "2026-12-16",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3022,13 +3290,13 @@
       "investment_score": null,
       "fundamentals": null,
       "price": {
-        "close_usd": 140.21,
-        "date": "2026-12-11",
-        "age_days": 2,
+        "close_usd": 131.41,
+        "date": "2026-12-16",
+        "age_days": 0,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SIEGY?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-12-13T13:20:37.282481+00:00"
+        "checked_at": "2026-12-16T17:08:46.045646+00:00"
       },
       "valuation": {
         "status": "unavailable",
@@ -3038,7 +3306,7 @@
         "pe": null,
         "fcf_yield_pct": null,
         "share_date": null,
-        "price_date": "2026-12-11",
+        "price_date": "2026-12-16",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3071,27 +3339,27 @@
         "net_income_period_end": "2026-06-30",
         "cash_flow_period_end": "2026-06-30",
         "capex_period_end": "2026-06-30",
-        "as_of": "2026-12-12T22:02:13.190504+00:00",
+        "as_of": "2026-12-16T17:08:36.685256+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1375365"
       },
       "price": {
-        "close_usd": 21.58,
-        "date": "2026-12-11",
-        "age_days": 2,
+        "close_usd": 22.27,
+        "date": "2026-12-16",
+        "age_days": 0,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SMCI?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-12-13T13:20:38.059781+00:00"
+        "checked_at": "2026-12-16T17:08:46.545258+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 14226126580,
-        "ps": 0.36,
-        "pe": 6.38,
-        "fcf_yield_pct": -49.01,
+        "market_cap_usd": 14680993463,
+        "ps": 0.38,
+        "pe": 6.58,
+        "fcf_yield_pct": -47.49,
         "share_date": "2026-10-31",
-        "price_date": "2026-12-11",
+        "price_date": "2026-12-16",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3124,27 +3392,27 @@
         "net_income_period_end": "2026-01-31",
         "cash_flow_period_end": "2026-01-31",
         "capex_period_end": "2026-01-31",
-        "as_of": "2026-12-12T22:02:13.824538+00:00",
+        "as_of": "2026-12-16T17:08:37.222477+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1640147"
       },
       "price": {
-        "close_usd": 265.0,
-        "date": "2026-12-11",
-        "age_days": 2,
+        "close_usd": 277.335,
+        "date": "2026-12-16",
+        "age_days": 0,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SNOW?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-12-13T13:20:38.773506+00:00"
+        "checked_at": "2026-12-16T17:08:47.195552+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 94393000000,
-        "ps": 20.15,
+        "market_cap_usd": 98786727000,
+        "ps": 21.09,
         "pe": null,
-        "fcf_yield_pct": 1.19,
+        "fcf_yield_pct": 1.13,
         "share_date": "2026-11-20",
-        "price_date": "2026-12-11",
+        "price_date": "2026-12-16",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3177,17 +3445,17 @@
         "net_income_period_end": "2025-12-31",
         "cash_flow_period_end": "2025-12-31",
         "capex_period_end": "2025-12-31",
-        "as_of": "2026-12-12T22:02:14.315379+00:00",
+        "as_of": "2026-12-16T17:08:37.896887+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1840856"
       },
       "price": {
-        "close_usd": 2.59,
-        "date": "2026-12-11",
-        "age_days": 2,
+        "close_usd": 2.28,
+        "date": "2026-12-16",
+        "age_days": 0,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SOUN?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-12-13T13:20:39.530533+00:00"
+        "checked_at": "2026-12-16T17:08:47.852985+00:00"
       },
       "valuation": {
         "status": "unavailable",
@@ -3197,7 +3465,7 @@
         "pe": null,
         "fcf_yield_pct": null,
         "share_date": "2022-04-26",
-        "price_date": "2026-12-11",
+        "price_date": "2026-12-16",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3230,80 +3498,27 @@
         "net_income_period_end": "2026-09-26",
         "cash_flow_period_end": "2026-09-26",
         "capex_period_end": "2024-09-28",
-        "as_of": "2026-12-12T22:02:14.865953+00:00",
+        "as_of": "2026-12-16T17:08:38.613904+00:00",
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1837240"
       },
       "price": {
-        "close_usd": 31.48,
-        "date": "2026-12-11",
-        "age_days": 2,
+        "close_usd": 31.11,
+        "date": "2026-12-16",
+        "age_days": 0,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SYM?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-12-13T13:20:40.281530+00:00"
+        "checked_at": "2026-12-16T17:08:48.432243+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 19045388195,
-        "ps": 6.79,
-        "pe": 690.75,
+        "market_cap_usd": 18821538334,
+        "ps": 6.71,
+        "pe": 682.63,
         "fcf_yield_pct": null,
         "share_date": "2026-09-26",
-        "price_date": "2026-12-11",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "TER",
-      "name": "Teradyne",
-      "sector": "Industrial robotics",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2018",
-        "revenue_usd": 2100802000,
-        "net_income_usd": 554047000,
-        "revenue_growth_pct": -1.7,
-        "net_margin_pct": 26.4,
-        "operating_cash_flow_usd": 674415000,
-        "free_cash_flow_usd": 450406000,
-        "cash_usd": 293751000,
-        "debt_usd": 357722000,
-        "financial_health_score": 75,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 156124751,
-        "shares_as_of": "2026-10-26",
-        "revenue_period_end": "2018-12-31",
-        "net_income_period_end": "2025-12-31",
-        "cash_flow_period_end": "2025-12-31",
-        "capex_period_end": "2025-12-31",
-        "as_of": "2026-12-12T22:02:15.526270+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=97210"
-      },
-      "price": {
-        "close_usd": 225.77,
-        "date": "2026-12-11",
-        "age_days": 2,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TER?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-13T13:20:40.989987+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 35248285033,
-        "ps": null,
-        "pe": 63.62,
-        "fcf_yield_pct": 1.28,
-        "share_date": "2026-10-26",
-        "price_date": "2026-12-11",
+        "price_date": "2026-12-16",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3340,13 +3555,13 @@
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1046179"
       },
       "price": {
-        "close_usd": 330.97,
-        "date": "2026-12-11",
-        "age_days": 2,
+        "close_usd": 329.24,
+        "date": "2026-12-16",
+        "age_days": 0,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-12-13T13:20:41.746301+00:00"
+        "checked_at": "2026-12-16T17:08:49.520653+00:00"
       },
       "valuation": {
         "status": "unavailable",
@@ -3356,7 +3571,7 @@
         "pe": null,
         "fcf_yield_pct": null,
         "share_date": "2025-12-31",
-        "price_date": "2026-12-11",
+        "price_date": "2026-12-16",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     },
@@ -3393,82 +3608,547 @@
         "source_url": "https://www.sec.gov/edgar/browse/?CIK=1674101"
       },
       "price": {
-        "close_usd": 172.29,
-        "date": "2026-12-11",
-        "age_days": 2,
+        "close_usd": 179.28,
+        "date": "2026-12-16",
+        "age_days": 0,
         "source": "Yahoo Finance chart EOD",
         "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/VRT?interval=1d&range=15d",
         "is_live": false,
-        "checked_at": "2026-12-13T13:20:42.345046+00:00"
+        "checked_at": "2026-12-16T17:08:50.051661+00:00"
       },
       "valuation": {
         "status": "partial",
         "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 66342059934,
-        "ps": 6.49,
-        "pe": 49.78,
-        "fcf_yield_pct": 2.85,
+        "market_cap_usd": 69033632277,
+        "ps": 6.75,
+        "pe": 51.8,
+        "fcf_yield_pct": 2.74,
         "share_date": "2026-10-26",
-        "price_date": "2026-12-11",
-        "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
-      }
-    },
-    {
-      "ticker": "ZBRA",
-      "name": "Zebra Technologies",
-      "sector": "Industrial automation",
-      "mentions": 0,
-      "news": [],
-      "status": "Obserwacja",
-      "attention_score": 0,
-      "valuation_status": "Orientacyjna kapitalizacja i mnożniki roczne — nie ranking zakupu",
-      "investment_score": null,
-      "fundamentals": {
-        "source": "SEC EDGAR XBRL",
-        "fiscal_year": "2025",
-        "revenue_usd": 5396000000,
-        "net_income_usd": 419000000,
-        "revenue_growth_pct": 8.3,
-        "net_margin_pct": 7.8,
-        "operating_cash_flow_usd": 917000000,
-        "free_cash_flow_usd": 831000000,
-        "cash_usd": 125000000,
-        "debt_usd": 2502000000,
-        "financial_health_score": 50,
-        "score_label": "Prosty filtr 4 warunków, nie rekomendacja",
-        "shares_outstanding": 47087454,
-        "shares_as_of": "2026-10-27",
-        "revenue_period_end": "2025-12-31",
-        "net_income_period_end": "2025-12-31",
-        "cash_flow_period_end": "2025-12-31",
-        "capex_period_end": "2025-12-31",
-        "as_of": "2026-12-12T22:02:17.196277+00:00",
-        "source_url": "https://www.sec.gov/edgar/browse/?CIK=877212"
-      },
-      "price": {
-        "close_usd": 307.62,
-        "date": "2026-12-11",
-        "age_days": 2,
-        "source": "Yahoo Finance chart EOD",
-        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ZBRA?interval=1d&range=15d",
-        "is_live": false,
-        "checked_at": "2026-12-13T13:20:42.955113+00:00"
-      },
-      "valuation": {
-        "status": "partial",
-        "reason": "Kapitalizacja orientacyjna; liczba akcji z historycznego raportu SEC",
-        "market_cap_usd": 14485042599,
-        "ps": 2.68,
-        "pe": 34.57,
-        "fcf_yield_pct": 5.74,
-        "share_date": "2026-10-27",
-        "price_date": "2026-12-11",
+        "price_date": "2026-12-16",
         "basis": "Roczne raporty SEC + ostatnia cena zamknięcia (przybliżenie)"
       }
     }
   ],
-  "discoveries": [],
-  "articles": [],
+  "discoveries": [
+    {
+      "ticker": "QUBT",
+      "name": "Quantum Computing Inc.",
+      "mentions": 1,
+      "news": [
+        {
+          "title": "Quantum Computing Inc. (QUBT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DU29Nd2x3ZFFXMVdEd0p5TmJsSy15MTlOeUdjX0Z0aGM2cDUwbjhkOE5vZ2x0NnBjUDRtR0VHN0JlMDgzX2pWQWV0NnpZUmxDanc?oc=5",
+          "date": "Wed, 16 Dec 2026 05:33:21 GMT"
+        }
+      ],
+      "public_listing": "SEC ticker registry (US); ticker requires verification",
+      "evidence": "Exact issuer name in collected headline",
+      "attention_score": 22,
+      "investment_score": null
+    }
+  ],
+  "articles": [
+    {
+      "title": "Xtend AI Robotics falls 13% alongside $10.2 million defense agreement (XTND) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSk9MaHpwWXlPOWpPaS1ZNUUxMXBFYXBRYzVFWGdNcUtnRGFxQmVSVnQxSG1Qb25oTXhwaUVfQTA5X2dnS0NMcmY4M2xuWGxwR0tldk5lNEFrMDFYQk9EUUw4Tmk5eTdzRFo5WFFKU1hxZVNQYVdNTFJ2RnJmd0hZYjU0LVBSRXFqV3ViRlI3WVBHUGcwczhQbXpXb2xPbDZsMmlVc3U0VGMwM3E5SHZDbUZjYw?oc=5",
+      "date": "Wed, 16 Dec 2026 15:46:59 GMT"
+    },
+    {
+      "title": "Galaxy bets on AI, robotics to hedge G-Dragon risk ahead of IPO - The Korea Herald",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6cXVXdmtlaEVPcmxObXZ3emlrYlRQcF93SEEtRnBsaFYtSnoxUlJwLWN2Z2dlMFdqc2lmcTlqbXJrd2c2clBPTkdaM3MyY3dCWlBVa1BZUQ?oc=5",
+      "date": "Wed, 16 Dec 2026 06:12:34 GMT"
+    },
+    {
+      "title": "MBAI: MBody AI reports H1 2026 revenue of $1.58M on robot fleet growth - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVzJVazVSQnd1MDNNNU5CWDFydmduUTdTalhDZFRaeEh4R1YyVXBSRXJPMndzaTl4OW1DWEJ5UDNTVHVOeEdGSWtqRUFVT1dGaGV1eXAzUllsZkhtQTg2bG9QdUVUWHlUTG1fZW13ekNwa2JVSFFfSGttYTNIQzFLTHVydw?oc=5",
+      "date": "Wed, 16 Dec 2026 13:54:23 GMT"
+    },
+    {
+      "title": "ABM Industries Q4 Earnings Call Highlights - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUtDa1RTcE9tdm5yWXZ2R2J1QkdlbXFHcGs1eWNXQ3RySFNfbS1pVk5iX211ZTliWDM3WWY3X3ExR3J0eThJcHliWUYwckozUGYzVGFxUGVJV3cyMXM5Qjc4UUxEcFNMV2g5N015dDRDRlF3a1YwcnJWdDdHc0g2VDR1QWQ4Z0hySVNrNGJMRnJuOERjYlQ5cElYLXZ5Y2I1WU1PaUJB?oc=5",
+      "date": "Wed, 16 Dec 2026 16:13:08 GMT"
+    },
+    {
+      "title": "Robot Stocks Surge Ahead of CES 2027 as Samsung, Hyundai, and LG Prepare - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZGpkSW9OZ3hXbHBtWnJScDh3X1A2czdyVXJ1T1hybEp2enBsUVlaWUZmT1BtNHcxQnFoSkV5dWFpSl9udDJRd3VoSDZBQVNFNkNuenQ4YXZFdm14VUdaY2U5UjJya1AtWmVLeDFJZ0FXelEtZGZTSlpEOWsxOF9CVGpsR1JRME4zWXdlYzJn?oc=5",
+      "date": "Wed, 16 Dec 2026 01:03:22 GMT"
+    },
+    {
+      "title": "This Dip Won’t Last: 5 Stocks to Buy Before the 2027 Recovery - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaThlTTRmMHBOM2JZMDJtdUNVOFZ4QmRmY25TZFZWXzN5b2R4RWtmcUpDMEg5X2ZORUdOMk1vSXRZRTlXSXJoVUVnUHItU3dtZHdSZlVYMk5QREVlU0oydFBuNDRqcE8xSzlMdktmekZkS2ZQbm5ZVWZmM3VoeWtVYkt2TXNYU3p5eWF3bjdRY3c4WkFaZ3lXQVFELVpfTUJCZ3NPNmpiQQ?oc=5",
+      "date": "Wed, 16 Dec 2026 08:39:39 GMT"
+    },
+    {
+      "title": "Buy These 3 Bigwigs With Extensive Robotics Applications for 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMExMX21MdzB5amlYVTFsUmhxTFg4bkRYeEdqcXk2MXdPcjVvYUhUUlhMS3BrOGIwTWZrWGdJSTZsaWZHVzc2UTRfZmtHSUFPTXVXQkUyQ1czQ2VSSjVrcEwzeEVJdmJiZWQxMXlJUjYwUzNjajZBU0p0SHZUaXFUWVN0dzZGQUZ6XzBnZlRLRExuZw?oc=5",
+      "date": "Mon, 14 Dec 2026 12:35:00 GMT"
+    },
+    {
+      "title": "Best Artificial Intelligence (AI) Stocks to Buy Now December 2026 - Zacks Investment Research",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wSGYyaVJkMGxYb0VoVEV5Nl84Y1g3UmxvV2ZGZ1ZkUmZNTmZ0TzkxZS1fNUl4eU03V3hJM1ZrVWxOempfVGNJdGowX0x5UHRMTjhWYnhqT21QSTJiWHlodkRKVmpWYllwQUhOLUxKdjRodzAxeDgxTw?oc=5",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Oracle Earnings: AI Spending Continues But is Generating Returns - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ERTRxRDdIRXJhUUZGaTd3UUxzc3dTbDBYWkhaNEtDSWtqeVRPd3BDVF9QaHRTd2ZRbHN1NFYyWGJTQ0pSNi1sVWJqMVBoOVRTaml5dWRSbDR4YndRRjVxV0JlemcxNTNQdXlIdko0MUtoc3NVUmdEZA?oc=5",
+      "date": "Tue, 15 Dec 2026 11:23:00 GMT"
+    },
+    {
+      "title": "Oracle's contracted backlog falls despite $42 billion in new deals - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzJCNlR6ZHQyckxfOVZLMWEzUjBBR0pVaVpjSERMTGg1WjJVU2I2b3J6ZGtIS3hrV0NRcmd2NklLREQwWXJKUWozZUx4YmUta3o1MV9ZREZGME1KalB5aU1CMDIzckVaeDJyOUdVdEtRcmRMb1c0clgzT3ZfTTU1Z29XUHhlNWphRzREVlJvUi1mWWx2RmJVODdoeUpwVE1FRVZ6TE0zN180cDFqa1hsQ2J4cG1kZw?oc=5",
+      "date": "Mon, 14 Dec 2026 21:07:00 GMT"
+    },
+    {
+      "title": "AeroVironment And 2 Other Top Robotics Stocks - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVEhDT1k3R0hoQUNOMlVpcnIyOUpSdVZnRFc3RGJ0VF9ZSTlueDB4YlltR2xSci1uaUl3M2RfdWh5QWVtbFYyMnNuWHYwWVF5MUpFYy1lVzA1VXJ5VjhnemRPamxJR2p0NFcyOEJyMFVUN0RXbWJaUVlMY3AxS01QRFdPWVVxQUJydEdEekNxNVdld1FzRThaRVo2VnhRZjdkLUNZemQwQW94Nk5NOHUycG1YbF9OeTNkclRqaUhja9IBxAFBVV95cUxQRm9hV0Y1R0tvbms2dFh1X1NOaHJWUVJpcnY2cHVya1Q1bFZHZUpfOTVBRUpZcmt5OUEyb09CS001ODM0blhCSHdlZ29ZNHZTVkR0aTJOUVlDWG0tNDQ4S2pGWnhPVkUwdlA5VXZVYVl2UF9XNXh2UWkzM29WMUV1QV9jRmp2RmFXd2RlajVsU0puUy0zVXlKTGRUTm9UVmZDck5oMXFVcjI0dDNBaFBqY0s3S2QxMFpsT25yRGRDWmZVdm53?oc=5",
+      "date": "Mon, 14 Dec 2026 00:46:11 GMT"
+    },
+    {
+      "title": "Oracle Earnings Call Signals Powerful Cloud and AI Momentum - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlRIc1lDa25iaVBIRkpWd28tOFpDNU56VWhOc21SZ3cwaTFqMW51T0dfbTYxV09QMkRYVzdmRmJOWFk3QjBhM25kMGU0MDFmNGgzVXYtSXdxOHNhdWwtaS02MkYwMjR3Xy1Oc3B2SWRVZF9DMjNwUHJaWjN6bFNMMUdvRFBDMFhmcVk5UENHRjdHZlN3VVRlQzA2NGRZOTE4S3hNOTFmYkJVMTk4VXdDdA?oc=5",
+      "date": "Wed, 16 Dec 2026 00:15:03 GMT"
+    },
+    {
+      "title": "Jabil Q1 Earnings Call Highlights - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdzNzNWZ2Ukp2WU9WTHoxMXRpS2dvOUZHb3BaTjhyeTU1cm5lS2wwZ2trTThnRmNWNkY0X3FCVnZyZUdTT0tncThVSG5tR2VaNmhBZFlNNVM4MWt6Z2p4TlpVOFRCQllaSFBHVlFCSnJ6M1FYem5EY1hLY1gyZ0F3MEsxQ2VGNGhTTjAyblRrSldJVmpuMzVOaXZBNDNId1k?oc=5",
+      "date": "Wed, 16 Dec 2026 16:15:13 GMT"
+    },
+    {
+      "title": "Mark Mahaney names his top stock picks for 2027 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQllYbXZ4LWlwV0EwR2t0MDhsOE1hTWlNTXpjOW9pSHNRQTRydVVNeUhRYjBKUEZreHl3VmxObWJXNDNYWWlneUY2WGRIVW8tNU4xZi16Wnp1NDFvYWg4bFBVQmRsZ3preGFYRjVsbG9QSkY0eHVBUTA1ZXNUUGFhVldqWUtRNlB5ZUNCdkQ5T2dyamEzaVRIYk1WeEpacWdySFZCTW1ZOA?oc=5",
+      "date": "Tue, 15 Dec 2026 04:44:00 GMT"
+    },
+    {
+      "title": "Micropolis Robotics Signs Memorandum of Understanding with Emirates Nuclear Energy Company - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWd6R3Y2VlAwTUFxX1lCT3JsVGl1azYya3pLcmR1ZXhlTDlPaC1rclN2UEl4SktjdWFBM0NGUDhIOVRPS3hOc2dkRVZBTWdvRDZQU0NxZ2dZQVF0VThxWWRuNjd4eHZBYWw5ei1SVXlVcWFPeXhhSDM2NmVvcE40YUltWTl1WEpnQ05Da0dzSUNJYjBqWDlnc0hfaVgzVUdRV2hoY1pDNHlZX1I1ZnU3bTRlcEFoTVhtU1RNZDVELU5wWnM?oc=5",
+      "date": "Tue, 15 Dec 2026 13:42:23 GMT"
+    },
+    {
+      "title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdjhMNjh2THYtRzFKNERVRDRPVjZ3Q2Njek9pLW5WMFl1OGhRQ1dHUndIOGtRTVBUTkVmQUhyRUJjakJ6ekZOX1dNUU94OVAtRlFEcmdwWllmM3lRZlFjV0hVdllid1ZQTEhjYVFDNE04ekdEaEpJUUo3M3hjNWhwWDRfWlhUYXNEZXpTLXRLV1otd2NjdFdqXzNkcHhyN3ZseDZUVmVHNjZTZjg?oc=5",
+      "date": "Mon, 14 Dec 2026 22:31:53 GMT"
+    },
+    {
+      "title": "Akamai Technologies Eyes Up to $1.3 Billion in 2027 Cloud Revenue as AI Demand Grows - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSUJCSE9rVkhkUFZ6YTFTUDlEZVVFWUR0eTc0ZUJvaWx3S25CV1c4WmVDSHpkeG5Dc3g3TXcxVUhfM3VueVpuMllsVm00YjRfcjNMMGt2WWoyMHNwSE9hTmE5ckFTZnVRTzRUMExibldFY1JKaURIaC16YUxONEdSWmJPajU2WF9mdWR3ZlU5OWhKN3IyUXhvNnU5TlVDT3VwSk4tTg?oc=5",
+      "date": "Mon, 14 Dec 2026 01:12:00 GMT"
+    },
+    {
+      "title": "Xtend AI Robotics (NYSE:XTND) - Stock Analysis - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwMnZZUkRxZm1XbkwzZzcyclhRdnFtelhMTmFWVzd0RHcyVDd4ckM1TENUSExrUk1VbUFoU3RqV1ZDZzduWGl3c1J5ZU53aFBWQktCcGZjS1ZYTGxkMmxjRFBWUVNiZzM0VE92LXRQOS1CT245M2hZMXdfS1RLQQ?oc=5",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Will Serve Robotics' T-Mobile 5G Deal Fuel Its 1,700-Robot Expansion? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMXZ0VktuSWhUdVJ5dlhiZ0g0XzdleXVIbzRwOW9wazdWU2lkUWJsTlA3a0RpS0xrLVdPRUFYREhXRHJhbUd3SUh4VFo1R1RQZkRKa1pGMkZrNE15UF9DWjhRd2RYNzliUVNHcDBPN0drUXFLakRDa1ZXZVQza2cyMlgwWFFpbHlYdzBnZlBxeFhFN1RsZEttU2RoZFZxWU5OUktWTWdrbTdkSGhkdFhjVWFKY3NrYldYOHRKOG54RzQ?oc=5",
+      "date": "Mon, 14 Dec 2026 14:58:00 GMT"
+    },
+    {
+      "title": "Earnings Report Might Change The Case For Investing In Micron Stock (MU) - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSGtHblEwMTJxY19xTHRmeU81Wk80TTZHb1VxdC1jRkh6akF2QjAtNzBLUUg2Z2VON05iQUpHZ2Vqblg1b2VUbks5UzBkU292eVBKUGpGNE4yYTNaLUNTVVJFNVBCRmc1YW5RaGRUc3RQSGJJWjhEd0taWGJKSXMtUVJfdm8xdTZhbkRzMU00bmpybkxXdE53c0pCQ253aEIwQUJzMnVwVUozQjBKNlVDZGxzTFhFcFdQMFBGa1R3cG5xaVMtRkYwQ1pjVjhyREVKeU9jZnVXY9IB3AFBVV95cUxNLUJWeTA4aEt1X1l6NUFRME1kMkY1WG4tZFhEbVkxa2FOOHY0UG1SejdoRXFrR2R1NmFaZldrRWFDOVVTRlNGclo0X1NtcUNaZ0hEOTJfeHRob1NTdk9jSnBLeXo3RWE1bVNWYWlJaGV2cWphMHM2WGttbW50SmJ2SnhBZ3k2UWJpTEo4Q28xcFNXMFcyTXVjdEdyMTBmYVNlVW8yQzZvcXJENGJuMlFZTExDWlpIRFRhWU9FRkFwQ3ViV05sMzliOWo5eFRCcnRtS1dEcldrdGdqVTgy?oc=5",
+      "date": "Tue, 15 Dec 2026 13:10:21 GMT"
+    },
+    {
+      "title": "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0dJLUtzc3FlYjFscC1fX0Yta2VzOWJfUzI3LW9xRDZZanJhblkwaEFMamVjbkwtN1hUdDV1cWNGNGlDbjFFTUtGTmU3SjlkLTVPRE0wWTVHeHhNRVU2UjdJRlhEcjZwNDI2WWZ4cVpJb29NMl9iVXR4M0ljSjdERXZmTzFpckg5MWtxa1loRWlmTERRTG1WWDhmYlExMGpma2d0MDNmMUZCVFVXaG1ZY1ZyQnVVQWFCU3NxM2lpVQ?oc=5",
+      "date": "Sun, 13 Dec 2026 22:10:00 GMT"
+    },
+    {
+      "title": "Palladyne AI Q2 Results: Revenue surges 470% YoY, EPS in line - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVEJnZnQwU3laTUZUeHNZc3dIOFpXR3pnVURneTdwUC1kelMwUmtvcHM1bGtNYzlYTGVsZEZDa0cxSFYyOS03NktKQXJMQVhQdGt3MmUwQVRpdE00WGFUTlBpdFdQS2ROc0xkY2duZ09WWkhrMVJrTTdKTkw1VFo0OFNNeUdEcWluSkRsT0NzclRfTjZwUDFmaDJhYnZCMkcxT21vNlhNNUVuWlp0V1UxdFBDMWFJQQ?oc=5",
+      "date": "Tue, 15 Dec 2026 20:31:48 GMT"
+    },
+    {
+      "title": "Kraken Robotics Shares Face Downside Pressure Amid Earnings Uncertainty and Acquisition Risks - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObGJSNW1mS1V0bzNEMVNxQmlYRWJJY21WUGstQVlfNWwxOVFlZkhyNk5ELUNhU2F2T0Nua3NkVzNpendOWXRwN05yVGVkS3hHMzlCRzh4dnUxdXVDVThEM3FCNmZ3MGxGR3B0cDNJNDhycjAwM2ltaU1SX3Q0LW5zc1JGQklSOUtWY2RRWWV3cDFwMHBpczNTRFNEYVRQbDZWbzlyQ0FSR1V4VzJTOXR6UkxBQ01rOVE0QUEwUHRlN1BjOElzcWMw?oc=5",
+      "date": "Tue, 15 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "title": "AMC Robotics Sees Q4 2026 Revenue Up About 25% YoY - StockTitan",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcWk4Y0N5WnNHWnNpMFJWRkVucE1DY3B6U2FNei1GS00wSzBCeFNLTDJDYnFNaWxGRUl3cEE5TnRtcXZIaEFyWks3ZzA1cHBfRDRxTlhvWVkxNmN1NGc0dzlxRmJiSkdwYXRYSXR3RjdUUFJiMjlvS2wyd2ZTUTF3UmJhcGl0c1ZYYWNxdlRkcHNBZk0wa2FWanhYMi1JX010TEN3RlVQbEI0VUU2bVRFWDU3V05Vbl8tRTJIbmZSbw?oc=5",
+      "date": "Mon, 14 Dec 2026 13:00:00 GMT"
+    },
+    {
+      "title": "Agility Robotics (AGLT) Climbs 22% Ahead of This Week’s Business Updates - Insider Monkey",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM0RhUjY1VmZ2UU9SVlNLNm1EX1JnQllINEdNT3BaSTF5RlJKcWxkdmdtck1zZ2Uwbmh0SnBGaWx4eXQ3aDdSRVBVLU1wSk04R0JYSE9fNlgtZTYxWUcxOUlpVVhRRG1vYi0wemhrV2Ryam9Xc1VzMi1VS0FrbU5yM3cyMWtjSkVuc1FFa2NNM3pITDA5WlFhWXhqcU1RTXhCUWJjcnhJeDhjbHhqa2swWEFMd0t3TkRMUUHSAboBQVVfeXFMTjNEYVI2NVZmdlFPUlZTSzZtRF9SZ0JZSDRHTU9wWkkxeUZSSnFsZHZnbXJNc2dlMG5odEpwRmlseHl0N2g3UkVQVS1NcEpNOEdCWEhPXzZYLWU2MVlHMTlJaVVYUURtb2ItMHpoa1dkcmpvV3NVczItVUtBa21OcjN3MjFrY0pFbnNRRWtjTTN6SEwwOVpRYVl4anFNUU14QlFiY3J4SXg4Y2x4amtrMFhBTHdLd05ETFFB?oc=5",
+      "date": "Mon, 14 Dec 2026 03:09:31 GMT"
+    },
+    {
+      "title": "NVIDIA (NasdaqGS:NVDA) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CYnhDTTdpaHRkWTdzSml2dUtCUXA1R1phaFlmdTVhUE5lcW81bnIzZzY4d3Q3R1R1QVJhc2R5MDRULU5fUkk3TUJmWDl1Q2xfc2k4WXo4RlN3aXc5WWRNbjR3Q1VvdE1mVnpmc1Q5dTFJekxWeTJMeWszbXk?oc=5",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Red Cat Holdings (NasdaqCM:RCAT) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNktsa0tOU3pBVmNPejFQRDZDSmMtUGFZWkpSN2toenRfcjNyZHMyOFhxM3d1WXNyNWJ0UktIeEFidEpPeHNaMm9TR3NUcncxaWRTMEVUSzhTN29oMDFrQW1sdzV0VDVWNDZsWlZ5ZUt2WmxTbUIxVFpWczdPU29Ua3hGSWc0STlO?oc=5",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Lockheed Martin (NYSE:LMT) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS2pWTDRvREtYUWFPU01iaDNULTQ3dHdEQ0l0Ykd0bXllV0NoclJzcXNVTU94TGZfTmJ3RDFHajRnSHpQNTBSeTRNVjlGRjBDLTZkN1RSN0VzZ2xlYUgyWmlyQnlHOEEwbDRQU1BmOGFCRENETF9YSmpnYWVNTmcxNy1pTQ?oc=5",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Oracle pops 10% as analysts applaud earnings momentum - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80Nk0xUUdGZGZGSUZzY0RISG1ibTc1bkJhNnZmT0hhYlBKWURDb1NVOFdXMkk1cXRlX094WEpLLXB3Tl9UbjZsR05mUzNxQktsQ2phX25DRnU4TmxYRnJQcFhrNXVUZFNSNVHSAW9BVV95cUxObkJ1ZGFlTVoyclNiVXRHUW5PSlhIMkx3TUotLUtFQ2FCeTNTbk45dGpWYXdtNi1ES2Z6eXV3Qmx3b0NyNUZXcnhIOWU4SkpmTW9ndUdtZmxMTWZlOFZjNFZVeEhNcU5qcllvcWw1Unc?oc=5",
+      "date": "Tue, 15 Dec 2026 18:29:35 GMT"
+    },
+    {
+      "title": "Oracle, Micron, And Anthropic Test AI Stocks This Week (IGV) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3dtUS0yOTZzS0RvRDA1Y1JzbUxhWnJOVFRqOEUyX3VxaFNEODFLX3k2ZUdVODRsWWhlTnhKNVR6b3lQMEZuNnJMSS1nMGlZbEdhRHk0dVI0aHRzWU9EU0lIUFNXdHBLU25waGk4blN5b3Z1YmhINUNDZDhMUHFpOGVhLXhWclpCOHF1amtUWWo2Y3Z1LUhJNg?oc=5",
+      "date": "Mon, 14 Dec 2026 11:31:38 GMT"
+    },
+    {
+      "title": "FOFO Gains Traction in Physical AI: First Robot Training Data Delivery Accepted as Nasdaq-Listed U Power Leads Customer Base - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZ0VTbDE5ZllHYTM5c0dHUl8wNWY0WHRUUkhCdS1zMjhPdVBXTGNHVURmVlFKOFpJOHBsalFHMXdIbmFoaVZaVFFCbG9IQlhEa3lsYUxaWXNFc3R6dm9BWWlQYVVVTDlmTDhQM0Exb0tqNm50U1d4eHN0SmI4LWlVZGxsZEZLVk5FdDZKelVGbVZKTXg1YmdEdktwSnAwSHVPVnhzeVVJR3Fkc3pZWGlpZW0wWldwUFJuNTh6Z3JzeVdmZWs0dDVXM3IzTXE5eUxISkJuMUJlS3pCY0MtUnVxazU5dkdCQzJxT3YyT1c4c2g2MVJPN2REWWlkVDd1dmh6TnBvbmdZRElEd0k1R1F2TmNB?oc=5",
+      "date": "Tue, 15 Dec 2026 14:00:00 GMT"
+    },
+    {
+      "title": "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa1dGWG5rOGx0OFh0WmtRR2FPYWFUMng3eU1SQkFvVWpOc284S3k5STN5dEpYNXhOMjl6WWpSWkNtTEpSek9YZ3JRVWhBbTJxTktjSEJnVmtrNFpXYlNuTkFyNkFXbUxnYTg1MXFEcW44YTU2anRZczltT0diNkNHUk1CcldsMUJCNERydnFLT25oU21CZTF6MVE4d1YxemRiLUlWczB3OGlzU1d4ZUV3V0dTWWRwWmktWVpyYnVsZXhrWGgxcmJLS2kyVTZubWY2aWx1eXhneHJVUmVB?oc=5",
+      "date": "Tue, 15 Dec 2026 21:15:17 GMT"
+    },
+    {
+      "title": "Cathie Wood Is Pulling Millions From Palantir and Cloudflare Stocks. Here’s Why. - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcUF6aEZCX0hlY0FpN0NYZ3J0TVZjTkxLRGlxRUdCRko2NGlvb3lybkhQNzQ5VXlncFA2X3BrRXdQR1lNQUg0MlZYRTZZN1BiV0VGOHprbVNXWkhZMWhhMEQ2cllvTDJWbElLbWtBYXJYNC04cjF3UU9VZTIzTjJEMjFHUzl0a2JFZE8wOWhFWnBiX19KOWJ5NUdSZTRSQ1phZFNCQzloV3JGaTd1Q01WWHNfalBoNEtoNTFBcTFB?oc=5",
+      "date": "Mon, 14 Dec 2026 14:00:03 GMT"
+    },
+    {
+      "title": "Quantum Computing Inc. (QUBT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DU29Nd2x3ZFFXMVdEd0p5TmJsSy15MTlOeUdjX0Z0aGM2cDUwbjhkOE5vZ2x0NnBjUDRtR0VHN0JlMDgzX2pWQWV0NnpZUmxDanc?oc=5",
+      "date": "Wed, 16 Dec 2026 05:33:21 GMT"
+    },
+    {
+      "title": "Appian Corporation (APPN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTRXRNTTZKZVNQdmpTNndhTnJoSE5sMVJUMDB2a0RkMmVlN0paYVBUcTIzdnBNN2VLVFg4MGptSmIzV0NCZ2oxSUxHVjZUZUlyVGc?oc=5",
+      "date": "Tue, 15 Dec 2026 08:23:34 GMT"
+    },
+    {
+      "title": "SMTC vs. SNPS: Which AI Infrastructure Stock Has an Edge Right Now? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHVyTXNHNDBjbFdlXzRjNm1tTVZXVmVtLVNPU3pMQmE3a0tMaWtoZDFNLWM2VC0xLTBhU3NTUlJvdm82cXRpUTJVX3VwaURnc0xDM2d5RHhmTWdMcW1oUnJSRmZwVVFiX2NrTDMyalhIQzJoc2dhbDFDTy1JdklmX3N5YWNGSUJQTnJPVmJiX2VrVE5GM2d5cFA4M3VqaWRweXJ2RG9EY216eHdyUXQzem9QdVVOVVRYc3B6UQ?oc=5",
+      "date": "Wed, 16 Dec 2026 14:36:00 GMT"
+    },
+    {
+      "title": "3 AI Data Center Stocks Retail Investors Are Watching Right Now - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhZnJBVUR6MF9xeFA1b2t0RFpvSGRtQ0lOc0hLZ0JDN2RYLXU3VlVHNng1Tnc5RmZ5U3MwSDNKREt5TzR3YW15Z3lwSzhGbUdQVVlSTkxyT2U3djhEck1Kel9IeHNoVHBxOTJ2U19xT2VyaXByeUcyS0hyZXk?oc=5",
+      "date": "Wed, 16 Dec 2026 00:16:00 GMT"
+    },
+    {
+      "title": "ADI vs. MRVL: Which AI Semiconductor Stock Has the Edge Now? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPckxVN0J5M1pubW5vWGhVMlNpN2l3dVZ0MEtocFBSUUFXanJORGlRYU9oUm9PX3EyaVRFenlDU0pxcjlOcExXRmU0NmVPNmJtNHFyNWtBY1RaVEtfeWdNZ0dZb0lOLWRBTzhGWDktcGxpUlByTkNNNk84eVVBRjVTczlrSDZldDY2RVBmWHg0UWlNWUVfam9tQmQzYjVYX0lXNjhoVHhTSXVORDFFSlpIcWppWkhZNWdzV0EzZ20yZ2lIV2VvUlBmV2ZsVzVPeTk3d3lfR1NOSjA2bE1O?oc=5",
+      "date": "Wed, 16 Dec 2026 04:29:06 GMT"
+    },
+    {
+      "title": "Oracle Posts Strong Q2 Numbers. Can ORCL Stock Make a Comeback Now? - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTlR4M182N1dNSk1rcEhMS25lYk94bkhZU2RKLWZzNUtNeDJhd1dWR2NDa3FoS2hQQUNlMWcxb0liZ0VfbE9LdjZaelhNSGJGYm1YVVBHeEEtUTFGU2xyZHE5ZzNHRVMtb1NvUTM5Q0QxVU1PbGMxUEVkT2Zvbmp2SXlSYjlSQTV4TjZ1UEpCa25scElRX0FTRlU1b1p1a2plVmNiTGpsbU1YaW1ncWc?oc=5",
+      "date": "Wed, 16 Dec 2026 15:44:25 GMT"
+    },
+    {
+      "title": "NVIDIA Market Value Plummets: $2.9 Trillion Evaporation Shakes Global Tech Sector - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9idmJJcHZVNVhQSjRQb052YTVvQWRQX3VYa2xtNV9fX0JhRGZwN3cxZUxibUt5Yy05UVVNeHJwWk1RRXZxM3Bna1A1WnlBakZKMzZn?oc=5",
+      "date": "Wed, 16 Dec 2026 02:20:45 GMT"
+    },
+    {
+      "title": "TTMI vs. APLD: Which AI Infrastructure Stock Holds More Upside? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeE9GU3hXQ2NpTlFyR1o3YWpTNWppaWthTnhkRnpubDZldkh5bjJld1Z2OUthNWx0cGxOU2NmSk13amJNQlhQU3pTTGZCQWRmNnBqdGpVWDBZS3dwQkppeXlROGtSOHFFRG82WExIWWJfeTZFcTY4dEZSd3lTQ3pzNms2LXZyaHEwaExVTGJ5ZFpEamZ2Qi12d0lmRmFkd0s3RHVIdklQT2txZWxJREhQZzUzT2RLZ3M?oc=5",
+      "date": "Wed, 16 Dec 2026 14:44:00 GMT"
+    },
+    {
+      "title": "AI Runs on More Than Chips: The Physical Infrastructure Behind Data Centers - Augusta Free Press",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdVhIRXZZN2U1X29weUxLZ2UyS3VUMUJfT0UwaDRWX1JvZWNQbzFDZ1JsTEEycVg2Tl9fRUhaS29GXzZaZmdxZ19XZEJMdFdLVjJaTFBETnZ0TGNHaDRabUxJRzlZZlBldmZRbmxyMDBJdjVER0p1Q1pxS3pqSjlRUzNnTUlCeFA1TlRsWUQ4d3ZDYzFnSWZReTZNSDBjaGFlcU50UDBydUVqdFdwSW1HZ3VPalk2dw?oc=5",
+      "date": "Mon, 14 Dec 2026 16:54:35 GMT"
+    },
+    {
+      "title": "Broadcom Is Up 11% in a Week, and Nomura Sees Custom AI Chip Shipments Roughly Doubling. What Will It Take to Get AVGO Stock Back to $400? - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdWZFa0EtUnRpTkRTRjVfOEJPbF8zSndDeDN6MGpPTUlubEVOWHhJMFRFbUdRYU5fUmE5czRkcENIOG5IbS0zWEM2WU80VnMtWkdlTkNCd0ZFaDBnZjczcDRLUG1FZFY1ZlFmdnZZX2lZN3RwOURwZ2lPN0JrVGpvUklkNS1YaUk5ZGF2OW5VR1JoakVxSy15SVRJVWFzMm0yUW1BdUh1WHpTSmJoTjJJN19zbVNORDdWWmd6M2MxVGNyNm4zeFNHd3RJMFEydU9GVHZOYzN0eUZUcWJ1MERuWm5qUXVuZTFpR1NKNGRTeGNfWXpGNWlHNDRucWlXZllHRlEtaENVUGg?oc=5",
+      "date": "Mon, 14 Dec 2026 19:56:00 GMT"
+    },
+    {
+      "title": "What Teradyne Stock's Profitable Robotics Unit Means For Shareholders - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUk83RURxd2xUa2ktMVZQcjdoazFWb1E4YzJjUjN0dG9ybk8zVlFlSFJuN2JnaTQ1dm1pNmtmUk1JRFdSN0VjeGllaUN6aW8xZHN4Z25UQnNvdzY3TEx3eHhsTHAzc3FvLXUybksxWWtuTlAyLWx1bXh3Zm5sZnllNG11a0I4M0RFNzFQRE05em1aVDg0MzVwaU5QdXppaUNhVGlZRjExU1UxVHVjNGpLY2I2QlNFXzJ6WlB5dW1OOXpNU1ZLSFFPUlhkSW3SAdIBQVVfeXFMTW9OVDhQNnN0X2ZlRjFkc1lOYkRwb1ZGLXBhMXFSNlhvRFMxS3k0UTBqcUxqeTB0Y2g3YXVkNUtFVE1GMWlTUkprcFhSbUduT0N4YXBjeVc2NHZVVTlRd3pMd01mVmdHeUpLUXlDN2g5WDk2ZUpXNERyQW5DWHp3U2U4SlhKNVp6eXNnLWpmT3lFVWt3Y3l1NTZ4Ny1pWkN3SVFFdkFHQU9tckNJOWdZYTM4U1BXUW4tQS1mZy1TcFZtalNMdEkzVWJTUkxyTDAyUHR3?oc=5",
+      "date": "Wed, 16 Dec 2026 10:09:24 GMT"
+    },
+    {
+      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "2 AI Infrastructure Stocks to Watch in 2027 as Demand for Faster Networks Grows - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbUdfcnRycmJ1UWxNZmxRaWctcHZQajQyWW5FZGhFX2RhRzAzb3M5WHF1WWpKaFJwVEszZ3hOZElsZkRXMzJQQnRUWFI5T1lpRXl6ck03ajlwbjVHTXpkdE1pYll4Q1A0ejZTQXlJeVk2Ti1sVnBSbDVlVnNaVFhJaGt4NFJocGNJb0JHcFVKOU1DUFhxMXB6bmU1M0dZSDFXUVVSX3F6S0Q0OEV2b19YVWRtNjFtYzg?oc=5",
+      "date": "Wed, 16 Dec 2026 13:57:13 GMT"
+    },
+    {
+      "title": "New eBook From Mouser and Texas Instruments Reviews AI Data Center Infrastructure Challenges and Needs - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRUNSTXlfT2djd1RFWjNwWlJZV3ZjcVpia0ptTTNVYkI1dHRkRktNZkU0TC1pbFp3U3dLNGItdG4yYVFzbWwzOTZtSm1hSTMxaUFCQjJiZFpnMWxvU1ZKMGlQbGRuVEZsbzVjMHMtSGd1ajVDTnU5cl93cDh6M0pHdU5VZWZPVFp3QkJfYk40d19mR2pobVJvNXd2WFZCZll3eHdfVg?oc=5",
+      "date": "Tue, 15 Dec 2026 16:12:00 GMT"
+    },
+    {
+      "title": "Why Check Point Software Stock Just Got a New Street-High Price Target - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLVVJWGRyaTU1YnUwOHVhdWJyNVZic0d5T3dIRUVRZWFnT2NQRElIdXBVU0kwRXplV2g1V054MngxeG1GQ0Jidl9wVUxQOEhzQzF6WWMycjd2d1BNbGRxQk8wZFBkZWdDUWVWZjN0X1VlV21aWDJrTjlBcDZSNEU3T3VYSHpmVWF6UFU1S0oxS2xidDVjT01jOE5yQndVS0tyU01jQkYxMHBGbUlHQWs5QkF5VEQ?oc=5",
+      "date": "Tue, 15 Dec 2026 21:31:52 GMT"
+    },
+    {
+      "title": "Buy Nvidia Under $128: Michael Burry Bet Against It, Yet 26 of 63 Top Funds Made NVDA #1 - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2xQQ2ZoSzBNbExtWi1Fc21adklma3J5SGlNdm9ObDBMb3J5NGZ0Wk1mRHJBM0Nwb1NFSHdFU0ZCbGFfUkVFMVp3VEpsVHFVVmZzbUlIYVlEYzh3N3lWcEFiRTllRURaTXBadnFSUU9fTVNpejdQMFo3b29FX3pUcjE0bmlZRmZzSHZ3bHI3alFBZXdhTkhlV3l2Q2hndTZDbC1ES09teUJMaERSYmxyQ1oxVjN0anBSdWtlaVkwcDdSN25FUmVn?oc=5",
+      "date": "Tue, 15 Dec 2026 12:15:00 GMT"
+    },
+    {
+      "title": "Dear CoreWeave Stock Fans, Mark Your Calendars for December 21 - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkprSmVIcThyX0RtaURUTnZoa21KT19KVmlNTmFCTnM2TnVnajBWbzBuU08xYWVhU3RIX051TlBJLVZ5cUNLZUZacEVDandmVWVfNkY0YlJ0Rm5iMVVfWk9rcF84bmlMSGJSVHBlQmVnbllTWGE4b3FFVXAwX2dEYXJHT2wwQ3gzTW1UZGp0amtSS3RfSjNkeDB3aDBjTGRrYzZNbWVXN0Q?oc=5",
+      "date": "Tue, 15 Dec 2026 21:09:03 GMT"
+    },
+    {
+      "title": "What Comes Next For IREN After A 72% Slide - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTzZwV0YyMkJ2ZFhUZlJkR1pUNVl4aWVWQkJ5M0tNaTE4ODRTQzFkOEFFSGpnb19kVEFFMDlRVlR0ZVBnTnNfNHJxZEFQR0k5cEVVS1p6anhURW5PMlFPbHN6bkJZc3ZfOEN5R0E1WUdub0M4cnlnd29XbE40eTF4OWFlWmpxOTR4a3Bwa25iUUxHbGc1WDBES3FIOWJSQ0Z6TlFyOGdEQdIBrAFBVV95cUxPQXdRcldkU0FNVF9PMnFZOVpoYm1aY3U5TnZyOWxrZmxVS2Z5TmxhY0tYUEh0Z25RdlprZl90RnV6UzlqYlJRS0ZlOHZvZzhKdkJjUElZNWFnYVBDV19CYUl3aHA1S2hncU83X3djUHpSRTFyQVhFN3kyRGxYMGpGZXJ4SFB6S0ZGdnYyWFd2ZVFLb0dyN3BsYU9adVJrQzN3TkVHcElRbDcxOGVx?oc=5",
+      "date": "Mon, 14 Dec 2026 18:11:50 GMT"
+    },
+    {
+      "title": "Dover Corporation Stock: Is DOV Underperforming the Industrial Sector? - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdnZ1S2tDcV8tVHZrY3BqWGF6bF9KOWlaMTZBQzFkYkJVZ3M5RWpWd2FQOWNzQmlnMUZOcXdKcU1zN3h4NU1WUEFCTlZiZVRCemNWRmtKbzdLTFNOSk8zSUtKc3ZOUklicFU5cGR0ejhtTWNtS1lYNXkwU0pDc2tORVlQRDRMVEcyZm1BTWYtcEpUdmhzR0FLRWlBX0tMUE5UeFRPME5WSmlWSVlCOXE5RkZB?oc=5",
+      "date": "Tue, 15 Dec 2026 17:15:33 GMT"
+    },
+    {
+      "title": "AI Data Centers Have Another Bottleneck. This Stock Could Be a Beneficiary - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2NJYURXNDlQUjZWb3licUpYWmdwaTlCREI3T1NJZ1hkbjZjeFo0a0ZmUTBrYUgtNHJ2bHA0bFFTQ3I4MG1qZHY0N2dSUXB3TVU4Y292T3doajZrNV9pRFBWTHc2b2V4MjF4czZnV2xrcDlWaGpzUlljOXdvQ1pBbzJPRVRBQnRjcFo1ZUJfSnlkcWp6MGxEcVd1OWlxY1dwajVwczJKWkdYdXV4RXBzU29fTEk4ZGpi?oc=5",
+      "date": "Tue, 15 Dec 2026 16:47:00 GMT"
+    },
+    {
+      "title": "BofA Says Chip Stocks Could Fall Another 10% to 15% - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTmxXMVAwT1NBcGh2ZElqdm1IcFRxbFNCN2V2emhMTjkwOEFXcktySWQ5UXA4c05sWXJlcVJSMjhRTTJMSlhjNHFYbjdIWW8tT3F6VVN2Zmx0Q2RHNjN4YlhVaHhsaUtXbDJkN2dsNUxPaE5tYzJHR2FrcXZOaEx4eEozdDFJb25ZNEtXWDlCVTVsa2dlUjc1Mg?oc=5",
+      "date": "Wed, 16 Dec 2026 13:52:00 GMT"
+    },
+    {
+      "title": "Marvell’s (MRVL) Growth Has More Room to Run - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZWQzQUQ0SDcyWHRWYzdOT012SkQ0MHExOWM4MnR0RzVickhJSDJfWDJFcDV4YVJFWm5nRmtwOTZCSHcxVUN3REZVekFWc2FQektCeVJWdndMVVFIWG9TUlZpNk83WG9jRVV0NUpIYTdZY2djQVBfUURqSDFZREpGUFNNNU1idk0xN2xYeU9KUXFFRHpQZ3lqZUxSRllzUjlpdG5RMk5hVlR2U29yWDVsMHJJYWVjd1R2UGY0ZTgwemQ3ekNmcVhr?oc=5",
+      "date": "Wed, 16 Dec 2026 13:15:01 GMT"
+    },
+    {
+      "title": "Cathie Wood's ARK Bought $11 Million of AMD Last Week While Selling NVIDIA. AMD Stock Has Sunk 25% in a Month Despite a 94% Gain This Year - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT0szcWRzNU9GNnAtNUlvdC1QZHpoQjh2a3FTZHZKOGk5OC04N042aXk0bzRUQkFxMGQtSzdBVnZnX1ZfUkRHd3JMZjVjbkRtZWNlSTJ5dThfUS1XaV9OSUI0ZTNraU5WakdibXFrSVBWQ0Fqa1NjY1JNaGw1MURab184R0pmTDNDOFlEZm1iS2pxQjFqdmFmb1pua3M1eThncmV0SXpfdmZVVHFVVElieldPWlRYOWhLY1YyNnpmUTgzS0NweVF3Z0F4RGpWZHh5cUNJbVhTLWlxN09IZkxxUHNwSmYwa0VhLWdjMlBTaEc3cmhUN043SDJVQUtkbnhrZHhSVlFzWWk?oc=5",
+      "date": "Mon, 14 Dec 2026 19:57:00 GMT"
+    },
+    {
+      "title": "Is the AI investment frenzy approaching an inflection point? Wells Fargo & Co: Capital expenditure by the four major tech giants is expected to plateau in 2028, with a slowdown in cash burn proving beneficial. - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaE16ajB6T1JYNk94aktHd24wRFA3TXhsNXRZOTBnTVpzazl0bHRTSzRUSUhpbUxkS2sxZmlKeUtwQ01faGI1RlJibkplVWNDMlVtQnYwcHRBeHNmZXhYV2szT1FzZmxhejFucnBxdFZqUE9tVEhZaU5fNTl6M0l3eFR6WTlKM0xveW9CSEpUSTN5d2dLSUY4RXZTdjJKRDRqa0NoVTVpYXVMSURoclE?oc=5",
+      "date": "Tue, 15 Dec 2026 01:46:56 GMT"
+    },
+    {
+      "title": "Kim Hak-joo's Technology That Changes the Future: Three Stocks for Data Center Distress - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WbE54X3BPXzdjQkdIQmRmb2dNRFVoeGkyUnVFOXZMNVhCcmhrbjh6S3VWTlNScDJueTlPc0FfVmRyVGJuaTJUeHdHVQ?oc=5",
+      "date": "Tue, 15 Dec 2026 08:54:30 GMT"
+    },
+    {
+      "title": "BMW iX3 vs. Mercedes-Benz GLC Electric, an Edmunds electric SUV comparison - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHpINTBiMzd0LXRvajFWQUJ4NkpNei13NHJRLWxCRUdSMVctbmJEZWV3RVQ1RkowbmgwakNfNHVrU3lCLUtnOW9BMVpnNTB4bUtVMFBNa0NnX09JbTBRUi1uNHpKRmxKSmFJT1MzQ3VRbFR2bUROVGh3Unk4eHBtUzlzbjR1eWNDZFlTbkU4Y3IxcllWWThOdTNrMDFyNUJBQlltcV96cFJpd3VSa0g5X3hjT2RpMUU?oc=5",
+      "date": "Wed, 16 Dec 2026 13:37:08 GMT"
+    },
+    {
+      "title": "The AI Infrastructure Boom Is Accelerating — And the Biggest Opportunities May Still Be Ahead - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNUx3eEdMMUhCVG5sZEFnSmVTSnhLY0piSl9QU1VPTTB3eHlvOVpoZndJbEpLazhYeFFFWHBHUXMtOUJJOERfSDhpZGx6LXFLUnRTMmMtVmo1UFZmaXduQ3Q3QWtmLWpPdDlIRnlBSnZwY3JZWDdEX2JaM3kxVENOVE1lRml5R2FieVFpMTFTRU45MWNrR2h0ekJKaUp0enRJekVlM0J4SEJEWEc0ekxoUUdiUmhrZw?oc=5",
+      "date": "Tue, 15 Dec 2026 21:55:04 GMT"
+    },
+    {
+      "title": "‘I Think This Stock Would Soar’ if Jensen Huang Steps Aside as CEO, Says Jim Cramer. NVIDIA Has Tumbled 24% in a Month. Here’s What It Means for a 65-Year-Old With $200,000 in NVIDIA - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNVnNVRE96Q0hXNVZyYjNRT1oxaUxXbDQ2TFB0VlZjblBmbm8xYU9kOXJwRU92bmRqMlRWVkRydGljbG5zZmRtRXJvLTIxbWxESEpFVXpzTHJhRlViZTVEbkpWRUI4bGlVNkEyckRsZndpU2xjc05fZU4xdTktS1oxdFpYZVRxQklULWZrRTZNUUJTbzZCdzNCWWdDUlNXMDZST3BGSmpEQUgxMjV1QUd1YXZyUVNwdzhRd0pQNWQxWHFoak1SdkROZF84eU5LVmcwdm9FVUMxWnA2QnI1bGkyNm43ZUhuUXNhYjZPMVB4ZzZYR3d5cEZCN3lKcHd4U3NvQjhCNktXMzBpaFhqODJoZkpMMDFKWHhVT0hfS3BSOXpBSjZ0NmJqZDNUM3lQeU5xVlhXMndQUzg5QUh4TTFpdy14U0lEU0c1eHVkSTg5djNWYVVwWk5lVDVva0E0MlNZZ05OaHdfck5EUzRqTWt5R3JrbFE?oc=5",
+      "date": "Tue, 15 Dec 2026 14:32:41 GMT"
+    },
+    {
+      "title": "Huang, Musk Stir Telecom Alarm: 20 GW and Orbit Bets - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS0Z1NzVCQjFqbnNxbUdDN09JcXlmdHg3a3JaQ1VHUUthUVNablhuODhfTUV0YVpCSVVES1BDZlhFaVVacG01Z1dfcDltS041UktHTkNmYkpTVmw5STZuRkctTHdsMnhFNm8wMnhUenoteDlGTDFLWVYzVENDQ2otaWdpMnFjOVVsSFBVV3FMQ0xIY0FLU25v?oc=5",
+      "date": "Mon, 14 Dec 2026 09:16:27 GMT"
+    },
+    {
+      "title": "Earn Up to 7.2% Yield With These 2 Dividend Stocks Even as Market Volatility Rattles Investors - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc0tqZW02OU0ta1hIdUlKNmNRVUVtaUpDNzh2QXVfanRHbVVhYW5uZGRsM1dOYnMwX3dYZkdxdmxnU0ZaV3V0alUtS2prNVhmY2xzd2ZITkxnZl9WczAwZ3VtZTVfMmZDRFU2OVRoLXltSk9iUng0TWpOQ09RblJIT2VnZDl5NWdaNmUzdGVoTmxqOHZOUlVBUDE0REFNbU5RVDZieG9iUFpPU2o4QjYyeWJSdldKR3lMS3BhcGJpTFppR051dmpxY0RWNm5yN3ZwVW5Z?oc=5",
+      "date": "Mon, 14 Dec 2026 11:26:42 GMT"
+    },
+    {
+      "title": "US stocks remain relatively steady following last week's sell-off - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQnBNbnc5bHQ5eWp2M0s5NmpZTzJjS1JWeE9sYnpjU1VXZGNsUThMMkZOajc4aXJKdktNWkRqTGZzS3pQekFxR2Frb0NadWEyaGVRbmZQSWc5dnYxakJNcFZLS1VsODRWWWZQTUZiU0JJYVFmeXhSU1lhSG5HTE84NV9xMFAyakdZcVp1Z1M5Tk0ySERmY2RRdmVUOUNfN0t2VUJfak1KcGVaZXJVX0E?oc=5",
+      "date": "Mon, 14 Dec 2026 16:50:23 GMT"
+    },
+    {
+      "title": "Why the Fed's Hawkish Hike Has S&P and NQ Hunting for a Bottom - Barchart.com",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcDlabzdNNi1Fa3VvNG01QmpkbWx6amVELVY3TWxDQ0dBZ0JUYjdZdVl3YjNaOHVhY0VMOTRTQzQwMkl6LWUzUmhWQVJJaGVfaWM3aEdlQjAwWFh1T1hmVV9oZ3dhb2dEMlBBZS1aNXZ2MnpEU1lyYXNVMWhuYjExZklyTlN1dENsZFozMUY1VlBYdENuZ21ldWJsQ3hvdWVCbzdkTGFqZV9HOS1FM1pWX1NkSWp1VFpHYXB3NTlvaC1QZ0hqWVd1SEQyUkFVTHdpU1Fla1N6dWhTYk8wbURvTG1aamVabDV1ZktvZkVmMGZ2cXc?oc=5",
+      "date": "Mon, 14 Dec 2026 14:26:14 GMT"
+    },
+    {
+      "title": "Shinhan Asset Management Targets AI Data Center 'Optical Communications Bottleneck' with ETF Holding 25% Each in Marvell and Lumentum - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PTmF5ZHRxU2VTZWYtWWtrZWh0a2M3dld0WG02aExyV25GaHhRcFJMYVFXMTFpUHlsUFN4RFBnMTgyc1lfbmYxeFJwanIyZWR6RmFkY2hMRFdwYmxOdk1BOU03c05BMy01RTllbEZOMFA3WDhvOFE?oc=5",
+      "date": "Tue, 15 Dec 2026 00:56:00 GMT"
+    },
+    {
+      "title": "10 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs - Insider Monkey",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOUZ0TmRFYnNhRWhjX2RWZmZfLUtmR1JJZ0kzQW1feTlvejZPT0Jxb2VDeW81cjltcDE2NzlXMkx3WUhLbThTYm05U2RvbGhITEVDTUFtZ2FsWUx1bTFwblFGUXhpSGthd2wwMVNGbTA4bThWQWxNb1VTdEswXzB4WEtDZU1peHloTVdtN0t2WGtDWUxscllCMzRUSWFGak9oZF8xemJwMGU4ckwwYUpwQ19JTG9UdjFVMndFejZ6Yk80Zw?oc=5",
+      "date": "Wed, 16 Dec 2026 14:24:20 GMT"
+    },
+    {
+      "title": "BofA Upgrades Marvell to Buy, Calls Chipmaker a Differentiated AI Infrastructure Play - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5VXN6YnRPR2Z0d0JralBJZUtSTWk3VktzTDRuTk9SOURNeW41R2kxX3cxTlUyRWVHMlNtMGNIZzVvU3dvMmo2Yzl2OExFMlp2ZzdWbDljR1dfTHlZQlprMkxsRzY3OFVNaTY2OTRoMHVPQ1BBSVE?oc=5",
+      "date": "Mon, 14 Dec 2026 19:05:00 GMT"
+    },
+    {
+      "title": "How Competition in AI Chips Could Affect Nvidia’s Market Dominance as OpenAI Launches GPT-6.3 Astra - Tekedia",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3ZNR2pTazQyRTJ2bEZ0cy13QTVweTZLa1l3N252dHBLUHFsTTU0bmpFQXhLc2t5bU5lN09qREp1MFhJZnlQMTN5LXlOR0R2dlRFcDk0YjVha0l4M1czX3RCSnY1Y0s5NTVGVnEwQ2ZWWjRxYXFzdGhBc0Fmc0Y3X015SVRyQTJGUVNjOElENGZaRy1Dem9majM2dld0d0tfWGRUZTRLTlE0b1VkVUpQbWdVSndwcHNGWkV6aXdrZm4?oc=5",
+      "date": "Tue, 15 Dec 2026 15:09:18 GMT"
+    },
+    {
+      "title": "Morgan Stanley estimates US cloud giants will spend 67% of revenue on capex next year - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBob0ZkTkw0NlpRSXJKVmRkVUd3ellpQWVUN2xKTHpiODI5T3JQbU51bnByUWxHc3VqNkdZRDYzVXlhaW1RWDJidVNwNlJySkU5UDZ5eUdRVjFtNy1pdmVTeC1xc2pwX3NWU19XR0xpZ0NPM1V4RXk2T2NNRWVpQQ?oc=5",
+      "date": "Wed, 16 Dec 2026 14:52:19 GMT"
+    },
+    {
+      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence - Robotics Tomorrow",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+      "date": "Tue, 15 Dec 2026 20:35:48 GMT"
+    },
+    {
+      "title": "Ti5robot Technolog Raises Registered Capital by 17.5% with Investment from Shanghai AI Industry Fund - Gasgoo",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVlNEWFZ4NkdlR005QV8xTlFSTUJ3NUJpcEVhS29LYTg0dTZvWWJKLW8tdTVrdXNzejlETGRXZGplbjhTbnFYek82VFUwNkI1U2hycEFGVDBIeVktaGVVV2xEejlURG5RMGh2V3VNTEltazlVWTJmdXNpZ3pLNHBISHhlZm9velJhVXE4MG9aaHZKYWViSnNCVTgzODhSR1Qzb0hIZ196WW5fS0RMM1VHODdIcTd0MUpOa1AyUG51LTdZbUZuTVB2UjdHNUIta1VmQXhaYkhwaFJSWnZyU1ZlbERJN29oNmlqZ2dfdDN2Vjk?oc=5",
+      "date": "Wed, 16 Dec 2026 06:34:44 GMT"
+    },
+    {
+      "title": "Investors Eye Robotics, AI Agents: 21 Startups to Watch - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOWVBa2d5a3FvQ3NSc2xkcGxlT1pOUUVyM0JILXNpQ3lyX2dwRVNlbjdqak5nVnc1aXAzN3EyME5BaEkwTTd1NTlyVnU1MlZ3NlVndmtRRXliZ2NCdnl2b0xvVGVReG5VR2lCOU1Hb01zSDVsTG55SEk5a0Q3OUlxemEwcmQwM2ZTQkE?oc=5",
+      "date": "Wed, 16 Dec 2026 02:01:49 GMT"
+    },
+    {
+      "title": "Rockwell Automation, Inc. (ROK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUSmM1MGxUUmVPbm1nVGhlb2ZseVA3UkJUeU1Xd1BGQWx5RXpnc29HcFY1WFJMU0kzb013b3ZDWGtlaVJFNFQtV1ZzNDBVUkdY?oc=5",
+      "date": "Wed, 16 Dec 2026 11:18:03 GMT"
+    },
+    {
+      "title": "Beyond Tesla Optimus: Wall Street Has a New Pure-Play Humanoid Robotics Stock - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2M5QlZjTXRKVUxadFV6Nld4UjhmRWdHWTRjLW9YdFphUUw3ZjFOUzJRd0tRWDdpenB3TGVQN3RERW5PLU03bFhpeFM1MVNkS2RNeC1JSWZxdUFDalF4Z1JVekZSUkhpNWd3azdHZmNJNVFoU3dsZkFfeWdzbThTblBQaEdURTV3LU1aWWV4R0ptMkJLSkhEYnZQcHEwVjRlblR6bE54aw?oc=5",
+      "date": "Tue, 15 Dec 2026 22:06:22 GMT"
+    },
+    {
+      "title": "2026, The \"Alliance of Also-Rans\" in Embodied Intelligence - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TSGR4LWdMaHVmemxhOEFxcmd5cFJJanB2QjNyYmdTck1xbUctYmY0V0wwbURjNG04M0E5cU1mNzJycXc4dFQ4XzR3Z3M4cF9tdjlF?oc=5",
+      "date": "Wed, 16 Dec 2026 04:10:51 GMT"
+    },
+    {
+      "title": "The Next Humanoid Robot Winners May Not Build Robots at All - InvestorPlace",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzNYZHVFckhMNjlNUnBMUG44QlRZRHZ5T2ZHdFo3eHlWU19JZDJfM0FqQnNhNXZiXzBuamZaTEdlT05zaGdMT3VRUlB5WVNMRlFWWDlySnRSQXhiWjh3Z2NwSDJkd21PTVBLbkpQVjFDRUZCRXRja1pmREVSWHM4WThGcUx5aDdERE1qNE9WUDVhSlpzYzBXUFZCLWZjZF9UQ2thOFhB?oc=5",
+      "date": "Tue, 15 Dec 2026 08:40:32 GMT"
+    },
+    {
+      "title": "Boston Dynamics’ Next Big Bet Goes Beyond ‘Spot’ to Humanoids - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMXA4U2c2eFRoazZ3Q2NxcVJKMlB3TXRwcjFlM1lYUEEtV25DZ3FHNUo4bnBkUlRoSWZZb3ZMd0xHblNwOVRuWEtUT3RQeWkxMzhkemRYNFZHcXo4OWVDek9SRXczR29wNW1FXzc5ZEJuUzg4bWtKVnR2ckF6NmxHOTdabjduWjNYZUxLU0ZOMlJjbHpCcmhQZmJXOUc0VkxyekFrc0lLcGo3a1F2UkE?oc=5",
+      "date": "Tue, 15 Dec 2026 20:13:23 GMT"
+    },
+    {
+      "title": "Is that embodied intelligence, dancing so smoothly? - Longbridge",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZNnpnOGNrV3ljTWs1aTlGdTVoelhZUFlsRDc2Q2lIOUowbGtWalNRbmQ3a2F6eXpvVk1CZ2FoTTdrZ3JhZkJKbVVnb1BBOHhfUjNR?oc=5",
+      "date": "Wed, 16 Dec 2026 02:12:06 GMT"
+    },
+    {
+      "title": "Industry Insights: Congressional Subcommittee Reviews U.S.-China Robotics and AI Rivalry - A3 Association for Advancing Automation",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV25EbjJWTjlkb2xma1pyczY3cEhHOXVUWUNyWFVQY1VHYWJUckl3dmJmNGhFaWN6YWFkdDdGaE1zSEZlRXh1UXNPN1ktSlhlSjRoVWRCT1k2SjdsNzVYOVpKYmxLYlpiUmJGS2dCdURpSV92LTlTNGprT3ZhTlpUdWowbXloYnJGQW5lVE9KUWN3MHhxNUFzcDcyUHVBcWFKV050NkpiOXJ0b3lHUnZYOUgxSHRvWGhYbTRaaQ?oc=5",
+      "date": "Mon, 14 Dec 2026 15:05:34 GMT"
+    },
+    {
+      "title": "How to Buy Robo Global Robotics & Automation Index ETF (ROBO) - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVHFzNU44UURYRkt2YWpMd0o1WEV4YU9LRVpudHdJbVUtTjEyT1BacldCYTJ4dlBBXy1hajRNenBtZEUtNGNZTWtUQ0t6OW9OMFgtcmlINEdaMFBYalNCLXo4aXYzbEZiYXVyR1ZrSGNsUnhZdDgyN2t2QzNjOFNVY0FR?oc=5",
+      "date": "Tue, 15 Dec 2026 16:35:00 GMT"
+    },
+    {
+      "title": "Humanoid Robots Could Go Mainstream in 2027: 2 Robotics ETFs to Watch as Factory Automation Takes Off - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRE1jQzN3NUh2b01ZMC1uUEhhMGRDc2V2QmZFU2VuZ3VVaW9QVWYxbTNDeVphcEJLVEd0Tjd2c0dyeWllZXFGM2ZMQndONWRCQUJINkVnaDFvejR2ZGVFQzVkbUptU0lLX3ZLUW4wUjBDRGx1S2dfMkRQdlRINmEtdXA0N0lxUXpkbEZOSDh1eW9pRWJoVUxiaU81azBYZmJjWF9WVjZOTHRXb2xfZWU5ZjRUSjAyN1dvTzJXQlo3TFhxMml1bUNmVUtQRWhKRHl6YUFPVS02aURVR0pkVGxFZEhFOEtydzlaUVIzMWpR?oc=5",
+      "date": "Mon, 14 Dec 2026 17:46:24 GMT"
+    },
+    {
+      "title": "PIA Automation Demonstrates Industrial Applications of Humanoid Robots at German Industry Event - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWhaT09TbFRweUVnNms0dEtPLUJfZzBLVEI0RktuTWxEOG1GRGFaMjZfNXo3TnZBWVNIcDgyUzdvT1V4VjFZQlE5V3lpQXNxSVpQMmxjZnZNU3hkUUNXQmV4U1ZrVFU5UXVBdXU4VGRHbENwbU5PT21INGpyZThORlRCaWFFcEZoVmNJYmhPOTBsLVVXLVlhaXp4Q1RPbWRXXzByOGZJYUpvUVU5Vjh1TGZaVVIzQQ?oc=5",
+      "date": "Tue, 15 Dec 2026 13:02:00 GMT"
+    },
+    {
+      "title": "Richtech Robotics shares rise 21.6% after $12 million buyback approval - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM0ZtVHp4eW1BaEJ2RHNndlQtZzVOSTAyRUNOSHEzSDVNelZhbS03cVdwTUx6dmdXbUl5ZFlTRTlKbzZsTkhJbURJSmlIZW5uTGlrRlBULVJRczB5Qkp0MFQwQjVEVFhvYkVKeTJLeWV3eElldlNjYTJMYkwyaks3ZHJZRmZ2REszS1Via2c5T29tMjY0VmZCN0NKVFdWUDhjNWJNTTdTTUFCcVc2eVViM05Fcw?oc=5",
+      "date": "Wed, 16 Dec 2026 08:18:22 GMT"
+    },
+    {
+      "title": "Beyond Semiconductors: Exploring South Korea’s Small-Cap Opportunities in 2027 - SmallCap Asia",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUTMxRFFpVU9aSnhacktwLWVfemROd1p1R0dPQ0VGajVzR3hOYTNqSWFVblY3N3pVajVXRklGLS1qTEVSZ2JSNWlGQldFRUQ1NUtRRzYzYzRjbEc3bU5ZeVlUQWJiellhd3A1QktLSHhwWWY2eE5SRXZuTVF5NHpfc1NQTi0xMkhwRHVmMmt5anlTRkZ5eUEzUmJJb1E2VzNxaHpBVmNaUHI2QQ?oc=5",
+      "date": "Wed, 16 Dec 2026 12:58:15 GMT"
+    },
+    {
+      "title": "Dubai and the globalisation of China’s robotics revolution - Intelligent CIO",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWdrOHFybjVGcFkwc2F1YVBJcFdBZkR3UjN0MWU0aHJ5NkVqX0xhQU0yV2VzSkZINTRsOGpaWGhiZkdpMlpkTTM5VmFyVnBOSmdrNzRxc0o3VHNQNVRxRGxsZF9DVlZuV2hCU2RPYWdNVXQwNVNwS21ueGRMZ1VSNFJubmNpZmlLd19tMkZubEVGZHgxSllld2Qtc0VRdVRocXk5eVRR?oc=5",
+      "date": "Tue, 15 Dec 2026 09:39:06 GMT"
+    },
+    {
+      "title": "China's Shanghai Composite slips 0.17% at midday as humanoid robot supply chain rallies; industrial robot output up 17.2% - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MM3dGdmxsbG8yRUxqRWw1eVpoSHlONWpUTHMzS3lMc3FfeTRiRHNSWnIyb2Yxa1hfWUpPUTk0U1lzaFJ5T0Nyd3ppT1BGbkNUNVVsQ2Z3TUZnYzUwY3huY3JQUTY3WEQxSXhrbUxuRWVxVVVkZ1E?oc=5",
+      "date": "Tue, 15 Dec 2026 05:56:00 GMT"
+    },
+    {
+      "title": "Weekly Recap: ZJK introduced six robot component series and launched automation initiative - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNd1N6NVZFdVhXY3hGRnlXRXlubmVhWWR2YjRpaUJvZUNBbnVieG95UU1CZEl6TzNhNXRkaE9kMjNqcjducnVwdHZaVy1sWnhWd2xTbk4zcmV4SFhCSVg2c2FTcWZfdnpBalowMW5mRlBUWjNnQnZnYlUyZ1dkZlBUc3FkUmxqWmtpR2NIMlRfWGp6RDlkX3YtRElKd2duNk1YaDAtYWthczNtWTdJeUN2NjhSY2N4OTZKWmU5Smg4U09vZGFPLW5uVXBPUTBsWW9iVHpvQmJLdGZfa25OWDRTSlYzTDlnUQ?oc=5",
+      "date": "Mon, 14 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "title": "Agility Robotics to Showcase Next-Generation Humanoid Robot Digit 5 at CES 2027 - StockTitan",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd0VrSi1pTTlmT1o2NmNBSWZVa1o1MjN0QUZYNk5oVHZ6Ml9DVWlSVkI2UGRxT2Nnb24tZU1HaFJlSGZCRi1FUDlYSnl3Y09XTU9UWmtvUUg3NWdxNFhVSkFva2p5NDczLXRULWlxZXNBX0dpZWhNMDg2WFlGM2lkZlBlRFlTWExLLTJEeVprSV9mYUhORWIwcUZDdGxJTjlWdy0yTGdIWjVSb0JvTWdyNXJPZUJYU1o0bDk5ZEdhcw?oc=5",
+      "date": "Tue, 15 Dec 2026 12:00:00 GMT"
+    },
+    {
+      "title": "Lucid Stock Falls After Company Recalls Nearly 28,000 Air Vehicles - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWXprU0hKV1ZESTBWVUkyYWxIRjNRQU92ajBRQWx4THBKZW1ubXJuMGZoNWFkT1YyTkVpWGZxR1o0cGJiODd4aHFydWo5VXMzeFJOU2htWXVMR2U1M1BiSE9QZkFFaDZILUthR1FudU15cElkLU1LdF9VbmRkZi1MbnJwUmZFNGU2VzNUcnZsRXhCdHoxSnlwNkFuanJRaGZZODJ4SmlocjlpcTIweDJvd29BeEw5dHpOaEVoWm9PMVdhcWJf?oc=5",
+      "date": "Mon, 14 Dec 2026 18:15:18 GMT"
+    },
+    {
+      "title": "China Humanoid Robotics Industry: Market Outlook 2027 - Spherical Insights",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdU5OQmpZczA4R2RzdWVlS1FiWHI5NGcwNlhoZVRGbUcwUWRSd3pUR0wzSFJVTXZTNjI4X2Ntc3RkWExkaDN4a0N6c2RRWW56N1Y4UDEzTlJCd01MWEtreG5ZaDM5QXZuUnVNNTZPRGFyY2tGY24wTDI5LWpEdXFHaFJwUVN2RDNpVFBEOGw1b3hraTJOQ0lpZ2RGZ2dXZkpNbTZnQkdUbGJoM1g3dmV3ajZpV094clhacDN5V3pCVjRYbHVXN0YydzhLOUQ2Tm5ZeFoyNFN0d2lHOEFmT0Vzb3NCVWxxSGdZQ0FNUjZrRQ?oc=5",
+      "date": "Mon, 14 Dec 2026 18:41:17 GMT"
+    },
+    {
+      "title": "Kodiak begins daily driverless trucking service for IKEA in Texas - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdDVDY3h5T19vSENORjV4Y3BMR2NkblFLTzBJZXREcmxETDdtMHFnUlRGN3hKd1NHeFR4amYwNjB5VTdWbXAzNm9iTlB3bk9MTkt5ejFPeEh4UklSTTF4T29NejNWMUd6VE9VdlpxQ2NpT0tYVjZsRnRiMGg4UmQtQmIxTm5wVWlQZjVjeDh5MUF3MkhNajkwanh2R0tReWx4TGIwU1NBVDJwSWVSQW93dzFQTlM4YlBSclpUZHgxaw?oc=5",
+      "date": "Tue, 15 Dec 2026 02:41:07 GMT"
+    },
+    {
+      "title": "“LG Humanoid Brain Is Safe” ... World's First 'Physical AI' Certification - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mZnItejgwODFaWVZzdXBmWEFTQkduQXhRUDJQckZfZ1A2cWczX2RIandEaWhTcS1GMDhPcDBRUnZzZ1BTXzFRaUM4OVRZTkRnaXJR?oc=5",
+      "date": "Mon, 14 Dec 2026 09:18:03 GMT"
+    },
+    {
+      "title": "LG says its robot AI is the first industrial robot software to earn UL 3115 - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb0NuanZSV29CRnpFbm1RYTdlRWtWMUI5RG5GbHpNQ2tkeEh2bU55VWtIb09zTTV1M3ZycjVmSGJRYmJDYnc3aUVGUGxYU2s5dlZuV0dTOFFQLVRNaHl3UGMzTnRKdHAta2ZSNTJ3cHhUaE1xWHFRWUZlLUNQcUdVbjlvbnd2Z1liZDFsdk1zVEZWdjNCd3pMVDhwSUE?oc=5",
+      "date": "Mon, 14 Dec 2026 07:04:28 GMT"
+    },
+    {
+      "title": "‘Promote those programmes’: GITEX representative highlights Uzbekistan’s AI ambitions - Daryo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOWoxSzFXWUdfMWROXzNZalZmUUlIRGMzMlF6RTE3Rjl1d0MtamNoZ1VrTzFLRzQ1TERBNUJ2Q3UxX2hVY0xIZno0Y1U0SHhSdHRPekVkc1JwMXpESmRRdlF6OURmYVFiSERqdmJXSzF2RjU2NjBHLXBkVHJpZzZzOFo0X2hPZVNrSFl3QlkwWHZhUHdqUl9NdFYwcWYwSXZMbDcweGYybXlnWF9LcnByR3ZfOA?oc=5",
+      "date": "Tue, 15 Dec 2026 14:00:02 GMT"
+    },
+    {
+      "title": "3 Robotics Stocks for 2027 as Factories Invest in Smarter Automation - Zacks Investment Research",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkJseXJQWVZoQk9XUVpCTnY0VTREalFscGJ1MHFKOHdQQ19WY3VuRXRiZzFKeXY5MnFSMEt1eTZNQmVuc0tMN05xZi1HTVpYbWl2M0NfTERnYnlZdlNYXzVZQUZlMGpwZmdGbFhueFlZeXJLRVRhVC1WRVIzUGxTR19ocXFmaUtpRnlQaVYxUzZNM3lLWTJSM3ZuVWN4c25GWHJzVmhLTjJLSXNVelE?oc=5",
+      "date": "Wed, 16 Dec 2026 12:23:52 GMT"
+    },
+    {
+      "title": "Survey shows 70% gap between manufacturers’ physical AI goals and readiness - Manufacturing Dive",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd29reUtOTTM1Vll4aEpQYXVENlNrS2pQQko1TU1wRlAwLUNqLUpzS2F2Q3lCTXRvSi14Q2hHUGxBZUVlMGRlOFFxN0FJUHhFWGdFc29kbjJ2THJKWG5qdFpxMDFnUjJUTzBOQlhndU9aYm1XZ2Q3eU0tWHNpbjV4d0lMRnZwTFUyU1FHYkVpMGNUMmtsQS1td2E0dzdPTzBBX01TZ2pmS0NoOHhWMTQ1OG83TlplMDlaWjRNQg?oc=5",
+      "date": "Tue, 15 Dec 2026 17:36:36 GMT"
+    },
+    {
+      "title": "The Black Friday Robotics Sale Is Still On - ETF Trends",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHdwbGpCNURxcGpiOWlMLUdoNi1sYTVsU3dwTnRiRTdEdHB2WjFjdmtwTWtEazJWVkx2Nkc5UmUtaGIwMFJmdUo0NzVoUmdFR3R2VFl3ZEZTSkcyd0UyeDJVcElCLWMwZ2ptQ0VFOXBTQmxpeDlDYzhTZ1RaWUhBUjAwdWpDbjliYVRiOTFyTjfSAZYBQVVfeXFMUFB2WVBjejNZdUdmVUZMSnRRenRHY1JNUW9xUUJZbzktZnlidVVvdXVZaUIwNDFXRl95NkFIUmZodDFmYXEwMzFQZGZSTjlSWVFLdXV0Rl81d3ZFc2lzWmdXeWNfdXduSHlxV1o4NWVpV3NiRE5FMjF6N19zWUdOTWtub3ZhT1h4R2FDWGpqZ05qR3dSRGJR?oc=5",
+      "date": "Wed, 16 Dec 2026 12:00:49 GMT"
+    },
+    {
+      "title": "RealSense Reinforces Supply Chain Confidence for Robotics with Updated NDAA Compliance Statement - AiThority",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTDhfVXZsbkpubkI2VzJGcm96MHJyYWdFRk5vQmZOakJJN1FwTXRaaGpycDYxaHU0ajdiN05zbndjV2ZkNmpGZV96Q1BDWGNzWV9xdWExQ0JLYV9yLUl2ZEZwSldZVU0wTUtQMnRid3A3OW1Xa25UTUhycUY5Tl9yLUtHclpFOGt5cDdhWnBUN2tmUnlYVWhtTzZEVUR0eHpGWXJyeWs1Y3ZjOU90RVZwVEFrT20wQVVWSng5TUhBeFFGd3VsNUswOGFZUnJmMXVRWDhUSDRPNlpiZw?oc=5",
+      "date": "Wed, 16 Dec 2026 07:01:14 GMT"
+    },
+    {
+      "title": "Micropolis Robotics Signs Memorandum of Understanding with Emirates Nuclear Energy Company - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHJ1YUNFbnVsakZ3c0dnVnMzWThUN0xqMk9Ea1F0RTkxSThiU25wMV9EWDJiQW94VWFnZXhNZC0tMXA1bEpKRTVuWk10WnBVajlpRVM5TXVjRXlWeFUyb1N5NzNWdDdGNklZTnZPaHNVTERDcHFiTEtuQ3V6TkxxWWo2WFhMSzFoVjVDcVpjTG5DWkQwRlJLTE9kTTExdzBJ?oc=5",
+      "date": "Tue, 15 Dec 2026 13:37:00 GMT"
+    }
+  ],
   "version": "4.2.2",
   "valuation_coverage": 54,
   "valuation_note": "Orientacyjna kapitalizacja = cena EOD × akcje z ostatniego dostępnego raportu SEC; nie uwzględnia późniejszego rozwodnienia, zmian liczby akcji ani ADR. P/S i P/E bazują na danych rocznych, nie TTM. Nie jest to ranking inwestycyjny.",
@@ -3481,7 +4161,7 @@
       "AVGO": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
       "ABB": {
         "status": "failed",
@@ -3504,105 +4184,105 @@
           "Yahoo: HTTP Error 404: Not Found"
         ]
       },
-      "KLAC": {
+      "PLTR": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "KTOS": {
+      "PWR": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "LAZR": {
+      "QCOM": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "LITE": {
+      "RCAT": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "JBL": {
+      "ROK": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "LRCX": {
+      "RR": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "MBLY": {
+      "SERV": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "META": {
+      "SIEGY": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "MPWR": {
+      "SMCI": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "MRVL": {
+      "SNOW": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "MSFT": {
+      "SOUN": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "MU": {
+      "SYM": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "NOW": {
+      "TER": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "NVDA": {
+      "TSM": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "NVT": {
+      "VRT": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "ONDS": {
+      "ZBRA": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "ONTO": {
+      "ACHR": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "OUST": {
+      "AI": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "PATH": {
+      "ALAB": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       },
-      "PDYN": {
+      "AMAT": {
         "status": "ok",
         "provider": "Yahoo",
-        "date": "2026-12-14"
+        "date": "2026-12-16"
       }
     }
   },
